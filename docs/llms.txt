@@ -26,7 +26,6 @@ Palmer, Rogers, Groß, Gibbs-White, Rayan, Haaland, Mitchell, Truffert, Richards
 - Gibbs-White (Nott'm Forest, MID, £7.8m): 4.8 predicted points
 - Rayan (Bournemouth, MID, £6.3m): 4.7 predicted points
 - Haaland (Man City, FWD, £15.7m): 4.7 predicted points
-- Rice (Arsenal, MID, £7.5m): 4.6 predicted points
 - Mitchell (Crystal Palace, DEF, £4.4m): 4.6 predicted points
 - Wirtz (Liverpool, MID, £7.6m): 4.5 predicted points
 - B.Fernandes (Man Utd, MID, £11.6m): 4.5 predicted points
@@ -35,6 +34,7 @@ Palmer, Rogers, Groß, Gibbs-White, Rayan, Haaland, Mitchell, Truffert, Richards
 - Calvert-Lewin (Leeds, FWD, £6.1m): 4.2 predicted points
 - Van Hecke (Spurs, DEF, £5.2m): 4.2 predicted points
 - Gabriel (Arsenal, DEF, £8.1m): 4.2 predicted points
+- Muharemović (Leeds, DEF, £5.2m): 4.2 predicted points
 
 ## Method in short
 
