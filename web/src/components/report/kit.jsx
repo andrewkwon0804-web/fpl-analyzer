@@ -51,7 +51,7 @@ export function DataTable({ columns, rows, maxHeight = 360, highlight }) {
         <thead className="sticky top-0 z-10 bg-surface">
           <tr>
             {columns.map((c) => (
-              <th key={c.key} scope="col" className={`whitespace-nowrap border-b border-line px-3 py-2 font-mono text-[10.5px] font-normal uppercase tracking-[0.08em] text-text3 ${c.num ? "text-right" : "text-left"}`}>
+              <th key={c.key} scope="col" aria-sort={sort?.key === c.key ? (sort.dir > 0 ? "ascending" : "descending") : undefined} className={`whitespace-nowrap border-b border-line px-3 py-2 font-mono text-[10.5px] font-normal uppercase tracking-[0.08em] text-text3 ${c.num ? "text-right" : "text-left"}`}>
                 <button className="hover:text-text" onClick={() => setSort((s) => ({ key: c.key, dir: s?.key === c.key ? -s.dir : c.num ? -1 : 1 }))}>
                   {c.label}{sort?.key === c.key ? (sort.dir > 0 ? " ↑" : " ↓") : ""}
                 </button>

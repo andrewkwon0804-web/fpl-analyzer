@@ -90,7 +90,7 @@ export function PlayersTab({ data, showPlayer }) {
           <thead>
             <tr className="border-b border-line">
               {COLS.map(([k, label, right]) => (
-                <th key={k} className={`px-4 py-3 font-normal ${right ? "text-right" : "text-left"}`}>
+                <th key={k} scope="col" aria-sort={sort[0] === k ? (sort[1] > 0 ? "ascending" : "descending") : undefined} className={`px-4 py-3 font-normal ${right ? "text-right" : "text-left"}`}>
                   <button onClick={() => setSort(([sk, sd]) => [k, sk === k ? -sd : ["name", "team", "pos", "news"].includes(k) ? 1 : -1])}
                     className={`mono-label text-[10px] ${sort[0] === k ? "text-mint" : "text-text3 hover:text-text"}`}>
                     {label}{sort[0] === k ? (sort[1] > 0 ? " ↑" : " ↓") : ""}
