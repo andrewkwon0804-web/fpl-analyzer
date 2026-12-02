@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 13 (using games through gameweek 12).
-Data source: official FPL API. Last refreshed: 2026-12-01.
+Data source: official FPL API. Last refreshed: 2026-12-02.
 
 ## Pages
 
@@ -29,7 +29,7 @@ Haaland, Palmer, Rogers, Isak, B.Fernandes, Van Hecke, Szoboszlai, N.Jackson, Vi
 - Szoboszlai (Liverpool, MID, £6.8m): 5.1 predicted points
 - N.Jackson (Aston Villa, FWD, £7.3m): 5.0 predicted points
 - Barcola (Liverpool, MID, £8.1m): 4.7 predicted points
-- Gibbs-White (Nott'm Forest, MID, £7.8m): 4.7 predicted points
+- Gibbs-White (Nott'm Forest, MID, £7.9m): 4.7 predicted points
 - Virgil (Liverpool, DEF, £6.4m): 4.6 predicted points
 - Wirtz (Liverpool, MID, £7.7m): 4.6 predicted points
 - Ndiaye (Man City, MID, £5.7m): 4.5 predicted points
