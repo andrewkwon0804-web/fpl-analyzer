@@ -39,7 +39,7 @@ export default function Command({ data, open, setOpen, onPlayer, places }) {
     <animated.div style={{ opacity: st.o }} className="fixed inset-0 z-[150] grid place-items-start bg-bg/60 px-4 pt-[14vh] backdrop-blur-sm" onPointerDown={(e) => e.target === e.currentTarget && setOpen(false)}>
       <animated.div style={{ transform: st.s.to((s) => `scale(${s})`) }} role="dialog" aria-label="Search"
         className="mx-auto w-full max-w-[560px] overflow-hidden rounded-[6px] border border-line2 bg-surface shadow-2xl">
-        <input ref={input} autoFocus value={q} onChange={(e) => { setQ(e.target.value); setCur(0); }}
+        <input ref={input} autoFocus aria-label="Search players, sections and pages" value={q} onChange={(e) => { setQ(e.target.value); setCur(0); }}
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") { e.preventDefault(); setCur((c) => Math.min(items.length - 1, c + 1)); }
             if (e.key === "ArrowUp") { e.preventDefault(); setCur((c) => Math.max(0, c - 1)); }
