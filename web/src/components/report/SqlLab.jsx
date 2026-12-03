@@ -232,9 +232,9 @@ export default function SqlLab({ queries }) {
           <div className="max-h-[560px] overflow-auto pb-3" data-lenis-prevent>
             {(state.schema || []).map((tb) => (
               <div key={tb.name}>
-                <button onClick={() => setOpenTable(openTable === tb.name ? null : tb.name)}
+                <button onClick={() => setOpenTable(openTable === tb.name ? null : tb.name)} aria-expanded={openTable === tb.name}
                   className="flex w-full items-center justify-between px-4 py-1.5 text-left font-mono text-[12px] text-text2 hover:bg-raised/50 hover:text-text">
-                  <span>{openTable === tb.name ? "▾" : "▸"} {tb.name}</span><span className="text-[10.5px] text-text3">{tb.rows.toLocaleString()}</span>
+                  <span><span aria-hidden="true">{openTable === tb.name ? "▾" : "▸"}</span> {tb.name}</span><span className="text-[10.5px] text-text3">{tb.rows.toLocaleString()}</span>
                 </button>
                 {openTable === tb.name && (
                   <div className="pb-2">
