@@ -2240,7 +2240,7 @@
      "in": 368
     }
    ],
-   "bank": 3.5,
+   "bank": 3.4,
    "free_transfers": 2,
    "captain": 154,
    "squad": [
@@ -2304,7 +2304,7 @@
      "name": "N.Jackson",
      "team": "AVL",
      "pos": "FWD",
-     "price": 7.3,
+     "price": 7.2,
      "pred": 4.97,
      "start": true,
      "points": null,
@@ -2359,8 +2359,8 @@
      "name": "Palmer",
      "team": "CHE",
      "pos": "MID",
-     "price": 9.7,
-     "pred": 5.9,
+     "price": 9.6,
+     "pred": 5.98,
      "start": true,
      "points": null,
      "minutes": null
@@ -2370,7 +2370,7 @@
      "name": "Rogers",
      "team": "CHE",
      "pos": "MID",
-     "price": 8.2,
+     "price": 8.1,
      "pred": 5.56,
      "start": true,
      "points": null,
