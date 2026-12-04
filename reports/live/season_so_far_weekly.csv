@@ -11,6 +11,7 @@ gw,method,xi_points
 10,Model,55.0
 11,Model,34.0
 12,Model,51.0
+13,Model,33.0
 1,Season average,46.0
 2,Season average,48.0
 3,Season average,29.0
@@ -23,6 +24,7 @@ gw,method,xi_points
 10,Season average,76.0
 11,Season average,34.0
 12,Season average,50.0
+13,Season average,38.0
 1,Recent form,46.0
 2,Recent form,48.0
 3,Recent form,29.0
@@ -35,3 +37,4 @@ gw,method,xi_points
 10,Recent form,82.0
 11,Recent form,28.0
 12,Recent form,57.0
+13,Recent form,48.0
