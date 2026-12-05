@@ -1,7 +1,8 @@
 """Turn point predictions into an FPL-style team: a valid starting XI plus a captain.
 
-Used by model.py (to score each prediction method) and by the Streamlit app
-(to draw the pitch view), so both always pick teams the same way.
+Used by model.py (to score each prediction method), ledger.py (to save each
+gameweek's picks before the deadline), export_site.py (for the website) and the
+older Streamlit app (to draw the pitch view), so they all pick teams the same way.
 """
 import pandas as pd
 
