@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 14 (using games through gameweek 13).
-Data source: official FPL API. Last refreshed: 2026-12-05.
+Data source: official FPL API. Last refreshed: 2026-12-06.
 
 ## Pages
 
@@ -31,9 +31,9 @@ B.Fernandes, Haaland, Barry, Dewsbury-Hall, Tavernier, Branthwaite, Mykolenko, G
 - Mbeumo (Man Utd, MID, £7.7m): 4.7 predicted points
 - Hill (Bournemouth, DEF, £5.8m): 4.7 predicted points
 - N.Jackson (Aston Villa, FWD, £7.2m): 4.6 predicted points
-- Hall (Newcastle, DEF, £5.1m): 4.5 predicted points
+- Hall (Newcastle, DEF, £5.2m): 4.5 predicted points
 - Thiaw (Newcastle, DEF, £4.9m): 4.5 predicted points
-- Barnes (Newcastle, MID, £6.3m): 4.4 predicted points
+- Barnes (Newcastle, MID, £6.4m): 4.3 predicted points
 - Groß (Brighton, MID, £6.4m): 4.3 predicted points
 
 ## Method in short
