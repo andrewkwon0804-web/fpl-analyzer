@@ -189,7 +189,7 @@ export default function PlannerTab({ data }) {
               {slots[pos].map((id, i) => {
                 const p = id ? byId[id] : null;
                 return (
-                  <button key={i} onClick={() => setPick({ pos, i })}
+                  <button key={i} onClick={() => setPick({ pos, i })} aria-label={p ? undefined : `Pick a ${pos} for this empty slot`}
                     className={`group w-[19%] max-w-[110px] rounded-[4px] border px-1 py-2 text-center transition-colors ${p ? "border-line2 bg-bg/80 hover:border-mint" : "border-dashed border-[rgb(190_255_220/.35)] bg-bg/30 hover:border-mint"}`}>
                     {p ? <>
                       <div className="truncate text-[12px] sm:text-[13px]">{p.name}</div>
