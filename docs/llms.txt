@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 14 (using games through gameweek 13).
-Data source: official FPL API. Last refreshed: 2026-12-06.
+Data source: official FPL API. Last refreshed: 2026-12-07.
 
 ## Pages
 
@@ -21,7 +21,7 @@ B.Fernandes, Haaland, Barry, Dewsbury-Hall, Tavernier, Branthwaite, Mykolenko, G
 ## Top 15 predicted players, gameweek 14
 
 - B.Fernandes (Man Utd, MID, £11.6m): 6.4 predicted points
-- Haaland (Man City, FWD, £15.7m): 5.8 predicted points
+- Haaland (Man City, FWD, £15.8m): 5.8 predicted points
 - Barry (Everton, FWD, £5.7m): 4.9 predicted points
 - Dewsbury-Hall (Everton, MID, £6.7m): 4.8 predicted points
 - Tavernier (Bournemouth, MID, £7.0m): 4.8 predicted points
@@ -30,7 +30,7 @@ B.Fernandes, Haaland, Barry, Dewsbury-Hall, Tavernier, Branthwaite, Mykolenko, G
 - Gabriel (Arsenal, DEF, £8.2m): 4.7 predicted points
 - Mbeumo (Man Utd, MID, £7.7m): 4.7 predicted points
 - Hill (Bournemouth, DEF, £5.8m): 4.7 predicted points
-- N.Jackson (Aston Villa, FWD, £7.2m): 4.6 predicted points
+- N.Jackson (Aston Villa, FWD, £7.1m): 4.6 predicted points
 - Hall (Newcastle, DEF, £5.2m): 4.5 predicted points
 - Thiaw (Newcastle, DEF, £4.9m): 4.5 predicted points
 - Barnes (Newcastle, MID, £6.4m): 4.3 predicted points
