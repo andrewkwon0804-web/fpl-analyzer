@@ -3,8 +3,8 @@
 > Predicted Fantasy Premier League points for every player, from a gradient boosting model trained on
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
-Season 2026-27, predictions for gameweek 14 (using games through gameweek 13).
-Data source: official FPL API. Last refreshed: 2026-12-07.
+Season 2026-27, predictions for gameweek 15 (using games through gameweek 14).
+Data source: official FPL API. Last refreshed: 2026-12-08.
 
 ## Pages
 
@@ -16,25 +16,25 @@ Data source: official FPL API. Last refreshed: 2026-12-07.
 
 ## This week's best XI
 
-B.Fernandes, Haaland, Barry, Dewsbury-Hall, Tavernier, Branthwaite, Mykolenko, Gabriel, Mbeumo, Hill, Pickford. Captain: B.Fernandes.
+B.Fernandes, Haaland, Groß, Isak, Mbeumo, Wirtz, Gabriel, Virgil, Kinsky, Barry, Jacquet. Captain: B.Fernandes.
 
-## Top 15 predicted players, gameweek 14
+## Top 15 predicted players, gameweek 15
 
-- B.Fernandes (Man Utd, MID, £11.6m): 6.4 predicted points
-- Haaland (Man City, FWD, £15.8m): 5.8 predicted points
-- Barry (Everton, FWD, £5.7m): 4.9 predicted points
-- Dewsbury-Hall (Everton, MID, £6.7m): 4.8 predicted points
-- Tavernier (Bournemouth, MID, £7.0m): 4.8 predicted points
-- Branthwaite (Everton, DEF, £5.5m): 4.8 predicted points
-- Mykolenko (Everton, DEF, £4.5m): 4.7 predicted points
-- Gabriel (Arsenal, DEF, £8.2m): 4.7 predicted points
-- Mbeumo (Man Utd, MID, £7.7m): 4.7 predicted points
-- Hill (Bournemouth, DEF, £5.8m): 4.7 predicted points
-- N.Jackson (Aston Villa, FWD, £7.1m): 4.6 predicted points
-- Hall (Newcastle, DEF, £5.2m): 4.5 predicted points
-- Thiaw (Newcastle, DEF, £4.9m): 4.5 predicted points
-- Barnes (Newcastle, MID, £6.4m): 4.3 predicted points
-- Groß (Brighton, MID, £6.4m): 4.3 predicted points
+- B.Fernandes (Man Utd, MID, £11.6m): 7.0 predicted points
+- Haaland (Man City, FWD, £15.8m): 6.8 predicted points
+- Groß (Brighton, MID, £6.4m): 6.2 predicted points
+- Isak (Liverpool, FWD, £9.4m): 5.3 predicted points
+- Mbeumo (Man Utd, MID, £7.7m): 4.8 predicted points
+- Wirtz (Liverpool, MID, £8.0m): 4.8 predicted points
+- Gabriel (Arsenal, DEF, £8.2m): 4.6 predicted points
+- Virgil (Liverpool, DEF, £6.5m): 4.5 predicted points
+- Kinsky (Spurs, GK, £4.5m): 4.3 predicted points
+- Barry (Everton, FWD, £5.7m): 4.2 predicted points
+- Jacquet (Liverpool, DEF, £5.2m): 4.2 predicted points
+- Gibbs-White (Nott'm Forest, MID, £8.0m): 4.1 predicted points
+- Szoboszlai (Liverpool, MID, £6.9m): 4.1 predicted points
+- Muniz (Fulham, FWD, £5.3m): 4.1 predicted points
+- McGinn (Aston Villa, MID, £5.4m): 4.0 predicted points
 
 ## Method in short
 
