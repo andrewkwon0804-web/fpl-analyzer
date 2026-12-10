@@ -87,7 +87,7 @@ export default function Record({ data }) {
               <div className="border-l border-line py-5 pl-4 pr-4"><Label>Rule</Label><div className="num mt-2 font-display text-[44px] font-medium leading-none">{focus ? focus.ruleTotal : 0}</div></div>
               <div className="border-l border-line py-5 pl-4"><Label>Lead</Label><div className={`num mt-2 font-display text-[44px] font-medium leading-none ${focus && focus.lead < 0 ? "text-rose" : ""}`}>{focus ? sg(focus.lead) : 0}</div></div>
             </div>
-            <div className="mt-2 font-mono text-[11px] uppercase tracking-[0.1em] text-text3">{focus ? `Through gameweek ${focus.gw}` : "Before gameweek 1"}</div>
+            <div className="mt-2 font-medium text-[11px] text-text3">{focus ? `Through gameweek ${focus.gw}` : "Before gameweek 1"}</div>
             <div className="mt-6 grid gap-2.5 text-[13.5px] leading-relaxed text-text2" style={{ opacity: Math.min(1, Math.max(0, (k - n + 0.6) / 0.6)) }}>
               <p>Over the season the model's picks average {sg(xi.edge)} points a week more, but the range is still wide ({sg(xi.lo)} to {sg(xi.hi)}), so it's {xi.sure ? "a clear lead" : "too early to call"}. On 2025-26, which it never saw, the lead was {data.last_season_edge} points.</p>
               {data.ledger?.scored?.length > 0 && (
@@ -149,7 +149,7 @@ export default function Record({ data }) {
                 </div>
               );
             })()}
-            <div className="mt-2 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[11px] uppercase tracking-[0.1em] text-text3">
+            <div className="mt-2 flex flex-wrap gap-x-6 gap-y-2 font-medium text-[11px] text-text3">
               <span className="flex items-center gap-2"><i className="h-2.5 w-2.5 rounded-[2px] bg-mint" />Model, replayed</span>
               <span className="flex items-center gap-2"><i className="h-2.5 w-2.5 rounded-[2px] bg-text3" />Simple rule</span>
               <span className="flex items-center gap-2"><i className="h-3 w-3 rounded-full border-2 border-text" />Saved before kickoff</span>

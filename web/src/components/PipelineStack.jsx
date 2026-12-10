@@ -269,7 +269,7 @@ export default function PipelineStack({ data }) {
       <div className="sticky top-0 h-screen overflow-hidden">
         <div ref={head} className="page pointer-events-none absolute inset-x-0 top-28 z-10">
           <div className="mono-label text-text3">How it works</div>
-          <h2 className="mt-3 font-display text-[clamp(36px,4.6vw,72px)] font-medium leading-none tracking-[-0.035em]">Four layers, rebuilt every week.</h2>
+          <h2 className="mt-3 font-display text-[clamp(50.4px,6.7vw,104.4px)] font-medium leading-none ">Four layers, rebuilt every week.</h2>
         </div>
         <div ref={mount} className="absolute inset-0 touch-pan-y [mask-image:linear-gradient(transparent,#000_14%,#000_86%,transparent)]" aria-label="A 3D stack showing the pipeline: data, features, model and picks" role="img" />
         <svg className="pointer-events-none absolute inset-0 h-full w-full max-md:hidden" aria-hidden>
@@ -283,13 +283,13 @@ export default function PipelineStack({ data }) {
               ${i < shown - 1 ? "max-md:opacity-0" : ""}`}
             style={{ top: `${[66, 52, 36, 22][i]}%` }}>
             <div className="flex items-center justify-between gap-4">
-              <span className={`${hover === i ? "bg-mint" : "bg-text"} px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.12em] text-bg transition-colors`}>Layer {l.n}</span>
+              <span className={`${hover === i ? "bg-mint" : "bg-text"} px-2 py-0.5 font-medium text-[11px] text-bg transition-colors`}>Layer {l.n}</span>
               <span className="font-mono text-[15px]">{l.title}</span>
             </div>
             <p className="mt-4 text-[15px] text-text">{l.head}</p>
             <p className="mt-2 font-mono text-[12px] leading-relaxed text-text3">{l.body}</p>
             <a href={LINKS[i][0]} onClick={(e) => { if (LINKS[i][0].startsWith("#")) { e.preventDefault(); document.querySelector(LINKS[i][0])?.scrollIntoView({ behavior: "smooth" }); } }}
-              className={`grid font-mono text-[12px] uppercase tracking-[0.1em] text-mint transition-[grid-template-rows,opacity,margin] duration-500 ${sel === i || hover === i ? "mt-4 grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
+              className={`grid font-medium text-[12px] text-mint transition-[grid-template-rows,opacity,margin] duration-500 ${sel === i || hover === i ? "mt-4 grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
               <span className="overflow-hidden">{LINKS[i][1]} ›</span>
             </a>
           </div>

@@ -1,7 +1,8 @@
-// Matchday: the model's eleven for the coming gameweek on a floodlit pitch.
+// Matchday: the first screen. The model's eleven for the coming gameweek on a floodlit pitch.
 //
-// The section is pinned while you scroll. It opens on a low broadcast camera along the
-// touchline, with each player standing in a beam of light as tall as his predicted points.
+// On load the stadium is dark; the four floodlight towers switch on one after another, then
+// each player rises in a beam of light as tall as his predicted points. The section is
+// pinned while you scroll, starting on a low broadcast camera along the touchline.
 // Scrolling cranes the camera up into a top-down tactics view, where the formation lines
 // draw in and the predicted total adds up. Click a player for his next five gameweeks.
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -12,6 +13,7 @@ import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPa
 import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
 import { reduced } from "../lib/motion.js";
 import { usePop } from "./Popover.jsx";
+import Finder from "./Finder.jsx";
 
 const POS_HEX = { GK: "#F5C451", DEF: "#6F95FF", MID: "#38E1A8", FWD: "#FF7A8A" };
 const L = 10.5, W = 6.8; // pitch length and width, 1 unit = 10 metres
@@ -80,9 +82,9 @@ export default function Matchday({ data }) {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
     renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.9;
     el.appendChild(renderer.domElement);
-    const scene = new THREE.Scene(); scene.fog = new THREE.Fog(0x030405, 24, 46);
+    const scene = new THREE.Scene(); scene.fog = new THREE.Fog(0x05100b, 24, 46);
     const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 120);
-    scene.add(new THREE.HemisphereLight(0xbfd6ff, 0x0a120d, 0.18));
+    const hemi = new THREE.HemisphereLight(0xbfd6ff, 0x0a120d, 0.18); scene.add(hemi);
 
     // pitch, surround and stands
     const pitch = new THREE.Mesh(new THREE.PlaneGeometry(L, W), new THREE.MeshStandardMaterial({ map: grass(), roughness: 0.95 }));
@@ -114,13 +116,14 @@ export default function Matchday({ data }) {
     const flashes = Array.from({ length: 14 }, () => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, transparent: true })); m.userData.t = Math.random() * 5; scene.add(m); return m; });
 
     // floodlights: four towers with a bright bank and a faint cone of light
-    const beamTex = beamTexture();
+    const beamTex = beamTexture(), towers = [];
     [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(([sx, sz]) => {
       const base = new THREE.Vector3(sx * (L / 2 + 2.6), 0, sz * (W / 2 + 2.4));
       const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.08, 5.6, 8), standMat); pole.position.copy(base).setY(2.8); scene.add(pole);
       const bank = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.5, 0.08), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false }));
       bank.position.copy(base).setY(5.7); bank.lookAt(0, 0, 0); scene.add(bank);
       const spot = new THREE.SpotLight(0xf2f6ff, 18, 30, 0.6, 0.8, 1.6); spot.position.copy(bank.position); spot.target.position.set(-sx * 1.2, 0, -sz * 0.8); scene.add(spot, spot.target);
+      towers.push({ spot, bank });
     });
 
     // the eleven
@@ -170,16 +173,26 @@ export default function Matchday({ data }) {
     el.addEventListener("pointermove", move); el.addEventListener("click", click); el.addEventListener("pointerleave", () => { mouse = null; });
 
     const proj = new THREE.Vector3(), camPos = new THREE.Vector3(), look = new THREE.Vector3(), up = new THREE.Vector3();
-    let raf = 0, last = 0, p = 0, t = 0;
+    let raf = 0, last = 0, p = 0, t = 0, intro = reduced ? 99 : 0;
     const frame = (now) => {
-      const dt = Math.min(0.1, (now - (last || now)) / 1000); last = now; t += dt;
+      const dt = Math.min(0.1, (now - (last || now)) / 1000); last = now; t += dt; intro += dt;
       const r = section.getBoundingClientRect();
       const goal = clamp(-r.top / Math.max(1, r.height - innerHeight));
       p += (goal - p) * (reduced ? 1 : 1 - Math.exp(-dt * 5));
       const onScreen = r.bottom > 0 && r.top < innerHeight && !document.hidden;
       if (onScreen) {
         const narrow = Wd < 820;
-        const rise = span(p, 0, 0.18), crane = span(p, 0.3, 0.68), draw = span(p, 0.62, 0.85);
+        // lights on: each tower clunks on with a short flicker, a third of a second apart
+        let lit = 0;
+        towers.forEach(({ spot, bank }, i) => {
+          const at = intro - 0.5 - i * 0.38;
+          const on = at < 0 ? 0 : at < 0.18 ? (Math.floor(at / 0.045) % 2 ? 0.25 : 1) : 1;
+          const warm = clamp(at / 1.2);
+          spot.intensity = 18 * on * (0.55 + 0.45 * warm); bank.material.color.setScalar(on * (0.4 + 0.6 * warm) + 0.04);
+          lit += on / 4;
+        });
+        hemi.intensity = 0.03 + 0.15 * lit; crowdPts.material.opacity = 0.25 + 0.65 * lit;
+        const rise = Math.max(span(p, 0, 0.18), clamp((intro - 2.2) / 1.6)), crane = span(p, 0.3, 0.68), draw = span(p, 0.62, 0.85);
         // broadcast: low on the near touchline, panning slowly along it
         const pan = reduced ? 0 : Math.sin(t * 0.12) * 0.9 + (p - 0.15) * 3;
         const bx = -0.6 + pan, broadcast = new THREE.Vector3(bx - (narrow ? 4 : 6.5), narrow ? 4.6 : 3.6, W / 2 + (narrow ? 9.5 : 6));
@@ -230,7 +243,7 @@ export default function Matchday({ data }) {
           f.userData.life = Math.max(0, (f.userData.life || 0) - dt); f.material.opacity = f.userData.life > 0 ? 1 : 0;
         });
         el.style.cursor = hovered ? "pointer" : "default";
-        const st = p < 0.3 ? 0 : p < 0.66 ? 1 : 2;
+        const st = p < 0.22 ? 0 : p < 0.66 ? 1 : 2;
         setStep((s) => (s === st ? s : st));
         composer.render();
       }
@@ -241,13 +254,14 @@ export default function Matchday({ data }) {
   }, [placed]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const steps = [
-    [`Gameweek ${data.meta.gw}. The model's eleven.`, `The highest predicted team that fits FPL's rules, before any budget. Each beam is as tall as the player's predicted points.`],
+    null,
     [`A ${formation}, picked by the numbers.`, `The formation isn't chosen in advance: the model fills the eleven with the best predictions it can fit, one keeper, three to five defenders, two to five midfielders, one to three forwards.`],
     [`Predicted total: ${sum.toFixed(1)} points.`, `${cap.name} wears the armband (${cap.pred.toFixed(1)} predicted, counted twice). Click any player for his next five gameweeks.`],
   ];
+  const onPick = (pl, input) => open(pl, input, `Ranked #${data.rank[pl.id]} of ${data.players.length} by predicted points.${pl.xi ? " In this week's best XI." : ""}`);
   return (
-    <section ref={wrap} id="picks" className="relative h-[340vh]" data-tint="56 225 168" data-tint2="245 196 81" data-tx="50%" data-glow="0.05">
-      <div className="sticky top-0 h-screen overflow-hidden bg-[radial-gradient(120%_80%_at_50%_100%,#071510_0%,rgb(3_4_5)_60%)]">
+    <section ref={wrap} id="top" className="relative h-[360vh]">
+      <div className="sticky top-0 h-screen overflow-hidden bg-bg">
         <div ref={mount} className="absolute inset-0" role="img"
           aria-label={`The model's best eleven for gameweek ${data.meta.gw} in a ${formation}: ${xi.map((p) => `${p.name} ${p.pred.toFixed(1)}`).join(", ")}. Captain ${cap.name}.`} />
         <svg ref={lines} className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden>
@@ -264,18 +278,42 @@ export default function Matchday({ data }) {
           ))}
         </div>
         <span ref={anchor} data-pop className="pointer-events-none absolute h-0 w-0" />
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-[46%] bg-gradient-to-r from-bg/85 via-bg/50 to-transparent max-lg:hidden" aria-hidden />
-        <div className="page pointer-events-none relative z-10 pt-24 lg:pt-28">
-          <div className="max-w-[460px] rounded-[6px] max-lg:bg-bg/60 max-lg:p-4 max-lg:backdrop-blur">
-            <div className="flex gap-1.5" aria-hidden>{steps.map((_, i) => <i key={i} className={`h-[3px] w-8 rounded-full transition-colors duration-500 ${i <= step ? "bg-text" : "bg-line2"}`} />)}</div>
-            <h2 key={step} className="mt-5 animate-[rise_.7s_cubic-bezier(.2,.7,.1,1)] font-display text-[clamp(30px,3.6vw,56px)] font-medium leading-[1.02] tracking-[-0.035em]">{steps[step][0]}</h2>
-            <p key={`b${step}`} className="mt-4 animate-[rise_.9s_cubic-bezier(.2,.7,.1,1)] text-[15px] leading-relaxed text-text2 max-sm:text-[14px]">{steps[step][1]}</p>
-            <div className={`mt-8 transition-opacity duration-700 max-sm:mt-5 ${step === 2 ? "opacity-100" : "opacity-0"}`}>
-              <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Predicted, captain doubled</div>
-              <div ref={total} className="num font-display text-[clamp(52px,6vw,96px)] font-medium leading-none tracking-[-0.04em] text-mint">0.0</div>
-              <a href="./dashboard.html#players" className="pointer-events-auto mt-3 inline-block font-mono text-[12px] uppercase tracking-[0.12em] text-text2 hover:text-text">All {data.players.length} players ›</a>
+        <div className={`pointer-events-none absolute inset-0 transition-opacity duration-700 ${step === 0 ? "opacity-100" : "opacity-0"}`} aria-hidden>
+          <div className="absolute inset-x-0 bottom-0 h-[46%] bg-gradient-to-t from-bg via-bg/55 to-transparent" />
+        </div>
+        <div className={`pointer-events-none absolute inset-y-0 left-0 w-[46%] bg-gradient-to-r from-bg/85 via-bg/50 to-transparent transition-opacity duration-700 max-lg:hidden ${step ? "opacity-100" : "opacity-0"}`} aria-hidden />
+
+        {/* the title card, like the graphic before kick-off */}
+        <div className={`page absolute inset-x-0 bottom-0 z-10 pb-10 transition-[opacity,transform] duration-700 lg:pb-14 ${step === 0 ? "" : "pointer-events-none translate-y-6 opacity-0"}`}>
+          <h1 className="title-in font-display text-[clamp(64px,15.5vw,290px)] leading-[0.8]" aria-label={`Gameweek ${data.meta.gw}: the model's eleven`}>
+            <span className="block">Gameweek {data.meta.gw}</span>
+          </h1>
+          <div className="title-in-late mt-6 grid gap-6 lg:grid-cols-[minmax(0,560px)_auto_minmax(0,380px)] lg:items-end lg:gap-10">
+            <p className="text-[17px] leading-relaxed text-text2 max-sm:text-[15px]">
+              Predicted FPL points for all {data.players.length} players, refreshed every six hours. These are the model's eleven for this week: each beam is as tall as the player's predicted points.
+              {data.stale && <span className="text-amber"> Data runs through gameweek {data.meta.played}.</span>}
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a href="./dashboard.html" className="flex h-11 items-center rounded-full bg-text px-5 text-[14px] font-semibold text-bg hover:bg-mint">Open the dashboard</a>
+              <a href="./research.html" className="flex h-11 items-center rounded-full border border-text/25 px-5 text-[14px] font-medium text-text hover:border-text/60">Read the model report</a>
             </div>
+            <div className="max-lg:hidden"><Finder data={data} onPick={onPick} /></div>
           </div>
+        </div>
+
+        <div className={`page pointer-events-none relative z-10 pt-24 transition-opacity duration-500 lg:pt-28 ${step ? "" : "opacity-0"}`}>
+          {step > 0 && (
+            <div className="max-w-[520px] rounded-[6px] max-lg:bg-bg/60 max-lg:p-4 max-lg:backdrop-blur">
+              <div className="flex gap-1.5" aria-hidden>{steps.slice(1).map((_, i) => <i key={i} className={`h-[3px] w-8 rounded-full transition-colors duration-500 ${i + 1 <= step ? "bg-text" : "bg-line2"}`} />)}</div>
+              <h2 key={step} className="mt-5 animate-[rise_.7s_cubic-bezier(.2,.7,.1,1)] font-display text-[clamp(44px,5.4vw,84px)] leading-[0.9]">{steps[step][0]}</h2>
+              <p key={`b${step}`} className="mt-4 animate-[rise_.9s_cubic-bezier(.2,.7,.1,1)] text-[15px] leading-relaxed text-text2 max-sm:text-[14px]">{steps[step][1]}</p>
+              <div className={`mt-8 transition-opacity duration-700 max-sm:mt-5 ${step === 2 ? "opacity-100" : "opacity-0"}`}>
+                <div className="text-[13px] font-medium text-text3">Predicted, captain doubled</div>
+                <div ref={total} className="num font-display text-[clamp(84px,9vw,150px)] leading-none text-mint">0.0</div>
+                <a href="./dashboard.html#players" className="pointer-events-auto mt-3 inline-block text-[14px] font-medium text-text2 hover:text-text">See all {data.players.length} players</a>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </section>

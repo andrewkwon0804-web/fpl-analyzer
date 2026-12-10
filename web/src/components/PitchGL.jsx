@@ -156,7 +156,7 @@ export default function PitchGL({ data }) {
           <span className="mt-0.5 text-[12px] text-text [text-shadow:0_1px_6px_rgb(var(--bg))] max-sm:text-[10px]">{p.name}</span>
         </button>
       ))}
-      <div className="pointer-events-none absolute bottom-3 left-0 right-0 text-center font-mono text-[10px] uppercase tracking-[0.12em] text-text3">Drag to turn · click a player</div>
+      <div className="pointer-events-none absolute bottom-3 left-0 right-0 text-center font-medium text-[10px] text-text3">Drag to turn · click a player</div>
     </div>
   );
 }

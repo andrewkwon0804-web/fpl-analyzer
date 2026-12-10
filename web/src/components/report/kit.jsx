@@ -13,7 +13,7 @@ export function Seg({ options, value, onChange, label }) {
         const on = v === value;
         return (
           <button key={v} role="radio" aria-checked={on} onClick={() => onChange(v)}
-            className={`h-7 rounded-[3px] px-2.5 font-mono text-[11px] uppercase tracking-[0.08em] transition-colors ${on ? "bg-raised text-text" : "text-text3 hover:text-text2"}`}>{t}</button>
+            className={`h-7 rounded-[3px] px-2.5 font-medium text-[11px] transition-colors ${on ? "bg-raised text-text" : "text-text3 hover:text-text2"}`}>{t}</button>
         );
       })}
     </div>
@@ -51,7 +51,7 @@ export function DataTable({ columns, rows, maxHeight = 360, highlight }) {
         <thead className="sticky top-0 z-10 bg-surface">
           <tr>
             {columns.map((c) => (
-              <th key={c.key} scope="col" aria-sort={sort?.key === c.key ? (sort.dir > 0 ? "ascending" : "descending") : undefined} className={`whitespace-nowrap border-b border-line px-3 py-2 font-mono text-[10.5px] font-normal uppercase tracking-[0.08em] text-text3 ${c.num ? "text-right" : "text-left"}`}>
+              <th key={c.key} scope="col" aria-sort={sort?.key === c.key ? (sort.dir > 0 ? "ascending" : "descending") : undefined} className={`whitespace-nowrap border-b border-line px-3 py-2 font-medium text-[10.5px] font-normal text-text3 ${c.num ? "text-right" : "text-left"}`}>
                 <button className="hover:text-text" onClick={() => setSort((s) => ({ key: c.key, dir: s?.key === c.key ? -s.dir : c.num ? -1 : 1 }))}>
                   {c.label}{sort?.key === c.key ? (sort.dir > 0 ? " ↑" : " ↓") : ""}
                 </button>
@@ -100,7 +100,7 @@ export function Figure({ n, title, children, caption, takeaway, table, file, con
           <span className="max-w-[68ch]">{caption}</span>
           {table && (
             <button onClick={() => download(`${file || `figure-${n}`}.csv`, toCsv(table.columns, table.rows))}
-              className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-text3 hover:text-mint">Download CSV ↓</button>
+              className="font-medium text-[10.5px] text-text3 hover:text-mint">Download CSV ↓</button>
           )}
         </figcaption>
       )}
@@ -114,7 +114,7 @@ export function Stat({ label, value, unit, sub, good }) {
   return (
     <div className="bg-bg/85 px-4 py-4 sm:px-5">
       <div className="mono-label text-[10px] text-text3">{label}</div>
-      <div className="num mt-2 flex items-baseline gap-1.5 font-display text-[clamp(30px,3.2vw,44px)] font-medium leading-none tracking-[-0.03em]">
+      <div className="num mt-2 flex items-baseline gap-1.5 font-display text-[clamp(42px,4.6vw,63.8px)] font-medium leading-none ">
         {value}{unit && <span className="text-[13px] font-normal tracking-normal text-text3">{unit}</span>}
       </div>
       {sub && <div className={`mt-2 text-[12px] leading-snug ${good ? "text-mint" : "text-text3"}`}>{sub}</div>}

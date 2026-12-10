@@ -81,7 +81,7 @@ function ResultsFigure({ R }) {
   const name = (m) => m.replace(" (leaky, reference only)", "").replace(" (ceiling)", "");
   const note = (m) => (/leaky/.test(m) ? "reference only: leaks" : /ceiling/.test(m) ? "ceiling" : "");
   const columns = [
-    { key: "method", label: "Method", render: (v) => <span className={/leaky|ceiling/i.test(v) ? "text-text3" : "text-text"}>{name(v)}{note(v) && <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.08em] text-text3">{note(v)}</span>}</span> },
+    { key: "method", label: "Method", render: (v) => <span className={/leaky|ceiling/i.test(v) ? "text-text3" : "text-text"}>{name(v)}{note(v) && <span className="ml-2 font-medium text-[10px] text-text3">{note(v)}</span>}</span> },
     ...COLS.map(([k, label, d]) => ({
       key: k, label, num: true,
       render: (v, r) => (v == null ? "–" : <span className={!/leaky|ceiling/i.test(r.method) && v === best[k] ? "text-mint" : ""}>{v.toFixed(d)}</span>),
@@ -110,7 +110,7 @@ function Hero({ R }) {
   return (
     <header className="page relative pt-32 lg:pt-40" data-tint="56 225 168" data-tint2="70 120 255" data-tx="78%" data-glow="0.6">
       <div className="mono-label text-mint"><span className="text-text3">//</span> Model report · {m.test_season}</div>
-      <h1 className="mt-6 max-w-[15ch] font-display text-[clamp(44px,7vw,112px)] font-medium leading-[0.92] tracking-[-0.045em]">Tested on a season it never saw.</h1>
+      <h1 className="mt-6 max-w-[15ch] font-display text-[clamp(61.6px,10.2vw,162.4px)] font-medium leading-[0.92] ">Tested on a season it never saw.</h1>
       <p className="mt-7 max-w-[62ch] text-[17px] leading-relaxed text-text2">
         The model learned from {m.train_seasons.join(" and ")}, was tuned on {m.valid_season}, then predicted every player in all {m.gameweeks} gameweeks of {m.test_season} exactly once.
         Everything below comes from that run: where it beats simple rules, where it doesn't, and how much of the gap could be luck.

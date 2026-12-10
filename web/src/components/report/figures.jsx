@@ -23,7 +23,7 @@ function EdgePanel({ rows, title }) {
     marks: [
       Plot.ruleX([0], { stroke: C.ink, strokeOpacity: 0.5 }),
       Plot.link(rows, { x1: "ci_low", x2: "ci_high", y1: (d) => SHORT[d.baseline], y2: (d) => SHORT[d.baseline], stroke: "baseline", strokeWidth: 2, strokeLinecap: "round" }),
-      Plot.dot(rows, { x: "model_edge", y: (d) => SHORT[d.baseline], fill: "baseline", r: 5, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.dot(rows, { x: "model_edge", y: (d) => SHORT[d.baseline], fill: "baseline", r: 5, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
       Plot.tip(rows, Plot.pointerY({ x: "model_edge", y: (d) => SHORT[d.baseline], title: (d) => `Model vs ${d.baseline}\nEdge ${d.model_edge.toFixed(2)}\n95% CI ${d.ci_low.toFixed(2)} to ${d.ci_high.toFixed(2)}\n${d.significant ? "Interval excludes zero" : "Interval includes zero"}` })),
     ],
   }), [rows]);
@@ -150,7 +150,7 @@ function SmallLine({ rows, y, label, f, domain }) {
     y: { label, grid: true, domain },
     marks: [
       Plot.lineY(rows, { x: "weeks ahead", y, stroke: C.model, strokeWidth: 2 }),
-      Plot.dot(rows, { x: "weeks ahead", y, fill: C.model, r: 4.5, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.dot(rows, { x: "weeks ahead", y, fill: C.model, r: 4.5, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
       Plot.text(rows, { x: "weeks ahead", y, text: (d) => f(d[y]), dy: -12, fill: C.ink, fontSize: 10.5 }),
       Plot.tip(rows, Plot.pointerX({ x: "weeks ahead", y, title: (d) => `${d["weeks ahead"]} week${d["weeks ahead"] > 1 ? "s" : ""} ahead\n${label}: ${f(d[y])}\n${d.rows.toLocaleString()} rows` })),
     ],
@@ -188,7 +188,7 @@ export function CalibrationFigure({ R }) {
         Plot.line([[0, 0], [hi, hi]], { stroke: C.muted, strokeDasharray: "3,4" }),
         Plot.text([[hi * 0.86, hi * 0.86]], { text: ["perfect"], rotate: -Math.atan((420 - 60) / Math.max(1, w - 60)) * 0, dy: 12, dx: 14, fill: C.muted, fontSize: 10 }),
         Plot.ruleX(rows, { x: "pred", y1: "lo", y2: "hi", stroke: C.model, strokeWidth: 2, strokeLinecap: "round" }),
-        Plot.dot(rows, { x: "pred", y: "actual", r: (d) => 3 + Math.sqrt(d.n) / 8, fill: C.model, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+        Plot.dot(rows, { x: "pred", y: "actual", r: (d) => 3 + Math.sqrt(d.n) / 8, fill: C.model, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
         Plot.tip(rows, Plot.pointer({ x: "pred", y: "actual", title: (d) => `Predicted ${d.pred.toFixed(2)}\nActual ${d.actual.toFixed(2)}\n95% CI ${d.lo.toFixed(2)} to ${d.hi.toFixed(2)}\n${d.n.toLocaleString()} player-weeks` })),
       ],
     };
@@ -281,7 +281,7 @@ export function RangeFigure({ R }) {
       Plot.lineY(rows, { x: "pbin", y: "p50", stroke: C.model, strokeWidth: 2, curve: "step" }),
       Plot.lineY(rows, { x: "pbin", y: "mean", stroke: C.ink, strokeWidth: 1.5, strokeDasharray: "4,3" }),
       Plot.ruleX([s.pbin], { stroke: C.ink, strokeOpacity: 0.7 }),
-      Plot.dot([s], { x: "pbin", y: "mean", r: 5, fill: C.ink, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.dot([s], { x: "pbin", y: "mean", r: 5, fill: C.ink, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
     ],
   }), [rows, i]);
   const pos = (v) => `${v.toFixed(0)} pt${v === 1 ? "" : "s"}`;
@@ -295,7 +295,7 @@ export function RangeFigure({ R }) {
         <div className="flex flex-col gap-6 self-start rounded-[4px] border border-line bg-surface/60 p-4">
           <div>
             <label htmlFor="range-pick" className="mono-label text-[10px] text-text3">Predicted points</label>
-            <div className="num mt-1 font-display text-[44px] font-medium leading-none tracking-[-0.03em]">{s.pbin.toFixed(1)}</div>
+            <div className="num mt-1 font-display text-[44px] font-medium leading-none ">{s.pbin.toFixed(1)}</div>
             <input id="range-pick" type="range" min={0} max={rows.length - 1} value={i} onChange={(e) => setI(+e.target.value)}
               className="mt-4 w-full accent-[#20AD7D]" aria-valuetext={`${s.pbin.toFixed(1)} predicted points`} />
           </div>
@@ -361,7 +361,7 @@ export function SliceFigure({ R }) {
     color: methodScale(["Model", "Season average"]),
     marks: [
       Plot.link(rows, { x1: "model", x2: "baseline", y1: (d) => label(d.group), y2: (d) => label(d.group), stroke: C.muted, strokeWidth: 2, strokeOpacity: 0.5 }),
-      Plot.dot(long, { x: "mae", y: "group", fill: "method", r: 5.5, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.dot(long, { x: "mae", y: "group", fill: "method", r: 5.5, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
       Plot.tip(rows, Plot.pointerY({ x: "model", y: (d) => label(d.group), title: (d) => `${label(d.group)}\nModel ${d.model.toFixed(2)}\nSeason average ${d.baseline.toFixed(2)}\n${d.n.toLocaleString()} player-weeks` })),
     ],
   }), [rows, dim]);
@@ -427,7 +427,7 @@ export function LeakageFigure({ R }) {
     color: { domain: ["Same gameweek", "Next gameweek"], range: [C.ink, C.season] },
     marks: [
       Plot.link(rows, { x1: "corr_next_gw", x2: "corr_this_gw", y1: "column", y2: "column", stroke: (d) => (d.verdict === "LEAKS" ? C.bad : C.muted), strokeWidth: 2, strokeOpacity: 0.8 }),
-      Plot.dot(long, { x: "v", y: "column", fill: "when", r: 5, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.dot(long, { x: "v", y: "column", fill: "when", r: 5, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
       Plot.text(rows.filter((r) => r.verdict === "LEAKS"), { x: "corr_this_gw", y: "column", text: () => "leaks", dx: 10, textAnchor: "start", fill: C.bad }),
       Plot.tip(rows, Plot.pointerY({ x: "corr_this_gw", y: "column", title: (d) => `${d.column}\nSame GW ${d.corr_this_gw.toFixed(3)}\nNext GW ${d.corr_next_gw.toFixed(3)}\nRatio ${d.ratio.toFixed(2)}: ${d.verdict}` })),
     ],
@@ -499,7 +499,7 @@ export function RejectedFigure({ R }) {
       Plot.ruleX([0], { stroke: C.ink, strokeOpacity: 0.6 }),
       Plot.frame({ anchor: "bottom", stroke: C.muted, strokeOpacity: 0.25 }),
       Plot.ruleY(rows, { fy: "idea", y: "where", x1: "xi lo", x2: "xi hi", stroke: "where", strokeWidth: 2, strokeLinecap: "round" }),
-      Plot.dot(rows, { x: "xi edge", fy: "idea", y: "where", fill: "where", r: 5, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.dot(rows, { x: "xi edge", fy: "idea", y: "where", fill: "where", r: 5, stroke: "rgb(5 16 11)", strokeWidth: 2 }),
       Plot.tip(rows, Plot.pointer({ x: "xi edge", fy: "idea", y: "where", title: (d) => `${d.idea}: ${d.how}\n${d.where}, ${d.gameweeks} gameweeks\n${d["xi edge"] > 0 ? "+" : ""}${d["xi edge"].toFixed(1)} points a week (95% CI ${d["xi lo"].toFixed(1)} to ${d["xi hi"].toFixed(1)})` })),
     ],
   }), [rows]);

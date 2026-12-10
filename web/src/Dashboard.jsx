@@ -69,7 +69,7 @@ function Board({ data }) {
             </span>
           </div>
           <div className="mt-6 grid items-end gap-6 lg:grid-cols-[auto_1fr]">
-            <h1 className="font-display text-[clamp(56px,8vw,128px)] font-medium leading-[0.85] tracking-[-0.05em]">Gameweek <span className="text-mint">{m.gw}</span></h1>
+            <h1 className="font-display text-[clamp(78.4px,11.6vw,185.6px)] font-medium leading-[0.85] ">Gameweek <span className="text-mint">{m.gw}</span></h1>
             <Readout items={[["Players", data.players.length, true], ["Games through", `GW${m.played}`], ["Best XI cost", `£${m.xi_cost}m`], ["Updated", updated]]} />
           </div>
           {data.stale && <p className="mt-6 max-w-[760px] text-sm text-amber">Gameweek {m.gw} has started. These picks only use games through gameweek {m.played} and update on the next data refresh.</p>}

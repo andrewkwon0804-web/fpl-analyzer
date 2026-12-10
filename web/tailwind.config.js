@@ -10,8 +10,8 @@ export default {
         mint: c("mint"), sky: c("sky"), amber: c("amber"), rose: c("rose"),
       },
       fontFamily: {
-        display: ['"Geist Sans"', "Helvetica Neue", "Arial", "sans-serif"],
-        body: ['"Geist Sans"', "Helvetica Neue", "Arial", "sans-serif"],
+        display: ['"Big Shoulders Display Variable"', "Arial Narrow", "sans-serif"],
+        body: ['"Archivo Variable"', "Helvetica Neue", "Arial", "sans-serif"],
         mono: ['"Geist Mono"', "ui-monospace", "monospace"],
       },
       maxWidth: { page: "1560px" },

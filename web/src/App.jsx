@@ -15,14 +15,9 @@ import { Findings, FAQ, Closing, Footer } from "./sections/Rest.jsx";
 // Shown while site.json loads: the same layout in grey blocks, so nothing jumps when data arrives.
 function Skeleton() {
   return (
-    <div className="page grid min-h-[100svh] items-center gap-12 pt-32 lg:grid-cols-[1fr_1.05fr]" aria-busy="true" aria-label="Loading">
-      <div className="space-y-5">
-        <div className="skel h-7 w-56 rounded-full" />
-        <div className="skel h-[clamp(44px,6.6vw,104px)] w-11/12" /><div className="skel h-[clamp(44px,6.6vw,104px)] w-2/3" />
-        <div className="skel h-5 w-4/5" /><div className="skel h-5 w-3/5" />
-        <div className="skel h-[52px] w-full max-w-[460px] rounded-2xl" />
-      </div>
-      <div className="skel aspect-[0.92] w-full rounded-[22px]" />
+    <div className="page flex h-[100svh] flex-col justify-end pb-14" aria-busy="true" aria-label="Loading">
+      <div className="skel h-[clamp(80px,13vw,240px)] w-3/4" />
+      <div className="skel mt-6 h-5 w-[min(560px,90%)]" />
     </div>
   );
 }
@@ -40,12 +35,12 @@ function Page({ data }) {
       <Nav onCommand={() => setCmd(true)} />
       <Command data={data} open={cmd} setOpen={setCmd} onPlayer={onPlayer} />
       <main className="relative z-10">
+        <Suspense fallback={<section id="top" className="h-[360vh]" />}><Matchday data={data} /></Suspense>
         <Hero data={data} />
         <Suspense fallback={<section id="how" className="h-[420vh]" />}><PipelineStack data={data} /></Suspense>
         <Suspense fallback={<section id="market" className="h-[330vh]" />}><PlayerMarket data={data} /></Suspense>
         <Record data={data} />
         <Findings data={data} />
-        <Suspense fallback={<section id="picks" className="h-[340vh]" />}><Matchday data={data} /></Suspense>
         <FAQ data={data} />
         <Closing data={data} />
         <Footer data={data} />

@@ -106,7 +106,7 @@ export function BigWord({ children, offset = 0 }) {
   return (
     <div ref={ref} aria-hidden className="pointer-events-none relative -mx-4 overflow-hidden sm:-mx-8 lg:-mx-14">
       <div ref={inner}
-        className="bigword whitespace-nowrap font-display font-bold leading-[0.8] tracking-[-0.06em] text-transparent"
+        className="bigword whitespace-nowrap font-display font-bold leading-[0.8]  text-transparent"
         style={{
           fontSize: "clamp(110px, 22vw, 380px)",
           WebkitTextStroke: "1px rgb(var(--line2))",

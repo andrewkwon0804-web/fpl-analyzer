@@ -29,14 +29,14 @@ export default function Nav({ onCommand, links = HOME_LINKS, cta = ["./dashboard
             <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" aria-hidden><rect x="2" y="9" width="5" height="13" fill="currentColor" /><rect x="9.5" y="5" width="5" height="17" fill="currentColor" /><rect x="17" y="2" width="5" height="20" fill="rgb(var(--mint))" /></svg>
             FPL Points Lab
           </a>
-          <nav className="hidden gap-7 font-mono text-[12px] uppercase tracking-[0.1em] text-text2 lg:flex">
+          <nav className="hidden gap-7 font-medium text-[12px] text-text2 lg:flex">
             {links.map(([h, t]) => <a key={h} href={h} onClick={(e) => { if (h.startsWith("#")) { e.preventDefault(); goTo(h); } }} className="transition-colors hover:text-text">{t}</a>)}
           </nav>
           <div className="flex items-center gap-1.5">
-            <button onClick={onCommand} className="hidden h-9 items-center gap-2 rounded-[4px] border border-line2 px-3 font-mono text-[12px] uppercase tracking-[0.1em] text-text2 hover:text-text md:flex">
+            <button onClick={onCommand} className="hidden h-9 items-center gap-2 rounded-[4px] border border-line2 px-3 font-medium text-[12px] text-text2 hover:text-text md:flex">
               Search <kbd className="text-text3">{mac ? "⌘" : "Ctrl"}K</kbd>
             </button>
-            <a href={cta[0]} className="hidden h-9 items-center rounded-[4px] bg-text px-3.5 font-mono text-[12px] uppercase tracking-[0.1em] text-bg hover:bg-mint sm:flex">{cta[1]} ›</a>
+            <a href={cta[0]} className="hidden h-9 items-center rounded-[4px] bg-text px-3.5 font-medium text-[12px] text-bg hover:bg-mint sm:flex">{cta[1]} ›</a>
             <button onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menu" className="hit grid h-9 w-9 place-items-center rounded-[4px] border border-line2 lg:hidden">
               <span className="relative block h-3 w-4">
                 <span className={`absolute left-0 h-px w-4 bg-text transition-transform ${open ? "top-1.5 rotate-45" : "top-0.5"}`} />
@@ -48,7 +48,7 @@ export default function Nav({ onCommand, links = HOME_LINKS, cta = ["./dashboard
         <animated.nav style={{ maxHeight: menu.h, opacity: menu.o }} className="mt-2 overflow-hidden rounded-[6px] border border-line2 bg-bg/90 px-4 backdrop-blur-md lg:hidden" aria-label="Menu">
           {[...links, cta, [REPO, "GitHub"]].map(([h, t]) => (
             <a key={h} href={h} onClick={(e) => { if (h.startsWith("#")) { e.preventDefault(); goTo(h); } setOpen(false); }}
-              className="block border-b border-line py-3.5 font-mono text-[13px] uppercase tracking-[0.1em] last:border-0">{t}</a>
+              className="block border-b border-line py-3.5 font-medium text-[13px] last:border-0">{t}</a>
           ))}
         </animated.nav>
       </div>

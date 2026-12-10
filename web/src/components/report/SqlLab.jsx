@@ -148,14 +148,14 @@ function ResultChart({ result, axes, setAxes }) {
       height: Math.min(900, 50 + uniq.length * (color ? 24 : 22)), marginLeft: Math.min(200, 12 + Math.max(...uniq.map((u) => u.length)) * 6.6),
       x: { label: y, grid: true }, y: { label: null, domain: uniq }, color: colorScale,
       marks: color
-        ? [Plot.ruleY(uniq, { stroke: C.muted, strokeOpacity: 0.15 }), Plot.dot(rows, { y: (d) => String(d[x]), x: y, fill, r: 5, stroke: "rgb(3 4 5)", strokeWidth: 1.5 }),
+        ? [Plot.ruleY(uniq, { stroke: C.muted, strokeOpacity: 0.15 }), Plot.dot(rows, { y: (d) => String(d[x]), x: y, fill, r: 5, stroke: "rgb(5 16 11)", strokeWidth: 1.5 }),
            Plot.tip(rows, Plot.pointer({ y: (d) => String(d[x]), x: y, title: (d) => result.columns.map((c) => `${c}: ${d[c]}`).join("\n") }))]
         : [Plot.barX(rows, { y: (d) => String(d[x]), x: y, fill, rx: 2, insetTop: 3, insetBottom: 3 }), Plot.ruleX([0], { stroke: C.ink, strokeOpacity: 0.4 }),
            Plot.tip(rows, Plot.pointerY({ y: (d) => String(d[x]), x: y, title: (d) => result.columns.map((c) => `${c}: ${d[c]}`).join("\n") }))],
     };
   }, [rows, x, y, color, cats]);
   const sel = (key, opts, allowNone) => (
-    <label className="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.08em] text-text3">
+    <label className="flex items-center gap-2 font-medium text-[10.5px] text-text3">
       {key}
       <select value={axes[key] || ""} onChange={(e) => setAxes({ ...axes, [key]: e.target.value })}
         className="h-7 max-w-[160px] rounded-[3px] border border-line bg-bg px-1.5 font-mono text-[11px] normal-case tracking-normal text-text2">
@@ -222,7 +222,7 @@ export default function SqlLab({ queries }) {
           {state.status === "idle" && <span>Not loaded</span>}
           {state.status === "error" && <span className="text-rose">{state.error}</span>}
         </div>
-        <span className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-text3">Runs in your browser · nothing is sent anywhere</span>
+        <span className="font-medium text-[10.5px] text-text3">Runs in your browser · nothing is sent anywhere</span>
       </div>
 
       <div className="grid lg:grid-cols-[220px_1fr]">
@@ -239,7 +239,7 @@ export default function SqlLab({ queries }) {
                 {openTable === tb.name && (
                   <div className="pb-2">
                     {tb.cols.map((c) => <div key={c.name} className="flex justify-between py-0.5 pl-8 pr-4 font-mono text-[11px] text-text3"><span className="text-text2">{c.name}</span><span>{c.type.toLowerCase()}</span></div>)}
-                    <button onClick={() => { const q = `SELECT *\nFROM ${tb.name}\nLIMIT 100;`; setText(q); run(q); }} className="ml-8 mt-1 font-mono text-[10.5px] uppercase tracking-[0.08em] text-mint hover:underline">Preview rows</button>
+                    <button onClick={() => { const q = `SELECT *\nFROM ${tb.name}\nLIMIT 100;`; setText(q); run(q); }} className="ml-8 mt-1 font-medium text-[10.5px] text-mint hover:underline">Preview rows</button>
                   </div>
                 )}
               </div>
@@ -264,10 +264,10 @@ export default function SqlLab({ queries }) {
           <div className="relative h-[300px] border-b border-line bg-bg/40">
             <Editor value={text} onChange={setText} onRun={run} schema={state.schema} />
             <div className="absolute bottom-3 right-3 flex items-center gap-2">
-              {running && <button onClick={stop} className="h-8 rounded-[4px] border border-rose/60 px-3 font-mono text-[11px] uppercase tracking-[0.1em] text-rose">Stop</button>}
-              {state.status === "idle" && <button onClick={open} className="h-8 rounded-[4px] border border-line2 px-3 font-mono text-[11px] uppercase tracking-[0.1em] text-text2">Load database (5.6 MB)</button>}
+              {running && <button onClick={stop} className="h-8 rounded-[4px] border border-rose/60 px-3 font-medium text-[11px] text-rose">Stop</button>}
+              {state.status === "idle" && <button onClick={open} className="h-8 rounded-[4px] border border-line2 px-3 font-medium text-[11px] text-text2">Load database (5.6 MB)</button>}
               <button onClick={() => run(text)} disabled={state.status !== "ready" || running}
-                className="flex h-8 items-center gap-2 rounded-[4px] bg-text px-3.5 font-mono text-[11px] uppercase tracking-[0.1em] text-bg transition-colors hover:bg-mint disabled:opacity-40">
+                className="flex h-8 items-center gap-2 rounded-[4px] bg-text px-3.5 font-medium text-[11px] text-bg transition-colors hover:bg-mint disabled:opacity-40">
                 {running ? "Running…" : "Run"} <kbd className="hidden opacity-60 sm:inline">{mac ? "⌘" : "Ctrl"}↵</kbd>
               </button>
             </div>
@@ -283,7 +283,7 @@ export default function SqlLab({ queries }) {
               {result && result.columns.length > 0 && (
                 <div className="flex items-center gap-2">
                   <Seg label="Result view" options={[["table", "Table"], ["chart", "Chart"]]} value={view} onChange={setView} />
-                  <button onClick={csv} className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-text3 hover:text-mint">CSV ↓</button>
+                  <button onClick={csv} className="font-medium text-[10.5px] text-text3 hover:text-mint">CSV ↓</button>
                 </div>
               )}
             </div>

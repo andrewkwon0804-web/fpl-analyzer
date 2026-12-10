@@ -98,7 +98,7 @@ function faceTextures(f, club) {
     const inner = ring.map(([a, b]) => [S / 2 + (a - S / 2) * 0.8, S / 2 + (b - S / 2) * 0.8]);
     x.beginPath(); inner.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath();
     x.lineWidth = 14; x.lineJoin = "round"; x.strokeStyle = bump ? "#444" : FDR_HEX[club.fdr]; x.stroke();
-    x.font = '600 120px "Geist Sans", sans-serif'; x.textAlign = "center"; x.textBaseline = "middle";
+    x.font = '800 150px "Big Shoulders Display Variable", sans-serif'; x.textAlign = "center"; x.textBaseline = "middle";
     x.fillStyle = bump ? "#000" : "#1b1d21"; x.fillText(club.short, S / 2, S / 2 + 8);
     const tex = new THREE.CanvasTexture(c); if (!bump) tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8; return tex;
   };
@@ -297,8 +297,8 @@ export default function LeagueBall({ data, track, heroText }) {
       if (!document.hidden && vb.bottom > 0 && vb.top < innerHeight) renderer.render(scene, camera);
       raf = requestAnimationFrame(frame);
     };
-    // the club codes are drawn in Geist, so wait for the font before painting the panels
-    document.fonts.ready.then(() => {
+    // the club codes are drawn in the display face, so load it before painting the panels
+    document.fonts.load('800 150px "Big Shoulders Display Variable"').catch(() => {}).then(() => {
       items.forEach(({ m, club, f }) => { const [map, bump] = faceTextures(f, club); m.material.map = map; m.material.bumpMap = bump; m.material.needsUpdate = true; });
       raf = requestAnimationFrame(frame);
     });
@@ -323,7 +323,7 @@ export default function LeagueBall({ data, track, heroText }) {
         ))}
       </div>
       <div ref={chartText} className="page pointer-events-none absolute inset-x-0 top-24 lg:top-28" style={{ opacity: 0 }}>
-        <h2 className="max-w-[18ch] font-display text-[clamp(30px,3.6vw,56px)] font-medium leading-[1.02] tracking-[-0.035em]">How the 20 clubs stack up for gameweek {data.meta.gw}.</h2>
+        <h2 className="max-w-[18ch] font-display text-[clamp(42px,5.2vw,81.2px)] font-medium leading-[1.02] ">How the 20 clubs stack up for gameweek {data.meta.gw}.</h2>
         <p className="mt-4 max-w-[52ch] text-[15px] leading-relaxed text-text2 max-md:hidden">
           The same 20 panels, now ranked. Each bar adds up a club's eleven best predicted players. Its colour is how hard the next game is, green easy to red hard. {leader.team} lead on {leader.xi.toFixed(1)}; {last.team} are last on {last.xi.toFixed(1)}.
         </p>

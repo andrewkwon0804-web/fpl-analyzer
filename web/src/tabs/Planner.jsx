@@ -60,13 +60,13 @@ function Picker({ data, pos, current, taken, onPick, onRemove, onClose, h5, gws 
       <motion.div role="dialog" aria-label={`Choose a ${NAMES[pos]}`} initial={{ x: 40, opacity: 0 }} animate={{ x: 0, opacity: 1 }} exit={{ x: 40, opacity: 0 }} transition={{ type: "spring", stiffness: 320, damping: 32 }}
         className="flex h-full w-full max-w-[520px] flex-col border-l border-line2 bg-surface">
         <div className="flex items-center justify-between border-b border-line px-5 py-4">
-          <div><div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Choose a {NAMES[pos]}</div>{current && <div className="mt-1 text-sm text-text2">Replacing {current.name}</div>}</div>
+          <div><div className="font-medium text-[11px] text-text3">Choose a {NAMES[pos]}</div>{current && <div className="mt-1 text-sm text-text2">Replacing {current.name}</div>}</div>
           <button onClick={onClose} className="hit h-9 w-9 rounded-[4px] border border-line2 text-text2 hover:text-text" aria-label="Close">×</button>
         </div>
         <div className="space-y-3 border-b border-line px-5 py-4">
           <input ref={input} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search by name or club" aria-label="Search players"
             className="h-10 w-full rounded-[4px] border border-line2 bg-bg/60 px-3 outline-none placeholder:text-text3 focus:border-mint" />
-          <div className="flex flex-wrap gap-1 font-mono text-[11px] uppercase tracking-[0.08em]">
+          <div className="flex flex-wrap gap-1 font-medium text-[11px]">
             {[["h5", `Points GW${gws[0]}-${gws[gws.length - 1]}`], ["value", "Points per £m"], ["price", "Price high"], ["cheap", "Price low"]].map(([k, l]) => (
               <button key={k} onClick={() => setSort(k)} aria-pressed={sort === k} className={`rounded-[3px] px-2.5 py-1.5 ${sort === k ? "bg-text text-bg" : "border border-line2 text-text2"}`}>{l}</button>
             ))}
@@ -84,7 +84,7 @@ function Picker({ data, pos, current, taken, onPick, onRemove, onClose, h5, gws 
           ))}
           {!list.length && <li className="px-5 py-8 text-center text-sm text-text3">No {NAMES[pos]} matches "{q}".</li>}
         </ul>
-        {current && <button onClick={onRemove} className="border-t border-line px-5 py-4 text-left font-mono text-[12px] uppercase tracking-[0.1em] text-rose hover:bg-raised/60">Remove {current.name}</button>}
+        {current && <button onClick={onRemove} className="border-t border-line px-5 py-4 text-left font-medium text-[12px] text-rose hover:bg-raised/60">Remove {current.name}</button>}
       </motion.div>
     </motion.div>
   );
@@ -167,10 +167,10 @@ export default function PlannerTab({ data }) {
       <div>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Your squad</div>
+            <div className="font-medium text-[11px] text-text3">Your squad</div>
             <p className="mt-1 text-sm text-text2">Click a shirt to pick a player. The plan updates as you go.</p>
           </div>
-          <div className="flex flex-wrap gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em]">
+          <div className="flex flex-wrap gap-1.5 font-medium text-[11px]">
             <button onClick={example} className="rounded-[4px] border border-line2 px-2.5 py-1.5 hover:border-mint">Example</button>
             {data.model_team && <button onClick={modelSquad} className="rounded-[4px] border border-line2 px-2.5 py-1.5 hover:border-mint">Model's squad</button>}
             <button onClick={share} disabled={!!problem} className="rounded-[4px] border border-line2 px-2.5 py-1.5 hover:border-mint disabled:opacity-40">Copy link</button>
@@ -195,7 +195,7 @@ export default function PlannerTab({ data }) {
                       <div className="truncate text-[12px] sm:text-[13px]">{p.name}</div>
                       <div className="font-mono text-[10px] text-text3">{p.short} · £{p.price.toFixed(1)}</div>
                       <div className="mt-0.5 font-mono text-[11px] text-mint">{h5[p.id].toFixed(1)}{p.chance !== null && p.chance < 100 && <span className="ml-1 text-amber">{p.chance}%</span>}</div>
-                    </> : <div className="py-2 font-mono text-[11px] uppercase text-text3 group-hover:text-mint">+ {pos}</div>}
+                    </> : <div className="py-2 font-medium text-[11px] text-text3 group-hover:text-mint">+ {pos}</div>}
                   </button>
                 );
               })}
@@ -206,7 +206,7 @@ export default function PlannerTab({ data }) {
         {/* budget and options */}
         <div className="mt-4 grid gap-4 rounded-[6px] border border-line bg-bg/60 p-4 sm:p-5">
           <div>
-            <div className="flex justify-between font-mono text-[11px] uppercase tracking-[0.1em] text-text3"><span>Squad £{value.toFixed(1)}m + bank</span><span>£{(value + (+bank || 0)).toFixed(1)}m</span></div>
+            <div className="flex justify-between font-medium text-[11px] text-text3"><span>Squad £{value.toFixed(1)}m + bank</span><span>£{(value + (+bank || 0)).toFixed(1)}m</span></div>
             <div className="mt-2 flex h-1.5 overflow-hidden rounded-full bg-raised">
               <i className="block bg-text2" style={{ width: `${Math.min(100, value)}%` }} /><i className="block bg-mint" style={{ width: `${Math.min(100 - Math.min(100, value), +bank || 0)}%` }} />
             </div>
@@ -224,7 +224,7 @@ export default function PlannerTab({ data }) {
           <div className="flex flex-wrap items-center gap-2 text-sm text-text2">Chips left
             {[["tc", "Triple captain"], ["bb", "Bench boost"], ["fh", "Free hit"], ["wc", "Wildcard"]].map(([k, l]) => (
               <button key={k} onClick={() => setHave((h) => ({ ...h, [k]: !h[k] }))} aria-pressed={have[k]}
-                className={`rounded-[3px] border px-2 py-1 font-mono text-[11px] uppercase tracking-[0.06em] ${have[k] ? "border-mint/60 text-mint" : "border-line2 text-text3 line-through"}`}>{l}</button>
+                className={`rounded-[3px] border px-2 py-1 font-medium text-[11px] ${have[k] ? "border-mint/60 text-mint" : "border-line2 text-text3 line-through"}`}>{l}</button>
             ))}
           </div>
           <p className="text-xs leading-relaxed text-text3">Prices are current prices. If a player has risen since you bought him, FPL sells him for up to £0.3m less, so lower the bank to match. Your squad is saved in this browser.</p>
@@ -234,8 +234,8 @@ export default function PlannerTab({ data }) {
       {/* ---------------- plan */}
       <div className="min-w-0">
         <div className="flex items-center justify-between">
-          <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Five-week plan, {range}</div>
-          {busy && <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.1em] text-text3"><i className="h-1.5 w-1.5 animate-pulse rounded-full bg-mint" />Searching</div>}
+          <div className="font-medium text-[11px] text-text3">Five-week plan, {range}</div>
+          {busy && <div className="flex items-center gap-2 font-medium text-[11px] text-text3"><i className="h-1.5 w-1.5 animate-pulse rounded-full bg-mint" />Searching</div>}
         </div>
         {problem && !out && (
           <div className="mt-4 rounded-[6px] border border-line bg-bg/60 p-6">
@@ -269,7 +269,7 @@ function Summary({ out, range }) {
     <div className="grid grid-cols-3 overflow-hidden rounded-[6px] border border-line bg-bg/60">
       {[["Keep the squad", base.toFixed(1), "no transfers"], ["With the plan", plan.toFixed(1), `${moves} transfer${moves === 1 ? "" : "s"}${hits ? `, -${hits} in hits` : ""}`], ["Difference", sg(plan - base), range]].map(([k, v, n], i) => (
         <div key={k} className={`p-4 sm:p-5 ${i ? "border-l border-line" : ""}`}>
-          <div className="font-mono text-[10px] uppercase tracking-[0.12em] text-text3">{k}</div>
+          <div className="font-medium text-[10px] text-text3">{k}</div>
           <div className={`num mt-2 font-display text-[28px] font-medium leading-none sm:text-[34px] ${i === 2 ? "text-mint" : ""}`}>{v}</div>
           <div className="mt-1.5 font-mono text-[11px] text-text3">{n}</div>
         </div>
@@ -282,12 +282,12 @@ function Timeline({ out, gws, name }) {
   const log = out.res.best.log, top = Math.max(...log.map((l) => l.score), ...out.res.base);
   return (
     <div className="rounded-[6px] border border-line bg-bg/60 p-4 sm:p-5">
-      <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Week by week</div>
+      <div className="font-medium text-[11px] text-text3">Week by week</div>
       <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-5">
         {log.map((l, i) => (
           <motion.div key={l.gw} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.05 }}
             className={`flex flex-col rounded-[4px] border p-3 ${l.moves.length ? "border-mint/40" : "border-line"}`}>
-            <div className="flex items-baseline justify-between font-mono text-[11px] uppercase tracking-[0.08em]"><span className="text-text">GW{l.gw}</span><span className="text-text3">{l.ftBefore} FT</span></div>
+            <div className="flex items-baseline justify-between font-medium text-[11px]"><span className="text-text">GW{l.gw}</span><span className="text-text3">{l.ftBefore} FT</span></div>
             <div className="mt-2 min-h-[44px] space-y-1 text-[12px]">
               {l.moves.length ? l.moves.map((m) => <div key={m.in} className="leading-tight"><span className="text-rose">{name(m.out)}</span> <span className="text-text3">→</span> <span className="text-mint">{name(m.in)}</span></div>)
                 : <div className="text-text3">Roll the transfer</div>}
@@ -301,7 +301,7 @@ function Timeline({ out, gws, name }) {
           </motion.div>
         ))}
       </div>
-      <div className="mt-3 flex gap-5 font-mono text-[10px] uppercase tracking-[0.1em] text-text3">
+      <div className="mt-3 flex gap-5 font-medium text-[10px] text-text3">
         <span className="flex items-center gap-1.5"><i className="h-2 w-2 bg-line2" />No transfers</span><span className="flex items-center gap-1.5"><i className="h-2 w-2 bg-mint" />Plan</span>
       </div>
     </div>
@@ -314,7 +314,7 @@ function NowMoves({ out, data, gws, name, openPop }) {
   if (!moves.length) return <div className="rounded-[6px] border border-line bg-bg/60 p-5 text-sm text-text2">No single transfer adds points over these five weeks. Rolling the transfer is the right call.</div>;
   return (
     <div className="rounded-[6px] border border-line bg-bg/60 p-4 sm:p-5">
-      <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Best single transfers this week</div>
+      <div className="font-medium text-[11px] text-text3">Best single transfers this week</div>
       <ul className="mt-3 divide-y divide-line">
         {moves.map((m, i) => {
           const a = data.byId[m.move.out], b = data.byId[m.move.in], top = Math.max(0.5, ...m.weeks.map(Math.abs));
@@ -365,13 +365,13 @@ function Chips({ out, name }) {
   };
   return (
     <div className="rounded-[6px] border border-line bg-bg/60 p-4 sm:p-5">
-      <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-text3">Chips</div>
+      <div className="font-medium text-[11px] text-text3">Chips</div>
       <ul className="mt-3 grid gap-2 sm:grid-cols-2">
         {out.chips.map((c) => {
           const [when, text, play] = say(c);
           return (
             <li key={c.chip} className={`rounded-[4px] border p-3 ${play ? "border-mint/50" : "border-line"}`}>
-              <div className="flex justify-between font-mono text-[11px] uppercase tracking-[0.08em]"><span>{c.chip}</span><span className={play ? "text-mint" : "text-text3"}>{play ? `Play ${when}` : "Hold"}</span></div>
+              <div className="flex justify-between font-medium text-[11px]"><span>{c.chip}</span><span className={play ? "text-mint" : "text-text3"}>{play ? `Play ${when}` : "Hold"}</span></div>
               <p className="mt-2 text-[13px] leading-snug text-text2">{text}</p>
             </li>
           );

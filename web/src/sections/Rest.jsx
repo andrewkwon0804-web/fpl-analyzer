@@ -11,14 +11,14 @@ import { useInView, usePinProgress, reduced } from "../lib/motion.js";
 const REPO = "https://github.com/andrewkwon0804-web/fpl-analyzer";
 
 export function Label({ children }) {
-  return <div className="font-mono text-[12px] uppercase tracking-[0.12em] text-text3">{children}</div>;
+  return <div className="font-medium text-[12px] text-text3">{children}</div>;
 }
 
 // a heading that rises out of a mask when it scrolls into view
 export function Title({ children, className = "" }) {
   const [ref, seen] = useInView();
   return (
-    <h2 ref={ref} className={`overflow-hidden pb-[0.08em] font-display text-[clamp(36px,5vw,76px)] font-medium leading-[1.02] tracking-[-0.04em] ${className}`}>
+    <h2 ref={ref} className={`overflow-hidden pb-[0.08em] font-display text-[clamp(50.4px,7.2vw,110.2px)] font-medium leading-[1.02]  ${className}`}>
       <span className="block transition-[transform,opacity,filter] duration-[1100ms] ease-[cubic-bezier(.2,.7,.1,1)]"
         style={{ transform: seen ? "none" : "translateY(70%)", opacity: seen ? 1 : 0, filter: seen ? "none" : "blur(6px)" }}>{children}</span>
     </h2>
@@ -50,7 +50,7 @@ export function LastGameweek({ data }) {
         {cells.map(([k, v, note], i) => (
           <Fade key={k} delay={i * 80} className={`py-7 sm:px-6 ${i ? "border-t border-line sm:border-t-0 lg:border-l" : ""} ${i === 2 ? "sm:border-l-0 lg:border-l" : ""} ${i % 2 ? "sm:border-l" : ""}`}>
             <Label>{k}</Label>
-            <div className={`mt-3 font-display text-[56px] font-medium leading-none tracking-[-0.03em] ${i === 0 ? "text-mint" : ""}`}><Count to={v} /></div>
+            <div className={`mt-3 font-display text-[56px] font-medium leading-none  ${i === 0 ? "text-mint" : ""}`}><Count to={v} /></div>
             <div className="mt-2 font-mono text-[12px] text-text3">{note}</div>
           </Fade>
         ))}
@@ -100,7 +100,7 @@ export function TrackRecord({ data }) {
             </div>
           </div>
           <div className="relative">
-            <div ref={(e) => (refs.current.gw = e)} className="absolute right-0 top-0 font-mono text-[12px] uppercase tracking-[0.12em] text-text3">GW1</div>
+            <div ref={(e) => (refs.current.gw = e)} className="absolute right-0 top-0 font-medium text-[12px] text-text3">GW1</div>
             <svg viewBox={`0 0 ${W} ${H}`} className="w-full lg:min-h-[52vh]" role="img" aria-label="Running points total for the model and the simple rule">
               {[0.25, 0.5, 0.75, 1].map((f) => <line key={f} x1="40" x2={W - 40} y1={Y(top * f / 1.08)} y2={Y(top * f / 1.08)} stroke="rgb(var(--line))" />)}
               {model.map(([g], i) => <text key={g} x={X(i)} y={H - 10} textAnchor="middle" className="fill-text3 font-mono text-[13px]">GW{g}</text>)}
@@ -109,7 +109,7 @@ export function TrackRecord({ data }) {
                 style={{ filter: "drop-shadow(0 0 8px rgb(var(--mint) / .6))" }} />
               {model.map(([g, v], i) => <circle key={g} ref={(e) => ((refs.current.dots ||= [])[i] = e)} cx={X(i)} cy={Y(v)} r="5" fill="rgb(var(--mint))" style={{ opacity: 0, transition: "opacity .3s" }} />)}
             </svg>
-            <div className="mt-3 flex gap-6 font-mono text-[11px] uppercase tracking-[0.12em] text-text3">
+            <div className="mt-3 flex gap-6 font-medium text-[11px] text-text3">
               <span className="flex items-center gap-2"><i className="h-[2px] w-5 bg-mint" />Model</span><span className="flex items-center gap-2"><i className="h-[2px] w-5 bg-text3" />Simple rule</span>
             </div>
           </div>
@@ -173,7 +173,7 @@ export function Findings({ data }) {
                     <div key={k} className="flex items-end gap-5">
                       {k > 0 && <span className="pb-3 text-[28px] text-text3">→</span>}
                       <div>
-                        <div className={`num font-display text-[clamp(48px,5vw,76px)] font-medium leading-[0.9] tracking-[-0.04em] ${k === 0 ? "text-text" : "text-mint"}`}>{v}</div>
+                        <div className={`num font-display text-[clamp(67.2px,7.2vw,110.2px)] font-medium leading-[0.9]  ${k === 0 ? "text-text" : "text-mint"}`}>{v}</div>
                         <div className="mt-2 text-[12px] text-text3">{it.statLabel[k]}</div>
                       </div>
                     </div>
@@ -201,10 +201,10 @@ export function TopPicks({ data }) {
     <section id="picks" data-tint="56 225 168" data-tint2="70 120 255" data-tx="80%" className="page relative py-32 lg:py-44">
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div><Label>Gameweek {data.meta.gw}</Label><Title className="mt-4">The top ten.</Title></div>
-        <a href="./dashboard.html#players" className="font-mono text-[12px] uppercase tracking-[0.12em] text-text2 hover:text-text">All {data.players.length} players ›</a>
+        <a href="./dashboard.html#players" className="font-medium text-[12px] text-text2 hover:text-text">All {data.players.length} players ›</a>
       </div>
       <div className="mt-12 border-t border-line">
-        <div className="grid grid-cols-[40px_minmax(0,1fr)_120px_80px] gap-4 border-b border-line py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-text3 sm:grid-cols-[48px_minmax(0,1.4fr)_80px_80px_minmax(0,1fr)_90px]">
+        <div className="grid grid-cols-[40px_minmax(0,1fr)_120px_80px] gap-4 border-b border-line py-3 font-medium text-[11px] text-text3 sm:grid-cols-[48px_minmax(0,1.4fr)_80px_80px_minmax(0,1fr)_90px]">
           <span>#</span><span>Player</span><span className="max-sm:hidden">Club</span><span className="max-sm:hidden">Price</span><span>Next {gws.length}</span><span className="text-right">Pts</span>
         </div>
         {top.map((p, i) => {
@@ -308,7 +308,7 @@ export function Closing({ data }) {
     <section ref={ref} data-tint="56 225 168" data-tint2="70 120 255" data-tx="50%" data-glow="0.6" className="relative overflow-hidden py-28 lg:py-40">
       <div className="page text-center">
         <Label>Gameweek {data.meta.gw}</Label>
-        <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(44px,7.5vw,128px)] font-medium leading-none tracking-[-0.05em]">
+        <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(61.6px,10.9vw,185.6px)] font-medium leading-none ">
           Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3">›</span>
         </a>
         <p className="mx-auto mt-6 max-w-[540px] text-[15px] leading-relaxed text-text2">Every player's prediction, the model's own FPL team, a transfer planner for the next five gameweeks, and the analysis behind the findings.</p>
@@ -352,11 +352,11 @@ export function Footer({ data }) {
           </div>
         ))}
       </div>
-      <div className="page flex flex-wrap justify-between gap-3 border-t border-line pb-[max(24px,env(safe-area-inset-bottom))] pt-6 font-mono text-[11px] uppercase tracking-[0.1em] text-text3">
+      <div className="page flex flex-wrap justify-between gap-3 border-t border-line pb-[max(24px,env(safe-area-inset-bottom))] pt-6 font-medium text-[11px] text-text3">
         <span>Data: {m.source || "open FPL archive"}{when && `, ${when}`}</span><span>Not affiliated with the Premier League or FPL</span>
       </div>
       <div aria-hidden className="pointer-events-none select-none overflow-hidden">
-        <div className="page translate-y-[18%] whitespace-nowrap font-display text-[clamp(64px,15.5vw,250px)] font-medium leading-none tracking-[-0.06em] text-text/[.06]">FPL Points Lab</div>
+        <div className="page translate-y-[18%] whitespace-nowrap font-display text-[clamp(89.6px,22.5vw,362.5px)] font-medium leading-none  text-text/[.06]">FPL Points Lab</div>
       </div>
     </footer>
   );

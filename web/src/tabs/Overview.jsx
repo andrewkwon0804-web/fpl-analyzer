@@ -134,7 +134,7 @@ export function LookupTab({ data, playerId, setPlayerId }) {
       <PlayerSelect players={data.players} value={p} onPick={(x) => setPlayerId(x.id)} placeholder="Type a player's name" label="Player" className="max-w-[420px]" />
       <div className="mt-8 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h2 className="font-display text-[clamp(36px,4.5vw,64px)] font-medium leading-none tracking-[-0.03em]">{p.name}</h2>
+          <h2 className="font-display text-[clamp(50.4px,6.5vw,92.8px)] font-medium leading-none ">{p.name}</h2>
           <p className="mt-2 text-text3">{p.team}, {p.pos}, £{p.price.toFixed(1)}m{data.rank[p.id] && ` · #${data.rank[p.id]} this week`}</p>
         </div>
         {p.chance !== null && p.chance < 100 && <p className="rounded-lg border border-amber/30 bg-amber/10 px-3 py-2 text-sm"><b className="text-amber">{p.chance}% to play.</b> {p.news}</p>}
