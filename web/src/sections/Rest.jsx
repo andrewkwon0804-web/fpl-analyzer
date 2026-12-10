@@ -309,7 +309,7 @@ export function Closing({ data }) {
       <div className="page text-center">
         <Label>Gameweek {data.meta.gw}</Label>
         <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(61.6px,10.9vw,185.6px)] leading-none ">
-          Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3">›</span>
+          Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3 max-sm:hidden">›</span>
         </a>
         <p className="mx-auto mt-6 max-w-[540px] text-[15px] leading-relaxed text-text2">Every player's prediction, the model's own FPL team, a transfer planner for the next five gameweeks, and the analysis behind the findings.</p>
       </div>
