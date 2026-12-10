@@ -126,15 +126,15 @@ export function Findings({ data }) {
   const mid = A.value.tiers.filter((r) => r.position === "MID"), crowd = Object.fromEntries(A.crowd.map((r) => [r.grp, r.points]));
   const FDR = { 1: "#1f8a5b", 2: "#2f6f52", 3: "rgb(var(--text3))", 4: "#7a3b45", 5: "#a3333f" };
   const items = [
-    { href: "#analysis-fdr", title: `Defenders average ${def[0].points.toFixed(1)} points in the easiest fixtures and ${def[def.length - 1].points.toFixed(1)} in the hardest.`,
+    { href: "#analysis-fdr", stat: [def[0].points.toFixed(1), def[def.length - 1].points.toFixed(1)], statLabel: ["easiest fixtures", "hardest"], title: `Defenders average ${def[0].points.toFixed(1)} points in the easiest fixtures and ${def[def.length - 1].points.toFixed(1)} in the hardest.`,
       body: "Defenders with 60+ minutes, by FPL's difficulty rating, 2022-23 to 2025-26.", chart: <Bars rows={def.map((r) => ({ label: `FDR ${r.fdr}`, value: r.points, color: FDR[r.fdr] }))} /> },
-    { href: "#analysis-xg", title: "Scoring above xG doesn't last into the second half of a season.",
+    { href: "#analysis-xg", stat: [(hot.first_half > 0 ? "+" : "") + hot.first_half.toFixed(2), (hot.second_half > 0 ? "+" : "") + hot.second_half.toFixed(2)], statLabel: ["first half", "second half"], title: "Scoring above xG doesn't last into the second half of a season.",
       body: "Goals minus xG per 90. The players furthest above it in gameweeks 1-19 were level with it in 20-38.",
       chart: <HBars fmt={(v) => (v > 0 ? "+" : "") + v.toFixed(2)} rows={[{ label: "Hot, GW1-19", value: hot.first_half, color: "rgb(var(--mint))" }, { label: "Hot, GW20-38", value: hot.second_half, color: "rgb(var(--mint) / .4)" },
         { label: "Cold, GW1-19", value: cold.first_half, color: "rgb(var(--rose))" }, { label: "Cold, GW20-38", value: cold.second_half, color: "rgb(var(--rose) / .4)" }]} /> },
-    { href: "#analysis-value", title: "Expensive midfielders score more per 90, at about the same value per £m.",
+    { href: "#analysis-value", stat: [mid[0].points_per_90.toFixed(1), mid[mid.length - 1].points_per_90.toFixed(1)], statLabel: ["under £5m", "£10.5m+"], title: "Expensive midfielders score more per 90, at about the same value per £m.",
       body: "Points per 90 for midfielders by price band, 2022-23 to 2025-26.", chart: <Bars rows={mid.map((r, i) => ({ label: ["<£5", "£5-6.5", "£6.5-8.5", "£8.5-10.5", "£10.5+"][r.tier - 1], value: r.points_per_90, color: `rgb(var(--mint) / ${0.35 + i * 0.16})` }))} /> },
-    { href: "#analysis-crowd", title: "The most transferred-in players score about the same as the most transferred-out.",
+    { href: "#analysis-crowd", stat: [crowd["Top 10 transferred in"].toFixed(2), crowd["Top 10 transferred out"].toFixed(2)], statLabel: ["transferred in", "out"], title: "The most transferred-in players score about the same as the most transferred-out.",
       body: "Average points that gameweek, every gameweek since 2022-23. The most owned scored the most.",
       chart: <Bars fmt={(v) => v.toFixed(2)} rows={[{ label: "Top 10 in", value: crowd["Top 10 transferred in"], color: "rgb(var(--sky))" }, { label: "Top 10 out", value: crowd["Top 10 transferred out"], color: "rgb(var(--sky) / .45)" },
         { label: "Most owned", value: crowd["Top 10 most owned"], color: "rgb(var(--mint))" }, { label: "Everyone else", value: crowd["Everyone else who played"], color: "rgb(var(--line2))" }]} /> },
@@ -145,6 +145,13 @@ export function Findings({ data }) {
     const max = t.scrollWidth - t.parentElement.clientWidth;
     t.style.transform = `translate3d(${-p * max}px,0,0)`;
     if (bar.current) bar.current.style.transform = `scaleX(${p})`;
+    // the card nearest the middle of the screen is lit; the others step back
+    const mid = innerWidth / 2;
+    [...t.children].forEach((c) => {
+      const r = c.getBoundingClientRect(), d = Math.min(1, Math.abs(r.left + r.width / 2 - mid) / (innerWidth * 0.6));
+      c.style.opacity = String(1 - d * 0.55);
+      c.style.transform = `scale(${1 - d * 0.06})`;
+    });
   }, []);
   const ref = usePinProgress(onProgress);
   return (
@@ -157,11 +164,24 @@ export function Findings({ data }) {
         <div className="mt-10 overflow-hidden pl-4 sm:pl-8 lg:pl-14">
           <div ref={track} className="flex w-max gap-5 pr-[10vw] will-change-transform">
             {items.map((it, i) => (
-              <a key={it.href} href={`./dashboard.html${it.href}`} className="group flex w-[min(86vw,620px)] flex-col border border-line bg-bg/70 p-7 backdrop-blur transition-colors hover:border-line2 sm:p-9">
+              <a key={it.href} href={`./dashboard.html${it.href}`}
+                onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); e.currentTarget.style.setProperty("--x", `${e.clientX - r.left}px`); e.currentTarget.style.setProperty("--y", `${e.clientY - r.top}px`); }}
+                className="spot group relative flex w-[min(86vw,640px)] flex-col overflow-hidden rounded-[10px] border border-line bg-bg/75 p-7 backdrop-blur-md transition-[border-color] duration-300 hover:border-line2 sm:p-9">
                 <div className="flex justify-between font-mono text-[12px] text-text3"><span>{String(i + 1).padStart(2, "0")} / 04</span><span className="transition-colors group-hover:text-mint">Full chart ›</span></div>
-                <h3 className="mt-6 text-[clamp(22px,2vw,28px)] font-medium leading-tight tracking-[-0.02em]">{it.title}</h3>
-                <p className="mt-3 font-mono text-[12px] leading-relaxed text-text3">{it.body}</p>
-                <div className="mt-auto pt-10">{it.chart}</div>
+                <div className="mt-7 flex items-end gap-5">
+                  {it.stat.map((v, k) => (
+                    <div key={k} className="flex items-end gap-5">
+                      {k > 0 && <span className="pb-3 text-[28px] text-text3">→</span>}
+                      <div>
+                        <div className={`num font-display text-[clamp(48px,5vw,76px)] font-medium leading-[0.9] tracking-[-0.04em] ${k === 0 ? "text-text" : "text-mint"}`}>{v}</div>
+                        <div className="mt-2 text-[12px] text-text3">{it.statLabel[k]}</div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                <h3 className="mt-7 text-[clamp(19px,1.7vw,24px)] font-medium leading-snug tracking-[-0.015em]">{it.title}</h3>
+                <p className="mt-3 text-[13px] leading-relaxed text-text3">{it.body}</p>
+                <div className="mt-auto pt-8">{it.chart}</div>
               </a>
             ))}
           </div>
