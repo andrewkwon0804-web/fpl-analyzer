@@ -295,9 +295,9 @@ export function RangeFigure({ R }) {
         <div className="flex flex-col gap-6 self-start rounded-[4px] border border-line bg-surface/60 p-4">
           <div>
             <label htmlFor="range-pick" className="mono-label text-[10px] text-text3">Predicted points</label>
-            <div className="num mt-1 font-display text-[44px] font-medium leading-none ">{s.pbin.toFixed(1)}</div>
+            <div className="num mt-1 font-display text-[44px] leading-none ">{s.pbin.toFixed(1)}</div>
             <input id="range-pick" type="range" min={0} max={rows.length - 1} value={i} onChange={(e) => setI(+e.target.value)}
-              className="mt-4 w-full accent-[#20AD7D]" aria-valuetext={`${s.pbin.toFixed(1)} predicted points`} />
+              className="mt-4 w-full accent-[#E8A33D]" aria-valuetext={`${s.pbin.toFixed(1)} predicted points`} />
           </div>
           <dl className="grid gap-2.5 text-[13px] leading-snug text-text2">
             <div><dt className="inline text-text">Typical score: </dt><dd className="inline">{pos(s.p50)} (average {s.mean.toFixed(1)})</dd></div>

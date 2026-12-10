@@ -8,7 +8,7 @@ import { CountUp } from "../components/ui.jsx";
 
 export const Box = ({ children, className = "", title, hint }) => (
   <div className={`corners p-5 sm:p-6 ${className}`}>
-    {title && <h3 className="font-display text-[19px] font-medium">{title}</h3>}
+    {title && <h3 className="font-display text-[19px]">{title}</h3>}
     {hint && <p className="mt-1 text-sm text-text3">{hint}</p>}
     {children}
   </div>
@@ -17,7 +17,7 @@ export const Box = ({ children, className = "", title, hint }) => (
 export const Stat = ({ label, tag, value, good, children, decimals = 0, count = true }) => (
   <div className="corners p-5 sm:p-6">
     <div className="mono-label flex justify-between gap-3 text-[10px] text-text3"><span>{label}</span>{tag && <span>{tag}</span>}</div>
-    <div className={`num mt-3 font-display text-[40px] font-medium leading-none ${good ? "text-mint" : ""}`}>
+    <div className={`num mt-3 font-display text-[40px] leading-none ${good ? "text-mint" : ""}`}>
       {count && typeof value === "number" ? <CountUp to={value} decimals={decimals} /> : value}
     </div>
     {children && <p className="mt-3 text-sm leading-relaxed text-text2">{children}</p>}
@@ -134,7 +134,7 @@ export function LookupTab({ data, playerId, setPlayerId }) {
       <PlayerSelect players={data.players} value={p} onPick={(x) => setPlayerId(x.id)} placeholder="Type a player's name" label="Player" className="max-w-[420px]" />
       <div className="mt-8 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h2 className="font-display text-[clamp(50.4px,6.5vw,92.8px)] font-medium leading-none ">{p.name}</h2>
+          <h2 className="font-display text-[clamp(50.4px,6.5vw,92.8px)] leading-none ">{p.name}</h2>
           <p className="mt-2 text-text3">{p.team}, {p.pos}, £{p.price.toFixed(1)}m{data.rank[p.id] && ` · #${data.rank[p.id]} this week`}</p>
         </div>
         {p.chance !== null && p.chance < 100 && <p className="rounded-lg border border-amber/30 bg-amber/10 px-3 py-2 text-sm"><b className="text-amber">{p.chance}% to play.</b> {p.news}</p>}

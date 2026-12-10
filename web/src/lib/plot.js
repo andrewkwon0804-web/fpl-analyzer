@@ -6,16 +6,16 @@ import * as Plot from "@observablehq/plot";
 export { Plot };
 
 // Series colours, checked with a colour-blindness validator against the dark surface
-// (lightness band, chroma, deutan/protan/tritan separation, contrast). Brand mint is too
-// light for chart marks on near-black, so charts use a deeper step of the same hue.
+// (lightness band, chroma, deutan/protan/tritan separation, contrast). The model takes the
+// site's floodlight amber at a slightly deeper step; greys follow the green-tinted tokens.
 export const C = {
-  model: "#20AD7D", season: "#5A82FF", form: "#BB8B25",
-  ceiling: "rgb(120 125 132)", muted: "rgb(120 125 132)", text: "rgb(168 172 178)", ink: "rgb(240 241 242)",
+  model: "#E8A33D", season: "#5A82FF", form: "#B26BE0",
+  ceiling: "rgb(118 140 126)", muted: "rgb(118 140 126)", text: "rgb(170 186 174)", ink: "rgb(240 244 234)",
   bad: "#E0566A",
 };
 // Five categorical slots for charts built on the fly (the SQL lab), in this fixed order;
 // a sixth category and beyond fold into "Other" in grey.
-export const CAT = ["#20AD7D", "#5A82FF", "#BB8B25", "#B26BE0", "#E0566A"];
+export const CAT = ["#E8A33D", "#5A82FF", "#B26BE0", "#20AD7D", "#E0566A"];
 export const METHOD = { Model: C.model, "Season average": C.season, "Form (last 5 GW avg)": C.form, "Perfect hindsight": C.ceiling };
 export const SHORT = { Model: "Model", "Season average": "Season avg", "Form (last 5 GW avg)": "Form", "Perfect hindsight": "Hindsight" };
 

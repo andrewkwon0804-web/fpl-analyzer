@@ -82,12 +82,18 @@ export default function Record({ data }) {
             <p className="mt-5 max-w-[46ch] text-[15px] leading-relaxed text-text2">
               Each week both pick their best eleven: the model from its predictions, the rule from each player's average so far. Scroll to play the season.
             </p>
-            <div className="mt-8 grid grid-cols-3 border-y border-line">
-              <div className="py-5 pr-4"><Label>Model</Label><div className="num mt-2 font-display text-[44px] font-medium leading-none text-mint">{focus ? focus.total : 0}</div></div>
-              <div className="border-l border-line py-5 pl-4 pr-4"><Label>Rule</Label><div className="num mt-2 font-display text-[44px] font-medium leading-none">{focus ? focus.ruleTotal : 0}</div></div>
-              <div className="border-l border-line py-5 pl-4"><Label>Lead</Label><div className={`num mt-2 font-display text-[44px] font-medium leading-none ${focus && focus.lead < 0 ? "text-rose" : ""}`}>{focus ? sg(focus.lead) : 0}</div></div>
+            {/* the season so far, on the stadium scoreboard */}
+            <div className="scoreboard mt-8 rounded-[8px] border border-line2 px-5 pb-4 pt-5 sm:px-7">
+              <div className="grid grid-cols-[1fr_auto_1fr] items-end gap-3">
+                <div><div className="text-[13px] font-medium text-text3">Model</div><div className="num lit mt-1 font-display text-[clamp(64px,6.4vw,116px)] leading-[0.82] text-mint">{focus ? focus.total : 0}</div></div>
+                <div className="pb-2 font-display text-[clamp(40px,3.6vw,64px)] leading-none text-text3" aria-hidden>:</div>
+                <div className="text-right"><div className="text-[13px] font-medium text-text3">Simple rule</div><div className="num mt-1 font-display text-[clamp(64px,6.4vw,116px)] leading-[0.82]">{focus ? focus.ruleTotal : 0}</div></div>
+              </div>
+              <div className="mt-4 flex justify-between border-t border-line pt-3 text-[13px] text-text2">
+                <span>{focus ? `Through gameweek ${focus.gw}` : "Before gameweek 1"}</span>
+                <span className={`num font-medium ${focus && focus.lead < 0 ? "text-rose" : "text-text"}`}>{focus ? `${focus.lead < 0 ? "Rule" : "Model"} ahead by ${Math.abs(focus.lead)}` : ""}</span>
+              </div>
             </div>
-            <div className="mt-2 font-medium text-[11px] text-text3">{focus ? `Through gameweek ${focus.gw}` : "Before gameweek 1"}</div>
             <div className="mt-6 grid gap-2.5 text-[13.5px] leading-relaxed text-text2" style={{ opacity: Math.min(1, Math.max(0, (k - n + 0.6) / 0.6)) }}>
               <p>Over the season the model's picks average {sg(xi.edge)} points a week more, but the range is still wide ({sg(xi.lo)} to {sg(xi.hi)}), so it's {xi.sure ? "a clear lead" : "too early to call"}. On 2025-26, which it never saw, the lead was {data.last_season_edge} points.</p>
               {data.ledger?.scored?.length > 0 && (
@@ -104,16 +110,16 @@ export default function Record({ data }) {
               aria-label={`Weekly points for the model and the simple rule over ${n} gameweeks, with the running lead. After gameweek ${last.gw} the model leads by ${last.lead}.`}
               onMouseLeave={() => setHover(null)}>
               {/* running lead */}
-              <text x={L} y={leadTop - 14} className="fill-text3 font-mono text-[12px]">RUNNING LEAD</text>
+              <text x={L} y={leadTop - 14} className="fill-text3 text-[13px]">Running lead</text>
               <line x1={L} x2={W - R} y1={zero} y2={zero} stroke="rgb(var(--line2))" />
               <path d={area} fill="url(#leadFill)" />
               <path d={leadPath} fill="none" stroke="rgb(var(--mint))" strokeWidth="2.5" strokeLinejoin="round" />
               {leadPts.length > 0 && <circle cx={leadPts.at(-1)[0]} cy={leadPts.at(-1)[1]} r="5" fill="rgb(var(--mint))" />}
               <defs>
-                <linearGradient id="leadFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="rgb(56 225 168)" stopOpacity=".28" /><stop offset="1" stopColor="rgb(56 225 168)" stopOpacity="0" /></linearGradient>
+                <linearGradient id="leadFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="rgb(var(--mint))" stopOpacity=".28" /><stop offset="1" stopColor="rgb(var(--mint))" stopOpacity="0" /></linearGradient>
               </defs>
               {/* weekly bars */}
-              <text x={L} y={barTop - 22} className="fill-text3 font-mono text-[12px]">POINTS EACH GAMEWEEK</text>
+              <text x={L} y={barTop - 22} className="fill-text3 text-[13px]">Points each gameweek</text>
               {[0.25, 0.5, 0.75].map((f) => <line key={f} x1={L} x2={W - R} y1={yb(maxPts * f)} y2={yb(maxPts * f)} stroke="rgb(var(--line))" strokeDasharray="2 4" />)}
               <line x1={L} x2={W - R} y1={barBot} y2={barBot} stroke="rgb(var(--line2))" />
               {weeks.map((w, i) => {

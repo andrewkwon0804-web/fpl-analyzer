@@ -323,7 +323,7 @@ export default function LeagueBall({ data, track, heroText }) {
         ))}
       </div>
       <div ref={chartText} className="page pointer-events-none absolute inset-x-0 top-24 lg:top-28" style={{ opacity: 0 }}>
-        <h2 className="max-w-[18ch] font-display text-[clamp(42px,5.2vw,81.2px)] font-medium leading-[1.02] ">How the 20 clubs stack up for gameweek {data.meta.gw}.</h2>
+        <h2 className="max-w-[18ch] font-display text-[clamp(42px,5.2vw,81.2px)] leading-[1.02] ">How the 20 clubs stack up for gameweek {data.meta.gw}.</h2>
         <p className="mt-4 max-w-[52ch] text-[15px] leading-relaxed text-text2 max-md:hidden">
           The same 20 panels, now ranked. Each bar adds up a club's eleven best predicted players. Its colour is how hard the next game is, green easy to red hard. {leader.team} lead on {leader.xi.toFixed(1)}; {last.team} are last on {last.xi.toFixed(1)}.
         </p>

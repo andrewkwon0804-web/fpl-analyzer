@@ -15,7 +15,7 @@ function Find({ href, title, body, link, wide, delay, children }) {
   return (
     <Reveal delay={delay} className={`min-w-0 ${wide ? "lg:col-span-7" : "lg:col-span-5"}`}>
       <a href={href} className="corners group flex h-full flex-col p-7 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-line2 lg:p-9">
-        <h3 className="font-display text-[clamp(29.4px,2.6vw,39.1px)] font-medium leading-tight ">{title}</h3>
+        <h3 className="font-display text-[clamp(29.4px,2.6vw,39.1px)] leading-tight ">{title}</h3>
         <p className="mt-3 text-[15px] leading-relaxed text-text2">{body}</p>
         <div className="mt-auto pt-8">{children}</div>
         <span className="mt-6 text-sm text-mint">{link} <span className="inline-block transition-transform group-hover:translate-x-1">›</span></span>
@@ -34,7 +34,7 @@ export function Findings({ data }) {
   return (
     <section id="findings" data-scene="network" data-tint="106 168 255" data-tx="80%" className="page relative py-28 lg:py-40">
       <Kicker n="05">Findings</Kicker>
-      <SplitTitle text="Four questions, answered in SQL" className="max-w-[900px] font-display text-[clamp(50.4px,7.2vw,110.2px)] font-medium leading-[1] " />
+      <SplitTitle text="Four questions, answered in SQL" className="max-w-[900px] font-display text-[clamp(50.4px,7.2vw,110.2px)] leading-[1] " />
       <Reveal delay={150}><p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-text2">
         Each chart is one query over every Premier League match since 2022-23.
       </p></Reveal>
@@ -80,10 +80,10 @@ export function TopPicks({ data }) {
       onClick={(e) => open(p, e.currentTarget, `Ranked #${i + 1} by predicted points this week.`)}
       className="corners w-[230px] shrink-0 p-5 text-left transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-mint/50">
       <div className="flex justify-between text-xs text-text3"><span>#{i + 1}</span><span>{p.pos}</span></div>
-      <div className="mt-4 truncate font-display text-xl font-medium">{p.name}</div>
+      <div className="mt-4 truncate font-display text-xl">{p.name}</div>
       <div className="text-sm text-text3">{p.team}</div>
       <div className="mt-5 flex items-end justify-between">
-        <span className="num font-display text-[34px] font-medium leading-none text-mint">{p.pred.toFixed(1)}</span>
+        <span className="num font-display text-[34px] leading-none text-mint">{p.pred.toFixed(1)}</span>
         <span className="num text-sm text-text2">£{p.price.toFixed(1)}m</span>
       </div>
     </button>
@@ -92,7 +92,7 @@ export function TopPicks({ data }) {
     <section id="picks" data-scene="dust" data-tint="94 240 176" data-tx="50%" className="relative py-28 lg:py-36">
       <div className="page">
         <Kicker n="06">Top 14</Kicker>
-        <SplitTitle text={`The top 14 for gameweek ${data.meta.gw}`} className="max-w-[900px] font-display text-[clamp(50.4px,7.2vw,110.2px)] font-medium leading-[1] " />
+        <SplitTitle text={`The top 14 for gameweek ${data.meta.gw}`} className="max-w-[900px] font-display text-[clamp(50.4px,7.2vw,110.2px)] leading-[1] " />
         <Reveal delay={150}><p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-text2">
           Hover to pause. Click a card for the next five gameweeks.
         </p></Reveal>
@@ -136,7 +136,7 @@ export function FAQ() {
     <section id="faq" data-scene="none" data-tint="106 168 255" data-tx="20%" className="page relative grid gap-10 py-28 lg:grid-cols-[0.8fr_1.2fr] lg:py-40">
       <div>
         <Kicker n="07">Questions</Kicker>
-        <SplitTitle text="Questions" className="font-display text-[clamp(50.4px,7.2vw,110.2px)] font-medium leading-[1] " />
+        <SplitTitle text="Questions" className="font-display text-[clamp(50.4px,7.2vw,110.2px)] leading-[1] " />
       </div>
       <Reveal className="border-t border-line">{QA.map(([q, a]) => <Item key={q} q={q} a={a} />)}</Reveal>
     </section>
@@ -148,7 +148,7 @@ export function Closing({ data }) {
     <section data-scene="floor" data-tint="94 240 176" data-tx="50%" className="page relative py-24">
       <Reveal className="relative overflow-hidden rounded-[28px] border border-line2 bg-surface/60 px-6 py-20 text-center sm:px-12 lg:py-28">
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(60%_60%_at_50%_100%,rgb(var(--mint)/.16),transparent_70%)]" />
-        <SplitTitle text="Plan your next five gameweeks" className="relative font-display text-[clamp(56px,8.7vw,139.2px)] font-medium leading-[0.95] " />
+        <SplitTitle text="Plan your next five gameweeks" className="relative font-display text-[clamp(56px,8.7vw,139.2px)] leading-[0.95] " />
         <p className="relative mx-auto mt-6 max-w-[520px] text-text2">Enter your 15 players and the planner tests every legal transfer against predicted points for gameweeks {data.planGws[0]} to {data.planGws[data.planGws.length - 1]}.</p>
         <div className="relative mt-10 flex flex-wrap justify-center gap-3">
           <Button href="./dashboard.html#planner">Open the transfer planner</Button>
@@ -172,7 +172,7 @@ export function Footer({ data }) {
     <footer className="page relative pb-[max(24px,env(safe-area-inset-bottom))] pt-10">
       <div className="grid gap-10 border-t border-line pt-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
-          <div className="font-display font-semibold">FPL Points Lab</div>
+          <div className="font-display">FPL Points Lab</div>
           <p className="mt-3 max-w-[340px] text-sm leading-relaxed text-text3">Predicted Fantasy Premier League points for every player, rebuilt after each gameweek. Made by Andrew Kwon.</p>
         </div>
         {cols.map(([h, links]) => (

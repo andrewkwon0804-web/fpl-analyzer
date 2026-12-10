@@ -11,7 +11,7 @@ export function Head({ kicker, n, title, children }) {
   return (
     <div className="max-w-[820px]">
       <Kicker n={n}>{kicker}</Kicker>
-      <SplitTitle text={title} className="font-display text-[clamp(50.4px,7.2vw,110.2px)] font-medium leading-[1] " />
+      <SplitTitle text={title} className="font-display text-[clamp(50.4px,7.2vw,110.2px)] leading-[1] " />
       {children && <Reveal delay={150}><p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-text2">{children}</p></Reveal>}
     </div>
   );
@@ -71,7 +71,7 @@ export function LastGameweek({ data }) {
         {cells.filter((c) => c[1] !== null).map(([lbl, v, col, note], i) => (
           <Reveal key={lbl} delay={i * 70} className="bg-bg/85 p-6 lg:p-8">
             <div className="flex items-center gap-2 text-sm text-text2"><i className="h-2 w-2 rounded-full" style={{ background: col }} />{lbl}</div>
-            <CountUp to={v} className={`mt-3 block font-display text-[clamp(61.6px,7.2vw,104.4px)] font-medium leading-none  ${i === 0 ? "text-mint" : ""}`} />
+            <CountUp to={v} className={`mt-3 block font-display text-[clamp(61.6px,7.2vw,104.4px)] leading-none  ${i === 0 ? "text-mint" : ""}`} />
             <small className="text-text3">{note}</small>
           </Reveal>
         ))}
@@ -145,7 +145,7 @@ export function HowItWorks({ data }) {
               <div className="flex items-center gap-3 text-sm text-text3">
                 <span className="grid h-7 w-7 place-items-center rounded-full border border-line2 font-mono text-xs text-mint">{i + 1}</span>{tool}
               </div>
-              <h3 className="mt-5 font-display text-[clamp(33.6px,3.2vw,46.4px)] font-medium ">{title}</h3>
+              <h3 className="mt-5 font-display text-[clamp(33.6px,3.2vw,46.4px)] ">{title}</h3>
               <p className="mt-3 max-w-[560px] leading-relaxed text-text2">{body}</p>
               <span aria-hidden className="absolute -right-4 -top-8 font-display text-[160px] font-bold leading-none text-line/60 transition-colors group-hover:text-mint/10">{i + 1}</span>
             </Reveal>
@@ -177,7 +177,7 @@ export function TrackRecord({ data }) {
           {[["Model", "Model's team, total points", C.mint], ["Season average", "Simple rule's team, total points", C.grey]].map(([k, lbl, col], i) => (
             <Reveal key={k} delay={i * 80} className={`corners p-7 ${i === 0 ? "border-mint/30 shadow-[inset_0_0_60px_rgb(var(--mint)/.06)]" : ""}`}>
               <div className="flex items-center gap-2 text-sm text-text2"><i className="h-2 w-2 rounded-full" style={{ background: col }} />{lbl}</div>
-              <CountUp to={total(k)} className="mt-3 block font-display text-[64px] font-medium leading-none " />
+              <CountUp to={total(k)} className="mt-3 block font-display text-[64px] leading-none " />
             </Reveal>
           ))}
         </div>
@@ -189,7 +189,7 @@ export function TrackRecord({ data }) {
         {facts.map(([t, tag, v, body, good], i) => (
           <Reveal key={t} delay={i * 80} className="corners p-7">
             <div className="flex justify-between text-sm text-text2">{t}<span className="text-text3">{tag}</span></div>
-            <div className={`num mt-4 font-display text-[44px] font-medium leading-none ${good ? "text-mint" : ""}`}>{v}</div>
+            <div className={`num mt-4 font-display text-[44px] leading-none ${good ? "text-mint" : ""}`}>{v}</div>
             <p className="mt-3 text-[15px] leading-relaxed text-text2">{body}</p>
           </Reveal>
         ))}

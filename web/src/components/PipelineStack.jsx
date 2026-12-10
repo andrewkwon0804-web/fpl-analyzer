@@ -89,6 +89,7 @@ export default function PipelineStack({ data }) {
   useEffect(() => {
     const el = mount.current;
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setClearColor(0x020604, 1); // the bloom pass drops alpha, so clear to a colour that tone-maps to the page background
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.85;
     el.appendChild(renderer.domElement);
     const scene = new THREE.Scene();
@@ -98,10 +99,10 @@ export default function PipelineStack({ data }) {
     const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 100);
     scene.add(new THREE.AmbientLight(0xffffff, 0.25));
     const key = new THREE.DirectionalLight(0xffffff, 1.1); key.position.set(5, 9, 4); scene.add(key);
-    const rim = new THREE.PointLight(0x38e1a8, 30, 20); rim.position.set(-4, 2, -3); scene.add(rim);
+    const rim = new THREE.PointLight(0xffb84c, 26, 20); rim.position.set(-4, 2, -3); scene.add(rim);
 
     const slabGeo = new RoundedBoxGeometry(4, 0.2, 4, 6, 0.14);
-    const metal = new THREE.MeshPhysicalMaterial({ color: 0x7d8288, metalness: 0.85, roughness: 0.38, clearcoat: 0.4, clearcoatRoughness: 0.3 });
+    const metal = new THREE.MeshPhysicalMaterial({ color: 0x23362c, metalness: 0.6, roughness: 0.45, clearcoat: 0.4, clearcoatRoughness: 0.3 });
     const stack = new THREE.Group(); scene.add(stack);
     const mkSlab = (tex) => {
       const g = new THREE.Group();
@@ -115,11 +116,11 @@ export default function PipelineStack({ data }) {
     // layer 3: the model, a graph of glowing nodes floating between the features and the picks
     const graph = new THREE.Group(); stack.add(graph);
     const pts = Array.from({ length: 38 }, () => new THREE.Vector3((Math.random() - 0.5) * 3.4, (Math.random() - 0.5) * 0.35, (Math.random() - 0.5) * 3.4));
-    const nodeMat = new THREE.MeshBasicMaterial({ color: 0x9ff5d2, transparent: true });
+    const nodeMat = new THREE.MeshBasicMaterial({ color: 0xffd79a, transparent: true });
     pts.forEach((p) => { const s = new THREE.Mesh(new THREE.SphereGeometry(0.045 + Math.random() * 0.03, 12, 12), nodeMat); s.position.copy(p); graph.add(s); });
     const seg = [];
     pts.forEach((a, i) => pts.map((b, j) => [j, a.distanceTo(b)]).filter(([j]) => j > i).sort((u, v) => u[1] - v[1]).slice(0, 2).forEach(([j]) => seg.push(a, pts[j])));
-    const lineMat = new THREE.LineBasicMaterial({ color: 0x38e1a8, transparent: true, opacity: 0.7 });
+    const lineMat = new THREE.LineBasicMaterial({ color: 0xffb84c, transparent: true, opacity: 0.6 });
     graph.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(seg), lineMat));
 
     // picks: one pin per player in the best XI, rising out of the pitch
@@ -129,7 +130,7 @@ export default function PipelineStack({ data }) {
       const row = xi.filter((p) => p.pos === pos);
       row.forEach((p, i) => {
         const isCap = p.id === data.captain, h = p.pred * 0.16;
-        const mat = new THREE.MeshStandardMaterial({ color: isCap ? 0xffffff : 0x38e1a8, emissive: isCap ? 0xffffff : 0x38e1a8, emissiveIntensity: isCap ? 1.4 : 0.9 });
+        const mat = new THREE.MeshStandardMaterial({ color: isCap ? 0xffffff : 0xffb84c, emissive: isCap ? 0xffffff : 0xffb84c, emissiveIntensity: isCap ? 1.4 : 0.9 });
         const m = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1, 16), mat);
         m.position.set((i + 1) / (row.length + 1) * 3.2 - 1.6, 0, rowZ[pos]); slabs[3].add(m); pins.push([m, h, p]); m.userData.player = p;
         // a wider invisible cylinder around each pin so it's easy to hover and click
@@ -269,7 +270,7 @@ export default function PipelineStack({ data }) {
       <div className="sticky top-0 h-screen overflow-hidden">
         <div ref={head} className="page pointer-events-none absolute inset-x-0 top-28 z-10">
           <div className="mono-label text-text3">How it works</div>
-          <h2 className="mt-3 font-display text-[clamp(50.4px,6.7vw,104.4px)] font-medium leading-none ">Four layers, rebuilt every week.</h2>
+          <h2 className="mt-3 font-display text-[clamp(50.4px,6.7vw,104.4px)] leading-[0.88]">Four layers, rebuilt every week.</h2>
         </div>
         <div ref={mount} className="absolute inset-0 touch-pan-y [mask-image:linear-gradient(transparent,#000_14%,#000_86%,transparent)]" aria-label="A 3D stack showing the pipeline: data, features, model and picks" role="img" />
         <svg className="pointer-events-none absolute inset-0 h-full w-full max-md:hidden" aria-hidden>
@@ -278,16 +279,16 @@ export default function PipelineStack({ data }) {
         </svg>
         {layers.map((l, i) => (
           <div key={l.n} ref={(e) => (boxes.current[i] = e)} onMouseEnter={() => (uiHover.current = i)} onMouseLeave={() => (uiHover.current = -1)}
-            className={`absolute w-[min(360px,40vw)] border ${hover === i ? "border-mint/70 bg-surface/90" : "border-line2 bg-bg/80"} p-5 backdrop-blur transition-all duration-700 max-md:inset-x-4 max-md:!top-auto max-md:bottom-[88px] max-md:w-auto max-md:p-4
+            className={`absolute w-[min(360px,40vw)] rounded-[8px] border ${hover === i ? "border-mint/70 bg-surface/90" : "border-line2 bg-bg/80"} p-5 backdrop-blur transition-all duration-700 max-md:inset-x-4 max-md:!top-auto max-md:bottom-[88px] max-md:w-auto max-md:p-4
               ${l.side === "left" ? "md:left-[5vw]" : "md:right-[5vw]"} ${i < shown ? "opacity-100" : "pointer-events-none translate-y-4 opacity-0"}
               ${i < shown - 1 ? "max-md:opacity-0" : ""}`}
             style={{ top: `${[66, 52, 36, 22][i]}%` }}>
             <div className="flex items-center justify-between gap-4">
               <span className={`${hover === i ? "bg-mint" : "bg-text"} px-2 py-0.5 font-medium text-[11px] text-bg transition-colors`}>Layer {l.n}</span>
-              <span className="font-mono text-[15px]">{l.title}</span>
+              <span className="font-display text-[24px] leading-none">{l.title}</span>
             </div>
             <p className="mt-4 text-[15px] text-text">{l.head}</p>
-            <p className="mt-2 font-mono text-[12px] leading-relaxed text-text3">{l.body}</p>
+            <p className="mt-2 text-[13px] leading-relaxed text-text3">{l.body}</p>
             <a href={LINKS[i][0]} onClick={(e) => { if (LINKS[i][0].startsWith("#")) { e.preventDefault(); document.querySelector(LINKS[i][0])?.scrollIntoView({ behavior: "smooth" }); } }}
               className={`grid font-medium text-[12px] text-mint transition-[grid-template-rows,opacity,margin] duration-500 ${sel === i || hover === i ? "mt-4 grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
               <span className="overflow-hidden">{LINKS[i][1]} ›</span>

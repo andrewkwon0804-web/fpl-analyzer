@@ -114,7 +114,7 @@ export function Stat({ label, value, unit, sub, good }) {
   return (
     <div className="bg-bg/85 px-4 py-4 sm:px-5">
       <div className="mono-label text-[10px] text-text3">{label}</div>
-      <div className="num mt-2 flex items-baseline gap-1.5 font-display text-[clamp(42px,4.6vw,63.8px)] font-medium leading-none ">
+      <div className="num mt-2 flex items-baseline gap-1.5 font-display text-[clamp(42px,4.6vw,63.8px)] leading-none ">
         {value}{unit && <span className="text-[13px] font-normal tracking-normal text-text3">{unit}</span>}
       </div>
       {sub && <div className={`mt-2 text-[12px] leading-snug ${good ? "text-mint" : "text-text3"}`}>{sub}</div>}

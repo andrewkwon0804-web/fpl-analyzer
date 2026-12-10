@@ -270,7 +270,7 @@ function Summary({ out, range }) {
       {[["Keep the squad", base.toFixed(1), "no transfers"], ["With the plan", plan.toFixed(1), `${moves} transfer${moves === 1 ? "" : "s"}${hits ? `, -${hits} in hits` : ""}`], ["Difference", sg(plan - base), range]].map(([k, v, n], i) => (
         <div key={k} className={`p-4 sm:p-5 ${i ? "border-l border-line" : ""}`}>
           <div className="font-medium text-[10px] text-text3">{k}</div>
-          <div className={`num mt-2 font-display text-[28px] font-medium leading-none sm:text-[34px] ${i === 2 ? "text-mint" : ""}`}>{v}</div>
+          <div className={`num mt-2 font-display text-[28px] leading-none sm:text-[34px] ${i === 2 ? "text-mint" : ""}`}>{v}</div>
           <div className="mt-1.5 font-mono text-[11px] text-text3">{n}</div>
         </div>
       ))}

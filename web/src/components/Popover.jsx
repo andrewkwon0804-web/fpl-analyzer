@@ -59,11 +59,11 @@ function Body({ p, note, data, close }) {
       <button onClick={close} aria-label="Close" className="absolute right-2.5 top-2 h-8 w-8 rounded-full text-xl text-text3 hover:bg-raised hover:text-text">×</button>
       <div className="flex items-end justify-between gap-3 pr-6">
         <div>
-          <h4 className="font-display text-[22px] font-medium leading-tight">{p.name}</h4>
+          <h4 className="font-display text-[22px] leading-tight">{p.name}</h4>
           <span className="text-[13px] text-text3">{p.team}, {p.pos}, £{p.price.toFixed(1)}m</span>
         </div>
         <div className="text-right">
-          <b className="num block font-display text-[30px] font-medium leading-none text-mint">{p.pred.toFixed(1)}</b>
+          <b className="num block font-display text-[30px] leading-none text-mint">{p.pred.toFixed(1)}</b>
           <span className="text-[11px] text-text3">GW{data.meta.gw}</span>
         </div>
       </div>

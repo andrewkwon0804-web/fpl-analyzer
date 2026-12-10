@@ -40,7 +40,7 @@ export function Kicker({ children, n }) {
   const s = useSpring({ width: seen ? 28 : 0, opacity: seen ? 1 : 0, config: spring });
   return (
     <div ref={ref} className="mono-label mb-5 flex items-center gap-3 text-mint">
-      <animated.span style={{ opacity: s.opacity }} className="text-text3">//{n ? ` ${n}` : ""}</animated.span>
+      {n && <animated.span style={{ opacity: s.opacity }} className="num text-text3">{n}</animated.span>}
       <animated.span style={{ opacity: s.opacity }}>{children}</animated.span>
       <animated.span style={{ width: s.width }} className="h-px bg-mint/60" />
     </div>

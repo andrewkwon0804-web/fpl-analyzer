@@ -62,14 +62,14 @@ function Board({ data }) {
       <main className="relative z-10">
         <header className="page pt-28 lg:pt-32" data-tint="56 225 168" data-tint2="70 120 255" data-tx="85%" data-glow="0.55">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <Label>Dashboard · {m.season}</Label>
+            <Label>Dashboard, {m.season}</Label>
             <span className={`mono-label flex items-center gap-2 ${data.stale ? "text-amber" : "text-mint"}`}>
               <i className={`h-1.5 w-1.5 rounded-full ${data.stale ? "bg-amber" : "animate-pulse bg-mint"}`} />
               {data.stale ? `Data through GW${m.played}` : `GW${m.gw} picks live`}
             </span>
           </div>
           <div className="mt-6 grid items-end gap-6 lg:grid-cols-[auto_1fr]">
-            <h1 className="font-display text-[clamp(78.4px,11.6vw,185.6px)] font-medium leading-[0.85] ">Gameweek <span className="text-mint">{m.gw}</span></h1>
+            <h1 className="font-display text-[clamp(78.4px,11.6vw,185.6px)] leading-[0.85] ">Gameweek {m.gw}</h1>
             <Readout items={[["Players", data.players.length, true], ["Games through", `GW${m.played}`], ["Best XI cost", `£${m.xi_cost}m`], ["Updated", updated]]} />
           </div>
           {data.stale && <p className="mt-6 max-w-[760px] text-sm text-amber">Gameweek {m.gw} has started. These picks only use games through gameweek {m.played} and update on the next data refresh.</p>}

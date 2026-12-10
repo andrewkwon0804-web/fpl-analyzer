@@ -75,7 +75,7 @@ function PlayerChip({ p, captain, style, onOpen, ghost = false }) {
   return (
     <animated.button type="button" data-pid={p.id} onClick={(e) => onOpen(p, e.currentTarget)} style={style}
       className="group absolute w-[19%] max-w-[112px] -translate-x-1/2 -translate-y-1/2 text-center focus-visible:outline-none">
-      <div className={`relative mx-auto mb-1.5 grid h-11 w-11 place-items-center rounded-full border font-display text-[13px] font-medium transition-colors max-sm:h-9 max-sm:w-9 max-sm:text-[11px]
+      <div className={`relative mx-auto mb-1.5 grid h-11 w-11 place-items-center rounded-full border font-display text-[13px] transition-colors max-sm:h-9 max-sm:w-9 max-sm:text-[11px]
         ${ghost ? "border-dashed border-amber text-amber shadow-[0_0_24px_rgb(var(--amber)/.35)]" : captain ? "border-mint bg-raised text-mint shadow-[0_0_0_4px_rgb(var(--mint)/.08),0_0_24px_rgb(var(--mint)/.35)]" : "border-line2 bg-raised group-hover:border-mint group-focus-visible:border-mint"}`}>
         {p.short}
         {captain && <span className="absolute -right-1.5 -top-1 grid h-[18px] w-[18px] place-items-center rounded-full bg-mint text-[10px] font-bold text-bg">C</span>}

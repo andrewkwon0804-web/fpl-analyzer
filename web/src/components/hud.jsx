@@ -29,8 +29,8 @@ export function Rule() {
 
 export function Label({ n, children, className = "" }) {
   return (
-    <div className={`mono-label flex items-center gap-2 text-mint ${className}`}>
-      <span className="text-text3">//</span>{n && <span className="text-text3">{n}</span>}{children}
+    <div className={`mono-label flex items-center gap-2 text-text3 ${className}`}>
+      {n && <span>{n}</span>}{children}
     </div>
   );
 }

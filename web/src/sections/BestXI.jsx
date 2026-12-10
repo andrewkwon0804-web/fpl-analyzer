@@ -18,13 +18,13 @@ export default function BestXI({ data }) {
             <div className="mono-label text-text3">Captain</div>
             <button data-pid={cap.id} onClick={(e) => open(cap, e.currentTarget, "Highest predicted points this week, so his points are doubled.")}
               className="mt-3 flex w-full items-end justify-between text-left">
-              <span><span className="block font-display text-[32px] font-medium leading-none">{cap.name}</span><span className="text-sm text-text3">{cap.team}, £{cap.price.toFixed(1)}m</span></span>
-              <span className="num font-display text-[48px] font-medium leading-none text-mint">{cap.pred.toFixed(1)}</span>
+              <span><span className="block font-display text-[32px] leading-none">{cap.name}</span><span className="text-sm text-text3">{cap.team}, £{cap.price.toFixed(1)}m</span></span>
+              <span className="num font-display text-[48px] leading-none text-mint">{cap.pred.toFixed(1)}</span>
             </button>
           </Reveal>
           <Reveal delay={100} className="corners p-6">
             <div className="flex justify-between"><span className="mono-label text-text3">XI total, captain doubled</span><span className="mono-label text-text3">pts</span></div>
-            <CountUp to={total} decimals={1} className="mt-2 block font-display text-[48px] font-medium leading-none" />
+            <CountUp to={total} decimals={1} className="mt-2 block font-display text-[48px] leading-none" />
           </Reveal>
           <Reveal delay={140} className="corners p-6">
             <div className="mono-label text-text3">Flagged by FPL</div>

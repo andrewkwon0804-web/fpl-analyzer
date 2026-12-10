@@ -18,7 +18,7 @@ export function Label({ children }) {
 export function Title({ children, className = "" }) {
   const [ref, seen] = useInView();
   return (
-    <h2 ref={ref} className={`overflow-hidden pb-[0.08em] font-display text-[clamp(50.4px,7.2vw,110.2px)] font-medium leading-[1.02]  ${className}`}>
+    <h2 ref={ref} className={`overflow-hidden pb-[0.08em] font-display text-[clamp(50.4px,7.2vw,110.2px)] leading-[1.02]  ${className}`}>
       <span className="block transition-[transform,opacity,filter] duration-[1100ms] ease-[cubic-bezier(.2,.7,.1,1)]"
         style={{ transform: seen ? "none" : "translateY(70%)", opacity: seen ? 1 : 0, filter: seen ? "none" : "blur(6px)" }}>{children}</span>
     </h2>
@@ -50,7 +50,7 @@ export function LastGameweek({ data }) {
         {cells.map(([k, v, note], i) => (
           <Fade key={k} delay={i * 80} className={`py-7 sm:px-6 ${i ? "border-t border-line sm:border-t-0 lg:border-l" : ""} ${i === 2 ? "sm:border-l-0 lg:border-l" : ""} ${i % 2 ? "sm:border-l" : ""}`}>
             <Label>{k}</Label>
-            <div className={`mt-3 font-display text-[56px] font-medium leading-none  ${i === 0 ? "text-mint" : ""}`}><Count to={v} /></div>
+            <div className={`mt-3 font-display text-[56px] leading-none  ${i === 0 ? "text-mint" : ""}`}><Count to={v} /></div>
             <div className="mt-2 font-mono text-[12px] text-text3">{note}</div>
           </Fade>
         ))}
@@ -90,8 +90,8 @@ export function TrackRecord({ data }) {
             <Title className="mt-4">Model vs a simple rule.</Title>
             <p className="mt-5 max-w-[440px] text-text2">Before each deadline the model picks an XI, and so does a rule that takes the eleven best averages so far. Scroll to play the season.</p>
             <div className="mt-10 grid grid-cols-2 border-y border-line">
-              <div className="py-6 pr-6"><Label>Model, total</Label><div ref={(e) => (refs.current.mv = e)} className="num mt-3 font-display text-[64px] font-medium leading-none text-mint">0</div></div>
-              <div className="border-l border-line py-6 pl-6"><Label>Simple rule, total</Label><div ref={(e) => (refs.current.rv = e)} className="num mt-3 font-display text-[64px] font-medium leading-none">0</div></div>
+              <div className="py-6 pr-6"><Label>Model, total</Label><div ref={(e) => (refs.current.mv = e)} className="num mt-3 font-display text-[64px] leading-none text-mint">0</div></div>
+              <div className="border-l border-line py-6 pl-6"><Label>Simple rule, total</Label><div ref={(e) => (refs.current.rv = e)} className="num mt-3 font-display text-[64px] leading-none">0</div></div>
             </div>
             <div ref={(e) => (refs.current.facts = e)} className="mt-6 grid gap-3 font-mono text-[12px] leading-relaxed text-text3" style={{ opacity: 0 }}>
               <span>2025-26, never seen in training: <b className="font-normal text-text">+{data.last_season_edge} pts</b> over the season.</span>
@@ -173,7 +173,7 @@ export function Findings({ data }) {
                     <div key={k} className="flex items-end gap-5">
                       {k > 0 && <span className="pb-3 text-[28px] text-text3">→</span>}
                       <div>
-                        <div className={`num font-display text-[clamp(67.2px,7.2vw,110.2px)] font-medium leading-[0.9]  ${k === 0 ? "text-text" : "text-mint"}`}>{v}</div>
+                        <div className={`num font-display text-[clamp(67.2px,7.2vw,110.2px)] leading-[0.9]  ${k === 0 ? "text-text" : "text-mint"}`}>{v}</div>
                         <div className="mt-2 text-[12px] text-text3">{it.statLabel[k]}</div>
                       </div>
                     </div>
@@ -308,7 +308,7 @@ export function Closing({ data }) {
     <section ref={ref} data-tint="56 225 168" data-tint2="70 120 255" data-tx="50%" data-glow="0.6" className="relative overflow-hidden py-28 lg:py-40">
       <div className="page text-center">
         <Label>Gameweek {data.meta.gw}</Label>
-        <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(61.6px,10.9vw,185.6px)] font-medium leading-none ">
+        <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(61.6px,10.9vw,185.6px)] leading-none ">
           Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3">›</span>
         </a>
         <p className="mx-auto mt-6 max-w-[540px] text-[15px] leading-relaxed text-text2">Every player's prediction, the model's own FPL team, a transfer planner for the next five gameweeks, and the analysis behind the findings.</p>
@@ -356,7 +356,7 @@ export function Footer({ data }) {
         <span>Data: {m.source || "open FPL archive"}{when && `, ${when}`}</span><span>Not affiliated with the Premier League or FPL</span>
       </div>
       <div aria-hidden className="pointer-events-none select-none overflow-hidden">
-        <div className="page translate-y-[18%] whitespace-nowrap font-display text-[clamp(89.6px,22.5vw,362.5px)] font-medium leading-none  text-text/[.06]">FPL Points Lab</div>
+        <div className="page translate-y-[18%] whitespace-nowrap font-display text-[clamp(89.6px,22.5vw,362.5px)] leading-none  text-text/[.06]">FPL Points Lab</div>
       </div>
     </footer>
   );

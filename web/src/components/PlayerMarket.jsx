@@ -221,7 +221,7 @@ export default function PlayerMarket({ data }) {
         <div className="page pointer-events-none relative z-10 pt-28">
           <div className="max-w-[440px]">
             <div className="flex gap-1.5" aria-hidden>{steps.map((_, i) => <i key={i} className={`h-[3px] w-8 rounded-full transition-colors duration-500 ${i <= step ? "bg-text" : "bg-line2"}`} />)}</div>
-            <h2 key={step} className="mt-5 animate-[rise_.7s_cubic-bezier(.2,.7,.1,1)] font-display text-[clamp(44.8px,5.5vw,84.1px)] font-medium leading-[1.02] ">{steps[step][0]}</h2>
+            <h2 key={step} className="mt-5 animate-[rise_.7s_cubic-bezier(.2,.7,.1,1)] font-display text-[clamp(44.8px,5.5vw,84.1px)] leading-[1.02] ">{steps[step][0]}</h2>
             <p key={`b${step}`} className="mt-4 animate-[rise_.9s_cubic-bezier(.2,.7,.1,1)] text-[15px] leading-relaxed text-text2">{steps[step][1]}</p>
           </div>
         </div>
