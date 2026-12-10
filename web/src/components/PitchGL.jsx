@@ -11,6 +11,9 @@ import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPa
 import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
 import { usePop } from "./Popover.jsx";
 import { useInView, reduced } from "../lib/motion.js";
+import { beamTexture, grass } from "./Matchday.jsx";
+
+const POS_HEX = { GK: "#F5C451", DEF: "#6F95FF", MID: "#38E1A8", FWD: "#FF7A8A" };
 
 export function pitchTexture() {
   const c = document.createElement("canvas"), S = 1024; c.width = S; c.height = S * 1.4;
@@ -42,34 +45,38 @@ export default function PitchGL({ data }) {
   useEffect(() => {
     const el = mount.current;
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.85;
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95;
     el.appendChild(renderer.domElement);
     const scene = new THREE.Scene();
-    scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.45;
+    scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.18;
     const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
-    scene.add(new THREE.AmbientLight(0xffffff, 0.25));
-    const key = new THREE.DirectionalLight(0xffffff, 1.1); key.position.set(5, 9, 4); scene.add(key);
+    scene.add(new THREE.AmbientLight(0xffffff, 0.1));
+    const key = new THREE.DirectionalLight(0xffffff, 0.55); key.position.set(5, 9, 4); scene.add(key);
     const board = new THREE.Group(); scene.add(board);
     board.add(new THREE.Mesh(new RoundedBoxGeometry(4.2, 0.22, 5.8, 6, 0.14),
-      new THREE.MeshPhysicalMaterial({ color: 0x7d8288, metalness: 0.85, roughness: 0.38, clearcoat: 0.4, clearcoatRoughness: 0.3 })));
-    const tex = pitchTexture();
-    const top = new THREE.Mesh(new THREE.PlaneGeometry(3.8, 5.4), new THREE.MeshStandardMaterial({ map: tex, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.55, roughness: 0.7 }));
+      new THREE.MeshPhysicalMaterial({ color: 0x0f1a14, metalness: 0.3, roughness: 0.6, clearcoat: 0.5, clearcoatRoughness: 0.4 })));
+    const tex = grass(); tex.center.set(0.5, 0.5); tex.rotation = Math.PI / 2;
+    const top = new THREE.Mesh(new THREE.PlaneGeometry(3.8, 5.4), new THREE.MeshStandardMaterial({ map: tex, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.16, roughness: 0.9 }));
     top.rotation.x = -Math.PI / 2; top.position.y = 0.111; board.add(top);
-    const fat = [];
+    const fat = [], beamTex = beamTexture();
     const pins = placed.map(({ p, x, z }, i) => {
-      const cap = p.id === data.captain;
-      const mat = new THREE.MeshStandardMaterial({ color: cap ? 0xffffff : 0x38e1a8, emissive: cap ? 0xffffff : 0x38e1a8, emissiveIntensity: cap ? 1.3 : 0.85 });
-      const m = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 1, 18), mat);
+      const cap = p.id === data.captain, col = new THREE.Color(POS_HEX[p.pos]);
+      // a soft beam of light in the position's colour, brightest at the grass
+      const mat = new THREE.MeshBasicMaterial({ map: beamTex, color: col, transparent: true, opacity: 0.6, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false });
+      mat.emissiveIntensity = 0.6;
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.1, 1, 24, 1, true), mat);
+      const core = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 1, 8), new THREE.MeshBasicMaterial({ color: col.clone().multiplyScalar(1.4), toneMapped: false })); m.add(core);
+      if (cap) { const band = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.008, 8, 48), new THREE.MeshBasicMaterial({ color: 0xffd36b, toneMapped: false })); band.rotation.x = -Math.PI / 2; band.position.set(x, 0.118, z); board.add(band); }
       m.position.set(x, 0, z); m.userData.i = i; board.add(m);
       const f = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 1, 10), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }));
       f.userData.i = i; m.add(f); fat.push(f);
-      const glow = new THREE.Mesh(new THREE.CircleGeometry(0.13, 32), new THREE.MeshBasicMaterial({ color: 0x38e1a8, transparent: true, opacity: 0.18 }));
+      const glow = new THREE.Mesh(new THREE.CircleGeometry(0.13, 32), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.3 }));
       glow.rotation.x = -Math.PI / 2; glow.position.set(x, 0.115, z); board.add(glow);
       return { m, mat, h: p.pred * 0.32, base: mat.emissiveIntensity };
     });
     const composer = new EffectComposer(renderer);
     composer.addPass(new RenderPass(scene, camera));
-    const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.5, 0.5, 0.8); composer.addPass(bloom);
+    const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.35, 0.4, 0.85); composer.addPass(bloom);
     composer.addPass(new OutputPass());
     const size = () => {
       const w = el.clientWidth, h = el.clientHeight;
@@ -112,7 +119,7 @@ export default function PitchGL({ data }) {
       pins.forEach(({ m, mat, h, base }, i) => {
         const hh = Math.max(0.001, h * Math.min(1, Math.max(0, rise * 1.6 - i * 0.05)));
         m.scale.y = hh; m.position.y = 0.11 + hh / 2;
-        mat.emissiveIntensity += ((hovered === i ? 2.2 : hovered === -1 ? base : base * 0.5) - mat.emissiveIntensity) * 0.15;
+        mat.opacity += ((hovered === i ? 1 : hovered === -1 ? 0.6 : 0.25) - mat.opacity) * 0.15;
         // name label at the top of the pin
         const lab = labels.current[i];
         if (lab) {
@@ -143,7 +150,7 @@ export default function PitchGL({ data }) {
           onMouseEnter={() => (labels.current.hoverIdx = i)} onMouseLeave={() => (labels.current.hoverIdx = -1)}
           onClick={(e) => open(p, e.currentTarget, note(p))}
           className="absolute left-0 top-0 flex flex-col items-center whitespace-nowrap opacity-0" style={{ willChange: "transform" }}>
-          <span className={`border px-1.5 py-px font-mono text-[11px] backdrop-blur transition-colors ${p.id === data.captain ? "border-text bg-text text-bg" : hover === i ? "border-mint bg-mint text-bg" : "border-mint/40 bg-bg/70 text-mint"}`}>
+          <span className={`rounded-[3px] border px-1.5 py-px font-mono text-[11px] backdrop-blur transition-colors ${p.id === data.captain ? "border-[#ffd36b] bg-[#ffd36b] text-black" : hover === i ? "border-white bg-white text-bg" : "border-white/10 bg-black/60"}`} style={p.id === data.captain || hover === i ? undefined : { color: POS_HEX[p.pos] }}>
             {p.pred.toFixed(1)}{p.id === data.captain && " ×2"}
           </span>
           <span className="mt-0.5 text-[12px] text-text [text-shadow:0_1px_6px_rgb(var(--bg))] max-sm:text-[10px]">{p.name}</span>

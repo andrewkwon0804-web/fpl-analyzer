@@ -20,7 +20,7 @@ const smooth = (x) => { x = clamp(x); return x * x * x * (x * (x * 6 - 15) + 10)
 const span = (p, a, b) => smooth((p - a) / (b - a));
 
 // mown grass with markings, drawn once onto a canvas
-function grass() {
+export function grass() {
   const S = 2048, c = document.createElement("canvas"); c.width = S; c.height = Math.round((S * W) / L);
   const x = c.getContext("2d"), H = c.height, k = S / L;
   for (let i = 0; i < 18; i++) { x.fillStyle = i % 2 ? "#14522f" : "#186138"; x.fillRect((i * S) / 18, 0, S / 18 + 1, H); }
@@ -49,7 +49,7 @@ function grass() {
 }
 
 // a soft vertical gradient for light beams and floodlight cones
-function beamTexture() {
+export function beamTexture() {
   const c = document.createElement("canvas"); c.width = 4; c.height = 128; const x = c.getContext("2d");
   const g = x.createLinearGradient(0, 0, 0, 128); g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(0.6, "rgba(255,255,255,.35)"); g.addColorStop(1, "rgba(255,255,255,1)");
   x.fillStyle = g; x.fillRect(0, 0, 4, 128); return new THREE.CanvasTexture(c);
