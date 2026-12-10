@@ -1,7 +1,7 @@
 // Everything below the 3D stack, in the same restrained style: black, white, one colour,
 // Geist with small mono labels. Two pinned scroll moments: the track record draws itself
 // as you scroll, and the findings slide past sideways.
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { animated, useSpring } from "@react-spring/web";
 import { PixelTeam } from "./Story.jsx";
 import { Bars, HBars, cumulative } from "../components/charts.jsx";
@@ -258,14 +258,57 @@ export function FAQ({ data }) {
 }
 
 // ------------------------------------------------------------------ end
+// The closing shot: the real dashboard, live in a frame, tilted back like a product photo
+// and lifting flat as it scrolls into view. It only loads once the reader gets near it.
 export function Closing({ data }) {
+  const ref = useRef(null), tilt = useRef(null), screen = useRef(null);
+  const [load, setLoad] = useState(false);
+  const [scale, setScale] = useState(0.5);
+  useEffect(() => {
+    const el = ref.current;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setLoad(true); io.disconnect(); } }, { rootMargin: "900px 0px" });
+    io.observe(el);
+    const ro = new ResizeObserver(() => screen.current && setScale(screen.current.clientWidth / 1440));
+    if (screen.current) ro.observe(screen.current);
+    let raf = 0;
+    const tick = () => {
+      const r = el.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < innerHeight && tilt.current) {
+        const k = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * 1.1)));
+        const e = reduced ? 1 : 1 - Math.pow(1 - k, 3);
+        tilt.current.style.transform = `perspective(2000px) rotateX(${(1 - e) * 32}deg) translateY(${(1 - e) * 80}px) scale(${0.88 + 0.12 * e})`;
+        tilt.current.style.opacity = String(0.3 + 0.7 * e);
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => { cancelAnimationFrame(raf); io.disconnect(); ro.disconnect(); };
+  }, []);
   return (
-    <section data-tint="56 225 168" data-tint2="70 120 255" data-tx="50%" data-glow="0.8" className="page relative py-32 text-center lg:py-48">
-      <Label>Gameweek {data.meta.gw}</Label>
-      <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(48px,9vw,148px)] font-medium leading-none tracking-[-0.05em]">
-        Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3">›</span>
+    <section ref={ref} data-tint="56 225 168" data-tint2="70 120 255" data-tx="50%" data-glow="0.6" className="relative overflow-hidden py-28 lg:py-40">
+      <div className="page text-center">
+        <Label>Gameweek {data.meta.gw}</Label>
+        <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(44px,7.5vw,128px)] font-medium leading-none tracking-[-0.05em]">
+          Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3">›</span>
+        </a>
+        <p className="mx-auto mt-6 max-w-[540px] text-[15px] leading-relaxed text-text2">Every player's prediction, the model's own FPL team, a transfer planner for the next five gameweeks, and the analysis behind the findings.</p>
+      </div>
+      <a href="./dashboard.html" aria-label="Open the dashboard" className="group relative mx-auto mt-16 block w-[min(1180px,92vw)] [transform-origin:50%_0%]">
+        <div aria-hidden className="pointer-events-none absolute -inset-x-[12%] -bottom-[30%] top-[20%] bg-[radial-gradient(50%_50%_at_50%_40%,rgb(var(--mint)/.22),transparent_70%)] blur-2xl" />
+        <div ref={tilt} className="relative will-change-transform [transform-origin:50%_100%]" style={{ transform: "perspective(2000px) rotateX(32deg) translateY(80px) scale(.88)", opacity: 0.3 }}>
+          <div className="overflow-hidden rounded-[10px] border border-white/10 bg-[#07090b] shadow-[0_60px_120px_-30px_rgba(0,0,0,.9),0_0_0_1px_rgba(255,255,255,.04)_inset] transition-[border-color] duration-500 group-hover:border-mint/40">
+            <div className="flex h-9 items-center gap-2 border-b border-white/[.06] bg-white/[.025] px-4">
+              <i className="h-2.5 w-2.5 rounded-full bg-white/15" /><i className="h-2.5 w-2.5 rounded-full bg-white/15" /><i className="h-2.5 w-2.5 rounded-full bg-white/15" />
+              <span className="mx-auto max-w-[60%] truncate rounded-[4px] bg-white/[.05] px-3 py-0.5 font-mono text-[11px] text-text3">andrewkwon0804-web.github.io/fpl-analyzer/dashboard</span>
+            </div>
+            <div ref={screen} className="relative aspect-[16/10] overflow-hidden">
+              {load && <iframe src="./dashboard.html" title="Dashboard preview" tabIndex={-1} aria-hidden="true" loading="lazy"
+                className="pointer-events-none absolute left-0 top-0 origin-top-left border-0" style={{ width: 1440, height: 900, transform: `scale(${scale})` }} />}
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#07090b] to-transparent" />
+            </div>
+          </div>
+        </div>
       </a>
-      <p className="mx-auto mt-8 max-w-[520px] font-mono text-[12px] leading-relaxed text-text3">Every player's prediction, the model's own FPL team, a transfer planner for the next five gameweeks, and the analysis behind the findings.</p>
     </section>
   );
 }
