@@ -13,6 +13,20 @@ import { Label, Title } from "./Rest.jsx";
 const REPO = "https://github.com/andrewkwon0804-web/fpl-analyzer";
 const when = (iso) => new Date(iso).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" }) + " UTC";
 
+const sgn = (v) => (v > 0 ? "+" : "") + v.toFixed(1);
+
+// Is the saved-picks gap more than luck? Resample the saved weeks (with replacement) and
+// see where the average weekly difference lands. A fixed seed keeps the text steady.
+export function ledgerGap(scored, n = 4000) {
+  const d = scored.map((r) => r.model_xi - r.rule_xi);
+  if (d.length < 3) return null;
+  let seed = 7;
+  const rand = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+  const means = Array.from({ length: n }, () => { let s = 0; for (let i = 0; i < d.length; i++) s += d[Math.floor(rand() * d.length)]; return s / d.length; }).sort((a, b) => a - b);
+  const lo = means[Math.floor(n * 0.025)], hi = means[Math.floor(n * 0.975)];
+  return { mean: d.reduce((a, b) => a + b, 0) / d.length, lo, hi, sure: lo > 0 || hi < 0, weeks: d.length };
+}
+
 export default function Record({ data }) {
   const weeks = useMemo(() => {
     const rule = Object.fromEntries(data.weekly["Season average"]);
@@ -53,6 +67,7 @@ export default function Record({ data }) {
   const leadPath = leadPts.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`).join("");
   const area = leadPts.length ? `${leadPath}L${leadPts.at(-1)[0].toFixed(1)},${zero}L${leadPts[0][0].toFixed(1)},${zero}Z` : "";
 
+  const gap = useMemo(() => ledgerGap(data.ledger?.scored || []), [data]);
   const last = weeks.at(-1), ledgerTotal = (data.ledger?.scored || []).reduce((s, r) => ({ m: s.m + r.model_xi, r: s.r + r.rule_xi }), { m: 0, r: 0 });
   const xi = data.edges["Best XI: avg points per GW"];
   const sg = (v) => (v > 0 ? "+" : "") + Math.round(v);
@@ -76,7 +91,9 @@ export default function Record({ data }) {
             <div className="mt-6 grid gap-2.5 text-[13.5px] leading-relaxed text-text2" style={{ opacity: Math.min(1, Math.max(0, (k - n + 0.6) / 0.6)) }}>
               <p>Over the season the model's picks average {sg(xi.edge)} points a week more, but the range is still wide ({sg(xi.lo)} to {sg(xi.hi)}), so it's {xi.sure ? "a clear lead" : "too early to call"}. On 2025-26, which it never saw, the lead was {data.last_season_edge} points.</p>
               {data.ledger?.scored?.length > 0 && (
-                <p>Saved before kickoff (the rings): {Math.round(ledgerTotal.m)} points for the model, {Math.round(ledgerTotal.r)} for the rule, over {data.ledger.scored.length} week{data.ledger.scored.length > 1 ? "s" : ""}. <a href={`${REPO}/commits/main/reports/ledger`} target="_blank" rel="noopener" className="text-text underline decoration-line2 underline-offset-4 hover:decoration-text">See every save</a>.</p>
+                <p>Saved before kickoff (the rings): {Math.round(ledgerTotal.m)} points for the model, {Math.round(ledgerTotal.r)} for the rule, over {data.ledger.scored.length} week{data.ledger.scored.length > 1 ? "s" : ""}. {gap && (gap.sure
+                  ? `That's a ${gap.mean > 0 ? "lead" : "deficit"} of ${Math.abs(gap.mean).toFixed(1)} a week, and bigger than week-to-week luck explains (95% range ${sgn(gap.lo)} to ${sgn(gap.hi)}).`
+                  : `That's ${sgn(gap.mean)} a week, but saved weeks swing a lot: the 95% range is ${sgn(gap.lo)} to ${sgn(gap.hi)}, so it could still go either way.`)}{" "}<a href={`${REPO}/commits/main/reports/ledger`} target="_blank" rel="noopener" className="text-text underline decoration-line2 underline-offset-4 hover:decoration-text">See every save</a>.</p>
               )}
               {pending && <p className="text-text3">Gameweek {pending.gw} picks saved {when(pending.saved_at)}. Deadline {when(pending.deadline)}.</p>}
             </div>

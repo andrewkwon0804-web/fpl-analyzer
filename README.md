@@ -90,6 +90,9 @@ To refresh during the season: `python run_pipeline.py`, then commit `reports/liv
 
 ## What didn't work
 
+* **A two-part model** (chance a player gets minutes × his points when he plays) picked slightly worse teams than the single model: −1.1 points a week on 2025-26 (95% interval −4.6 to +2.6) and −6.7 on 2026-27 so far. The single model's best XI already averages under one player a week who doesn't play, so there was little to gain ([`experiments/minutes_model.py`](experiments/minutes_model.py)).
+* **Blending with the season average**, tried after the simple rule won a few of the saved live weeks, also lost: the best blend weight on the validation season was 100% model, and an 80/20 blend cost 1.5 points a week on 2025-26 ([`experiments/blend_with_average.py`](experiments/blend_with_average.py)).
+
 Early in 2026-27 the model rated Brighton's in-form players below names like Thiago and Mbeumo, which looked like it trusted last season too much. The experiments in [`experiments/`](experiments/) tested that:
 
 * **Is it biased against breakout players?** No. Regular starters averaging far more than last season (6.4 points a week against 3.3) scored 3.46 the following week; the model predicted 3.50. Players far below last season scored 2.79 against a prediction of 2.78. Hot and cold streaks regress, and the model already accounts for it ([`breakout_bias.py`](experiments/breakout_bias.py)).

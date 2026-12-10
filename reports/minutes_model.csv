@@ -1,0 +1,5 @@
+test,version,gameweeks,MAE regulars,rank corr,best XI/GW,captain pts,captain no-show %,XI no-shows/GW,play brier,xi edge,xi lo,xi hi,cap edge,cap lo,cap hi,mae edge,mae lo,mae hi
+A: 2025-26 (held out),v1 points model,38,2.2973,0.7093,62.6579,6.9737,2.6316,0.8158,0.0909,,,,,,,,,
+A: 2025-26 (held out),v2 play x points,38,2.3067,0.7135,61.5526,6.7632,5.2632,0.7105,0.0909,-1.1053,-4.6316,2.6053,-0.2105,-1.4474,0.9737,-0.0089,-0.0176,-0.0003
+B: 2026-27 so far,v1 points model,10,2.3476,0.6686,63.8,7.0,0.0,0.6,0.1164,,,,,,,,,
+B: 2026-27 so far,v2 play x points,10,2.3947,0.6713,57.1,5.2,10.0,0.6,0.1164,-6.7,-14.8,1.7,-1.8,-4.2,0.6,-0.0461,-0.0658,-0.0272

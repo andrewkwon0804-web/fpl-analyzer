@@ -479,3 +479,38 @@ export function RuleEraFigure({ R }) {
     </Figure>
   );
 }
+
+// ---------- 16. ideas that were tested and not adopted (experiments/*.py) ----------
+const IDEA = {
+  "v2 play x points": ["Two-part model", "Chance he plays x points if he plays"],
+  "blend 80% model": ["Blend with the average", "80% model, 20% season average"],
+};
+export function RejectedFigure({ R }) {
+  const rows = (R.experiments || []).map((r) => ({ ...r, idea: IDEA[r.version]?.[0] || r.version, how: IDEA[r.version]?.[1] || "", where: r.test.startsWith("A") ? "2025-26, held out" : "2026-27 so far" }));
+  if (!rows.length) return null;
+  const ideas = [...new Set(rows.map((r) => r.idea))];
+  const ref = usePlot((w) => ({
+    height: 70 + ideas.length * 78, marginLeft: w < 560 ? 120 : 170,
+    x: { label: "Best XI points per gameweek vs the current model", grid: true, nice: true },
+    fy: { domain: ideas, label: null, padding: 0.15 },
+    y: { domain: ["2025-26, held out", "2026-27 so far"], axis: null, padding: 0.4 },
+    color: { domain: ["2025-26, held out", "2026-27 so far"], range: [C.model, C.season] },
+    marks: [
+      Plot.ruleX([0], { stroke: C.ink, strokeOpacity: 0.6 }),
+      Plot.frame({ anchor: "bottom", stroke: C.muted, strokeOpacity: 0.25 }),
+      Plot.ruleY(rows, { fy: "idea", y: "where", x1: "xi lo", x2: "xi hi", stroke: "where", strokeWidth: 2, strokeLinecap: "round" }),
+      Plot.dot(rows, { x: "xi edge", fy: "idea", y: "where", fill: "where", r: 5, stroke: "rgb(3 4 5)", strokeWidth: 2 }),
+      Plot.tip(rows, Plot.pointer({ x: "xi edge", fy: "idea", y: "where", title: (d) => `${d.idea}: ${d.how}\n${d.where}, ${d.gameweeks} gameweeks\n${d["xi edge"] > 0 ? "+" : ""}${d["xi edge"].toFixed(1)} points a week (95% CI ${d["xi lo"].toFixed(1)} to ${d["xi hi"].toFixed(1)})` })),
+    ],
+  }), [rows]);
+  const a = rows.filter((r) => r.where.startsWith("2025"));
+  return (
+    <Figure n={16} title="Two ideas that lost to the current model" file="rejected-ideas"
+      legend={<Legend items={[["2025-26, held out", C.model], ["2026-27 so far", C.season]]} />}
+      caption="Each idea was scored on games none of the versions trained on, with the same best-XI rule. Left of zero means its picks scored fewer points than the current model's. Bars are 95% paired-bootstrap intervals over gameweeks. Code: experiments/minutes_model.py and experiments/blend_with_average.py."
+      takeaway={`Both point the wrong way on both seasons (${a.map((r) => `${r.idea.toLowerCase()} ${r["xi edge"].toFixed(1)}`).join(", ")} a week on 2025-26), so neither went live. The two-part model was meant to stop picking players who don't play, but the current model's eleven already average under one player a week who sits out. Blending with the season average was a response to the live weeks where the simple rule won; on the validation season the best weight was 100% model.`}
+      table={{ columns: [{ key: "idea", label: "Idea" }, { key: "where", label: "Test" }, { key: "gameweeks", label: "GWs", num: true }, { key: "xi edge", label: "XI pts/GW vs current", num: true, fmt: fmt(1) }, { key: "xi lo", label: "CI low", num: true, fmt: fmt(1) }, { key: "xi hi", label: "CI high", num: true, fmt: fmt(1) }, { key: "MAE regulars", label: "Avg miss", num: true, fmt: fmt(3) }], rows }}>
+      <div ref={ref} />
+    </Figure>
+  );
+}

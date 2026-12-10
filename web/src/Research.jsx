@@ -9,7 +9,7 @@ import { Footer, Title } from "./sections/Rest.jsx";
 import { DataTable, Figure, Stat } from "./components/report/kit.jsx";
 import {
   BacktestFigure, BiasFigure, CalibrationFigure, EdgeFigure, HorizonFigure, ImportanceFigure,
-  LeakageFigure, LiftFigure, RangeFigure, RankFigure, ResidualFigure, RuleEraFigure, SliceFigure, WeeklyGapFigure,
+  LeakageFigure, LiftFigure, RangeFigure, RankFigure, ResidualFigure, RejectedFigure, RuleEraFigure, SliceFigure, WeeklyGapFigure,
 } from "./components/report/figures.jsx";
 // CodeMirror and sql.js only load when the reader gets near the lab
 const SqlLab = lazy(() => import("./components/report/SqlLab.jsx"));
@@ -19,7 +19,7 @@ const REPO = "https://github.com/andrewkwon0804-web/fpl-analyzer";
 const LINKS = [["./", "Home"], ["./dashboard.html", "Dashboard"], ["#sql", "SQL lab"], ["#method", "Method"]];
 const SECTIONS = [
   ["baselines", "Against simple rules"], ["backtest", "A season of picks"], ["ranking", "Getting the order right"],
-  ["calibration", "Are the numbers honest?"], ["defenders", "Fixing the defender bias"], ["lift", "Does higher mean more?"], ["errors", "Where it misses"],
+  ["calibration", "Are the numbers honest?"], ["defenders", "Changes tested"], ["lift", "Does higher mean more?"], ["errors", "Where it misses"],
   ["features", "What drives it"], ["tree", "Inside one tree"], ["sql", "SQL lab"], ["method", "Method and limits"],
 ];
 const TINTS = ["56 225 168", "56 225 168", "70 120 255", "56 225 168", "245 196 81", "70 120 255", "56 225 168", "70 120 255", "56 225 168", "70 120 255", "56 225 168"];
@@ -229,9 +229,10 @@ function Report({ R }) {
               <BiasFigure R={R} />
             </div>
           </Section>
-          <Section id="defenders" n={5} title="Fixing the defender bias, and what it cost."
-            intro="Figure 8 shows defenders under-predicted by half a point a week. The training seasons all predate the 2025-26 rule that pays defenders for tackles, clearances, blocks and interceptions, so the model had never seen those points. One extra input fixes most of it.">
+          <Section id="defenders" n={5} title="Every change has to beat the current model."
+            intro="A change goes live only if it picks better teams on games none of the versions trained on. One did: figure 8 shows defenders under-predicted by half a point a week, because the training seasons all predate the 2025-26 rule that pays them for tackles, clearances, blocks and interceptions, and one extra input fixes most of it. Two others didn't, and they're kept here because a model is only as good as what it was tested against.">
             <RuleEraFigure R={R} />
+            <RejectedFigure R={R} />
           </Section>
           <Section id="lift" n={6} title="A higher number should mean more points."
             intro="Sort every prediction from lowest to highest and the actual points should climb with it. They do, but any single prediction still covers a wide range, and the range explorer shows how wide.">

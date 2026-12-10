@@ -56,6 +56,17 @@ def calibration(test: pd.DataFrame, regs: pd.Series) -> dict:
     return out
 
 
+def experiments() -> list:
+    """Ideas tested against the current model and not adopted (experiments/*.py)."""
+    out = []
+    for f in ["minutes_model.csv", "blend_with_average.csv"]:
+        path = REPORTS_DIR / f
+        if path.exists():
+            d = pd.read_csv(path)
+            out += records(d[d["xi edge"].notna()][["test", "version", "gameweeks", "MAE regulars", "best XI/GW", "xi edge", "xi lo", "xi hi"]])
+    return out
+
+
 def main() -> None:
     test = test_frame()
     regs = test["minutes_l5"].fillna(0) >= 60
@@ -141,6 +152,7 @@ def main() -> None:
         "bias": records(bias),
         "horizon": horizon,
         "rule_era": rule_era,
+        "experiments": experiments(),
         "skew": skew,
         "queries": queries,
     }

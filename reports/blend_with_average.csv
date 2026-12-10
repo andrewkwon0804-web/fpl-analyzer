@@ -1,0 +1,3 @@
+test,version,gameweeks,MAE regulars,rank corr,best XI/GW,xi edge,xi lo,xi hi,valid best weight
+A: 2025-26 (held out),blend 80% model,38,2.3267,0.708,58.1842,-1.5,-3.8421,0.8947,1.0
+B: 2026-27 so far,blend 80% model,10,2.3853,0.6665,60.6,-3.2,-10.6025,4.3,1.0
