@@ -4,12 +4,13 @@ import GlyphField from "./components/GlyphField.jsx";
 // three.js is large, so the stack loads after the first screen is up
 const PipelineStack = lazy(() => import("./components/PipelineStack.jsx"));
 const PlayerMarket = lazy(() => import("./components/PlayerMarket.jsx"));
+const Matchday = lazy(() => import("./components/Matchday.jsx"));
 import Nav from "./components/Nav.jsx";
 import Command from "./components/Command.jsx";
 import { PopProvider, usePop } from "./components/Popover.jsx";
 import Hero from "./sections/Hero.jsx";
 import Record from "./sections/Record.jsx";
-import { Findings, TopPicks, FAQ, Closing, Footer } from "./sections/Rest.jsx";
+import { Findings, FAQ, Closing, Footer } from "./sections/Rest.jsx";
 
 // Shown while site.json loads: the same layout in grey blocks, so nothing jumps when data arrives.
 function Skeleton() {
@@ -44,7 +45,7 @@ function Page({ data }) {
         <Suspense fallback={<section id="market" className="h-[330vh]" />}><PlayerMarket data={data} /></Suspense>
         <Record data={data} />
         <Findings data={data} />
-        <TopPicks data={data} />
+        <Suspense fallback={<section id="picks" className="h-[340vh]" />}><Matchday data={data} /></Suspense>
         <FAQ data={data} />
         <Closing data={data} />
         <Footer data={data} />
