@@ -167,11 +167,11 @@ export function Findings({ data }) {
               <a key={it.href} href={`./dashboard.html${it.href}`}
                 onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); e.currentTarget.style.setProperty("--x", `${e.clientX - r.left}px`); e.currentTarget.style.setProperty("--y", `${e.clientY - r.top}px`); }}
                 className="spot group relative flex w-[min(86vw,640px)] flex-col overflow-hidden rounded-[10px] border border-line bg-bg/75 p-7 backdrop-blur-md transition-[border-color] duration-300 hover:border-line2 sm:p-9">
-                <div className="flex justify-between font-mono text-[12px] text-text3"><span>{String(i + 1).padStart(2, "0")} / 04</span><span className="transition-colors group-hover:text-mint">Full chart ›</span></div>
+                <div className="flex justify-between font-mono text-[12px] text-text3"><span>{String(i + 1).padStart(2, "0")} / 04</span><span className="transition-colors group-hover:text-mint">Full chart <span aria-hidden="true">›</span></span></div>
                 <div className="mt-7 flex items-end gap-5">
                   {it.stat.map((v, k) => (
                     <div key={k} className="flex items-end gap-5">
-                      {k > 0 && <span className="pb-3 text-[28px] text-text3">→</span>}
+                      {k > 0 && <span aria-hidden="true" className="pb-3 text-[28px] text-text3">→</span>}
                       <div>
                         <div className={`num font-display text-[clamp(67.2px,7.2vw,110.2px)] leading-[0.9]  ${k === 0 ? "text-text" : "text-mint"}`}>{v}</div>
                         <div className="mt-2 text-[12px] text-text3">{it.statLabel[k]}</div>
@@ -201,7 +201,7 @@ export function TopPicks({ data }) {
     <section id="picks" data-tint="56 225 168" data-tint2="70 120 255" data-tx="80%" className="page relative py-32 lg:py-44">
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div><Label>Gameweek {data.meta.gw}</Label><Title className="mt-4">The top ten.</Title></div>
-        <a href="./dashboard.html#players" className="font-medium text-[12px] text-text2 hover:text-text">All {data.players.length} players ›</a>
+        <a href="./dashboard.html#players" className="font-medium text-[12px] text-text2 hover:text-text">All {data.players.length} players <span aria-hidden="true">›</span></a>
       </div>
       <div className="mt-12 border-t border-line">
         <div className="grid grid-cols-[40px_minmax(0,1fr)_120px_80px] gap-4 border-b border-line py-3 font-medium text-[11px] text-text3 sm:grid-cols-[48px_minmax(0,1.4fr)_80px_80px_minmax(0,1fr)_90px]">
@@ -309,7 +309,7 @@ export function Closing({ data }) {
       <div className="page text-center">
         <Label>Gameweek {data.meta.gw}</Label>
         <a href="./dashboard.html" className="group mt-6 inline-flex items-baseline gap-4 font-display text-[clamp(61.6px,10.9vw,185.6px)] leading-none ">
-          Open the dashboard<span className="text-mint transition-transform duration-500 group-hover:translate-x-3 max-sm:hidden">›</span>
+          Open the dashboard<span aria-hidden="true" className="text-mint transition-transform duration-500 group-hover:translate-x-3 max-sm:hidden">›</span>
         </a>
         <p className="mx-auto mt-6 max-w-[540px] text-[15px] leading-relaxed text-text2">Every player's prediction, the model's own FPL team, a transfer planner for the next five gameweeks, and the analysis behind the findings.</p>
       </div>

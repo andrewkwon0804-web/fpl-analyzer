@@ -18,7 +18,7 @@ function Find({ href, title, body, link, wide, delay, children }) {
         <h3 className="font-display text-[clamp(29.4px,2.6vw,39.1px)] leading-tight ">{title}</h3>
         <p className="mt-3 text-[15px] leading-relaxed text-text2">{body}</p>
         <div className="mt-auto pt-8">{children}</div>
-        <span className="mt-6 text-sm text-mint">{link} <span className="inline-block transition-transform group-hover:translate-x-1">›</span></span>
+        <span className="mt-6 text-sm text-mint">{link} <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-1">›</span></span>
       </a>
     </Reveal>
   );
