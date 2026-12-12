@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from fpl.model import paired_bootstrap
+from fpl.model import baselines, paired_bootstrap
 
 
 def weekly(mae, xi, cap):
@@ -31,3 +31,17 @@ def test_paired_bootstrap_is_repeatable_with_a_seed():
     model = weekly([1.0, 2.0, 3.0], [50, 60, 70], [4, 8, 2])
     base = weekly([1.5, 1.5, 3.5], [55, 50, 65], [2, 8, 6])
     assert paired_bootstrap(model, base, seed=3) == paired_bootstrap(model, base, seed=3)
+
+
+def test_baselines_fall_back_when_history_is_missing():
+    """Season average falls back to last season's points per game, then 0;
+    form falls back to the season average."""
+    df = pd.DataFrame({
+        "points_std": [5.0, np.nan, np.nan],
+        "prev_ppg": [9.0, 4.0, np.nan],
+        "points_l5": [7.0, np.nan, np.nan],
+        "fpl_xp": [3.0, 2.0, 1.0],
+    })
+    out = baselines(df)
+    assert out["Season average"].tolist() == [5.0, 4.0, 0.0]
+    assert out["Form (last 5 GW avg)"].tolist() == [7.0, 4.0, 0.0]
