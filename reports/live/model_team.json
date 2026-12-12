@@ -2606,7 +2606,7 @@
      "in": 124
     }
    ],
-   "bank": 1.4,
+   "bank": 1.5,
    "free_transfers": 1,
    "captain": 426,
    "squad": [
@@ -2736,8 +2736,8 @@
      "name": "Gro\u00df",
      "team": "BHA",
      "pos": "MID",
-     "price": 6.4,
-     "pred": 6.19,
+     "price": 6.3,
+     "pred": 6.05,
      "start": true,
      "points": null,
      "minutes": null
