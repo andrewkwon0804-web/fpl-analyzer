@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 15 (using games through gameweek 14).
-Data source: official FPL API. Last refreshed: 2026-12-13.
+Data source: official FPL API. Last refreshed: 2026-12-14.
 
 ## Pages
 
@@ -23,7 +23,7 @@ B.Fernandes, Haaland, Groß, Isak, Mbeumo, Wirtz, Gabriel, Kinsky, Barry, Jacque
 - B.Fernandes (Man Utd, MID, £11.7m): 7.0 predicted points
 - Haaland (Man City, FWD, £15.8m): 6.8 predicted points
 - Groß (Brighton, MID, £6.3m): 6.0 predicted points
-- Isak (Liverpool, FWD, £9.4m): 5.3 predicted points
+- Isak (Liverpool, FWD, £9.3m): 5.3 predicted points
 - Mbeumo (Man Utd, MID, £7.6m): 4.8 predicted points
 - Wirtz (Liverpool, MID, £8.0m): 4.8 predicted points
 - Gabriel (Arsenal, DEF, £8.3m): 4.6 predicted points
