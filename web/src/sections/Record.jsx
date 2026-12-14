@@ -107,7 +107,7 @@ export default function Record({ data }) {
 
           <div className="relative rounded-[6px] border border-line bg-bg/80 p-4 backdrop-blur-md sm:p-6">
             <svg viewBox={`0 0 ${W} ${H}`} className="w-full lg:min-h-[56vh]" role="img"
-              aria-label={`Weekly points for the model and the simple rule over ${n} gameweeks, with the running lead. After gameweek ${last.gw} the model leads by ${last.lead}.`}
+              aria-label={`Weekly points for the model and the simple rule over ${n} gameweeks, with the running lead. After gameweek ${last.gw} the ${last.lead < 0 ? "rule" : "model"} leads by ${Math.abs(last.lead)}.`}
               onMouseLeave={() => setHover(null)}>
               {/* running lead */}
               <text x={L} y={leadTop - 14} className="fill-text3 text-[13px]">Running lead</text>
