@@ -81,7 +81,7 @@ export function PlayersTab({ data, showPlayer }) {
         </div>
         <label className="flex items-center gap-3 text-sm text-text2">
           <span className="mono-label text-[10px] text-text3">Max price</span>
-          <input type="range" min="4" max={maxPrice} step="0.5" value={cap} onChange={(e) => setCap(+e.target.value)} className="w-36 accent-[rgb(var(--mint))]" />
+          <input type="range" min="4" max={maxPrice} step="0.5" value={cap} onChange={(e) => setCap(+e.target.value)} aria-valuetext={`£${cap.toFixed(1)}m`} className="w-36 accent-[rgb(var(--mint))]" />
           <span className="num w-14 font-mono">£{cap.toFixed(1)}m</span>
         </label>
       </div>
