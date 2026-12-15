@@ -1,7 +1,7 @@
 baseline,metric,model_edge,ci_low,ci_high,significant
-Season average,MAE (regular starters),0.34997406248515595,0.21724669591449722,0.5193579426921259,True
-Season average,Best XI: avg points per GW,11.5,-0.5714285714285714,24.928571428571427,False
-Season average,Captain pick: avg points,3.5714285714285716,1.2142857142857142,6.142857142857143,True
-Form (last 5 GW avg),MAE (regular starters),0.37770053970429057,0.2607822903334179,0.5353813216119118,True
-Form (last 5 GW avg),Best XI: avg points per GW,9.928571428571429,-3.787499999999999,24.858928571428578,False
-Form (last 5 GW avg),Captain pick: avg points,3.7857142857142856,0.8571428571428571,6.857142857142857,True
+Season average,MAE (regular starters),0.3204874492184141,0.1914287860985999,0.48199825009729147,True
+Season average,Best XI: avg points per GW,11.8,0.9316666666666672,22.866666666666667,True
+Season average,Captain pick: avg points,4.066666666666666,1.6,6.6,True
+Form (last 5 GW avg),MAE (regular starters),0.35223665165889056,0.23819030819710948,0.4994295958723969,True
+Form (last 5 GW avg),Best XI: avg points per GW,9.866666666666667,-2.6699999999999986,22.468333333333337,False
+Form (last 5 GW avg),Captain pick: avg points,4.466666666666667,1.3333333333333333,7.4,True
