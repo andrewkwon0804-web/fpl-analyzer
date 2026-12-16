@@ -25,7 +25,6 @@ export function ToastProvider({ children }) {
             className="pointer-events-auto flex items-center gap-4 rounded-[4px] border border-line2 bg-surface py-2.5 pl-4 pr-2 text-sm shadow-2xl">
             {x.text}
             {x.undo && <button onClick={() => { x.undo(); drop(x.k); }} className="hit rounded-lg px-3 py-1.5 font-medium text-mint hover:bg-raised">Undo</button>}
-            <kbd className="hidden">z</kbd>
           </animated.div>
         ))}
       </div>
