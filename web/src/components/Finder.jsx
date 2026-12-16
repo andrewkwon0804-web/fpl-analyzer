@@ -37,6 +37,7 @@ export default function Finder({ data, onPick }) {
           if (e.key === "ArrowDown") { e.preventDefault(); setCur((c) => Math.min(hits.length - 1, c + 1)); }
           if (e.key === "ArrowUp") { e.preventDefault(); setCur((c) => Math.max(0, c - 1)); }
           if (e.key === "Enter" && hits[cur]) pick(hits[cur]);
+          if (e.key === "Escape") { setQ(""); e.currentTarget.blur(); }
         }}
         className="h-[52px] w-full rounded-[6px] border border-line2 bg-surface/80 pl-11 pr-12 text-[16px] outline-none transition-colors placeholder:text-text3 focus:border-mint [&::-webkit-search-cancel-button]:hidden" />
       <kbd className="absolute right-3.5 top-1/2 -translate-y-1/2 rounded-md border border-line2 px-2 font-mono text-xs text-text3 max-sm:hidden">/</kbd>
