@@ -2849,23 +2849,23 @@
      "minutes": null
     },
     {
-     "id": 346,
-     "name": "Calvert-Lewin",
-     "team": "LEE",
-     "pos": "FWD",
-     "price": 6.4,
-     "pred": 4.86,
-     "start": true,
-     "points": null,
-     "minutes": null
-    },
-    {
      "id": 166,
      "name": "N.Jackson",
      "team": "AVL",
      "pos": "FWD",
      "price": 7.1,
      "pred": 3.78,
+     "start": true,
+     "points": null,
+     "minutes": null
+    },
+    {
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "pos": "FWD",
+     "price": 6.4,
+     "pred": 3.65,
      "start": true,
      "points": null,
      "minutes": null
