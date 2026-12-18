@@ -1,9 +1,10 @@
 """Step 9b: one of the model's trees, for the model report's tree view.
 
-The gradient boosting model is a sum of small decision trees. This writes the first one
-(the tree that does the most work: it carries the largest share of the split gain) and a
-sample of real 2025-26 player-gameweeks, so the page can send each player down the tree
-using the same thresholds the model uses.
+The gradient boosting model is a sum of small decision trees. This writes the earliest tree
+with no split on a categorical feature (position), so every split reads "feature <= value",
+along with its share of the model's total split gain and a sample of real 2025-26
+player-gameweeks, so the page can send each player down the tree using the same thresholds
+the model uses.
 
 Writes docs/data/tree.json. Run on its own: python src/fpl/export_tree.py
 """
