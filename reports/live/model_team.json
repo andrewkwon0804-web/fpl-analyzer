@@ -2832,7 +2832,7 @@
      "team": "TOT",
      "pos": "DEF",
      "price": 5.3,
-     "pred": 0.93,
+     "pred": 1.24,
      "start": false,
      "points": null,
      "minutes": null
@@ -2843,7 +2843,7 @@
      "team": "CRY",
      "pos": "DEF",
      "price": 4.2,
-     "pred": 0.9,
+     "pred": 0.3,
      "start": false,
      "points": null,
      "minutes": null
