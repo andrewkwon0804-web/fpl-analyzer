@@ -167,9 +167,9 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 153,Disasi,CRY,DEF,4.4,2.171,1.467,100.0,72.0,False,False,False,False
 647,Osorio,CRY,MID,5.4,2.166,2.154,,32.6,False,False,False,False
 401,Marmoush,TOT,FWD,7.0,2.164,2.267,100.0,38.0,False,False,False,False
+305,Davis,IPS,DEF,3.9,2.164,2.733,100.0,88.4,False,False,False,False
 457,J.Murphy,NEW,MID,5.9,2.164,2.4,,37.6,False,False,False,False
 77,Adli,BOU,MID,4.8,2.149,1.067,100.0,19.8,False,False,False,False
-305,Davis,IPS,DEF,4.0,2.14,2.733,100.0,88.4,False,False,False,False
 316,Emersonn,IPS,FWD,5.3,2.14,3.0,100.0,55.6,False,False,False,False
 591,Enciso,IPS,MID,5.5,2.126,3.4,100.0,81.0,False,False,False,False
 512,Kudus,TOT,MID,6.5,2.122,3.067,100.0,77.6,False,False,False,False
@@ -511,7 +511,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 197,Bassette,COV,FWD,4.5,0.0,0.0,0.0,0.0,False,False,False,False
 205,Sosa,CRY,DEF,4.5,0.0,0.0,0.0,0.0,False,False,False,False
 206,Chadi Riad,CRY,DEF,4.3,0.0,0.0,0.0,0.0,False,False,False,False
-208,Sarr,CRY,MID,6.2,0.0,0.0,0.0,0.0,False,False,False,False
+208,Sarr,CRY,MID,6.1,0.0,0.0,0.0,0.0,False,False,False,False
 215,Devenny,CRY,MID,5.0,0.0,0.0,0.0,0.0,False,False,False,False
 216,Esse,CRY,MID,5.0,0.0,0.0,0.0,0.0,False,False,False,False
 217,M.França,CRY,MID,4.9,0.0,0.0,0.0,0.0,False,False,False,False
