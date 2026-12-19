@@ -2827,6 +2827,17 @@
      "minutes": null
     },
     {
+     "id": 204,
+     "name": "Mitchell",
+     "team": "CRY",
+     "pos": "DEF",
+     "price": 4.2,
+     "pred": 1.2,
+     "start": false,
+     "points": null,
+     "minutes": null
+    },
+    {
      "id": 112,
      "name": "Van Hecke",
      "team": "TOT",
@@ -2838,13 +2849,13 @@
      "minutes": null
     },
     {
-     "id": 204,
-     "name": "Mitchell",
-     "team": "CRY",
-     "pos": "DEF",
-     "price": 4.2,
-     "pred": 0.3,
-     "start": false,
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "pos": "FWD",
+     "price": 6.4,
+     "pred": 4.86,
+     "start": true,
      "points": null,
      "minutes": null
     },
@@ -2855,17 +2866,6 @@
      "pos": "FWD",
      "price": 7.1,
      "pred": 3.78,
-     "start": true,
-     "points": null,
-     "minutes": null
-    },
-    {
-     "id": 346,
-     "name": "Calvert-Lewin",
-     "team": "LEE",
-     "pos": "FWD",
-     "price": 6.4,
-     "pred": 3.65,
      "start": true,
      "points": null,
      "minutes": null
