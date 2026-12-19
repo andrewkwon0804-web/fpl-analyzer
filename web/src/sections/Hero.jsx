@@ -9,7 +9,8 @@ function Copy({ text }) {
   return (
     <button onClick={() => { navigator.clipboard?.writeText(text); setDone(true); setTimeout(() => setDone(false), 1400); }}
       className="flex h-9 items-center gap-3 border border-line2 bg-raised/70 px-3 font-mono text-[13px] text-text2 hover:text-text" aria-label={`Copy ${text}`}>
-      {text}<span className="text-text3">{done ? "copied" : "⧉"}</span>
+      {text}<span className="text-text3" aria-hidden="true">{done ? "copied" : "⧉"}</span>
+      <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
     </button>
   );
 }
