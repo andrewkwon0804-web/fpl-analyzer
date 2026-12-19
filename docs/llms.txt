@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 16 (using games through gameweek 15).
-Data source: official FPL API. Last refreshed: 2026-12-18.
+Data source: official FPL API. Last refreshed: 2026-12-19.
 
 ## Pages
 
@@ -20,7 +20,7 @@ Groß, Tavernier, Haaland, Gabriel, De Cuyper, Rice, Gibbs-White, B.Fernandes, I
 
 ## Top 15 predicted players, gameweek 16
 
-- Groß (Brighton, MID, £6.3m): 6.9 predicted points
+- Groß (Brighton, MID, £6.4m): 7.1 predicted points
 - Tavernier (Bournemouth, MID, £6.9m): 6.0 predicted points
 - Haaland (Man City, FWD, £15.8m): 5.7 predicted points
 - Gabriel (Arsenal, DEF, £8.3m): 5.7 predicted points
@@ -29,7 +29,7 @@ Groß, Tavernier, Haaland, Gabriel, De Cuyper, Rice, Gibbs-White, B.Fernandes, I
 - Gibbs-White (Nott'm Forest, MID, £8.0m): 5.0 predicted points
 - B.Fernandes (Man Utd, MID, £11.7m): 4.7 predicted points
 - Isak (Liverpool, FWD, £9.3m): 4.7 predicted points
-- Vuskovic (Brighton, DEF, £5.5m): 4.5 predicted points
+- Vuskovic (Brighton, DEF, £5.6m): 4.5 predicted points
 - Muharemović (Leeds, DEF, £5.4m): 4.5 predicted points
 - Ødegaard (Arsenal, MID, £6.7m): 4.5 predicted points
 - Enzo (Man City, MID, £6.8m): 4.4 predicted points

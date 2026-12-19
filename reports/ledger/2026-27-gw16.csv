@@ -1,5 +1,5 @@
 player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,chance_of_playing,minutes_l5,in_xi,captain,rule_in_xi,rule_captain
-124,Groß,BHA,MID,6.3,6.924,6.133,,90.0,True,True,True,False
+124,Groß,BHA,MID,6.4,7.063,6.133,,90.0,True,True,True,False
 68,Tavernier,BOU,MID,6.9,6.048,5.4,,70.8,True,False,True,False
 411,Haaland,MCI,FWD,15.8,5.689,6.733,100.0,90.0,True,False,True,True
 4,Gabriel,ARS,DEF,8.3,5.68,5.467,,90.0,True,False,True,False
@@ -8,7 +8,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 480,Gibbs-White,NFO,MID,8.0,4.947,4.467,100.0,90.0,True,False,False,False
 426,B.Fernandes,MUN,MID,11.7,4.707,4.733,100.0,90.0,True,False,False,False
 379,Isak,LIV,FWD,9.3,4.704,4.933,100.0,81.2,True,False,False,False
-504,Vuskovic,BHA,DEF,5.5,4.52,5.933,100.0,80.6,True,False,True,False
+504,Vuskovic,BHA,DEF,5.6,4.52,5.933,100.0,80.6,True,False,True,False
 334,Muharemović,LEE,DEF,5.4,4.465,5.267,,90.0,False,False,False,False
 15,Ødegaard,ARS,MID,6.7,4.451,5.0,,77.6,False,False,False,False
 155,Enzo,MCI,MID,6.8,4.367,3.2,,61.4,False,False,False,False
@@ -20,7 +20,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 366,Wirtz,LIV,MID,8.1,4.149,5.467,100.0,88.0,False,False,True,False
 533,Mukiele,SUN,DEF,5.3,4.126,3.533,100.0,89.8,False,False,False,False
 368,Szoboszlai,LIV,MID,6.9,4.061,3.667,100.0,90.0,False,False,False,False
-79,Evanilson,BOU,FWD,6.7,4.06,5.333,,82.6,False,False,True,False
+79,Evanilson,BOU,FWD,6.8,4.06,5.333,,82.6,False,False,True,False
 154,Palmer,CHE,MID,9.5,4.059,4.333,100.0,88.4,False,False,False,False
 338,Ampadu,LEE,MID,5.3,4.055,3.667,,90.0,False,False,False,False
 385,Trafford,LEE,GK,5.2,4.034,5.133,,90.0,False,False,False,False
@@ -37,7 +37,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 95,O.Dango,BRE,MID,6.3,3.781,4.067,,78.2,False,False,False,False
 362,Jacquet,LIV,DEF,5.2,3.744,4.467,100.0,90.0,False,False,False,False
 237,Ndiaye,MCI,MID,5.6,3.704,3.533,,62.6,False,False,False,False
-106,Thiago,BRE,FWD,7.7,3.7,2.733,100.0,36.0,False,False,False,False
+106,Thiago,BRE,FWD,7.8,3.7,2.733,100.0,36.0,False,False,False,False
 45,McGinn,AVL,MID,5.4,3.683,3.733,,72.8,False,False,False,False
 529,Roefs,SUN,GK,4.8,3.655,3.8,,90.0,False,False,False,False
 481,Anderson,MCI,MID,6.2,3.649,3.533,100.0,86.8,False,False,False,False
@@ -113,8 +113,8 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 229,Tarkowski,EVE,DEF,6.1,2.725,3.667,100.0,25.8,False,False,False,False
 198,Henderson,CRY,GK,4.9,2.721,1.467,100.0,90.0,False,False,False,False
 367,Gakpo,LIV,MID,7.0,2.71,2.867,100.0,18.0,False,False,False,False
-53,Manzambi,AVL,MID,6.3,2.686,4.267,100.0,66.6,False,False,False,False
 501,Danso,SUN,DEF,5.0,2.679,0.8,100.0,54.0,False,False,False,False
+53,Manzambi,AVL,MID,6.2,2.672,4.267,100.0,66.6,False,False,False,False
 250,Leno,FUL,GK,4.5,2.648,3.133,,90.0,False,False,False,False
 110,Rushworth,COV,GK,4.4,2.609,2.533,,90.0,False,False,False,False
 5,J.Timber,ARS,DEF,6.5,2.598,1.6,100.0,59.8,False,False,False,False
@@ -222,13 +222,13 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 545,Sadiki,SUN,MID,4.8,1.748,1.9,75.0,70.2,False,False,False,False
 263,Kevin,FUL,MID,5.1,1.743,0.6,,30.4,False,False,False,False
 655,Gboho,COV,MID,5.5,1.741,1.5,,46.8,False,False,False,False
-417,Dalot,MUN,DEF,4.7,1.723,1.533,,74.2,False,False,False,False
 34,Pau,AVL,DEF,4.4,1.714,1.6,100.0,75.0,False,False,False,False
 584,Hamer,COV,MID,5.2,1.711,0.733,,43.6,False,False,False,False
 430,Mount,MUN,MID,5.4,1.71,0.933,100.0,42.4,False,False,False,False
 499,Pedro Porro,TOT,DEF,5.3,1.71,2.0,100.0,63.0,False,False,False,False
 465,Osula,NEW,FWD,5.8,1.706,1.933,100.0,62.8,False,False,False,False
 456,J.Ramsey,NEW,MID,4.8,1.695,1.2,100.0,71.6,False,False,False,False
+417,Dalot,MUN,DEF,4.6,1.693,1.533,,74.2,False,False,False,False
 570,Palacios,FUL,MID,5.2,1.687,1.6,,31.4,False,False,False,False
 429,Rashford,MUN,MID,6.8,1.671,1.0,100.0,9.0,False,False,False,False
 313,Clarke,IPS,MID,5.2,1.664,2.267,,36.4,False,False,False,False
@@ -291,11 +291,11 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 416,De Ligt,MUN,DEF,4.9,1.291,0.35,75.0,51.2,False,False,False,False
 114,Boscagli,BHA,DEF,4.5,1.287,3.533,100.0,38.2,False,False,False,False
 33,Mings,AVL,DEF,4.4,1.281,1.6,100.0,14.8,False,False,False,False
-112,Van Hecke,TOT,DEF,5.3,1.238,4.8,100.0,63.0,False,False,False,False
 521,Kulusevski,TOT,MID,6.5,1.235,0.533,100.0,6.2,False,False,False,False
 369,Ngumoha,LIV,MID,5.7,1.225,1.8,,46.2,False,False,False,False
 266,Cairney,FUL,MID,4.9,1.2,0.467,100.0,15.6,False,False,False,False
 506,Udogie,TOT,DEF,4.4,1.189,1.333,100.0,34.0,False,False,False,False
+112,Van Hecke,TOT,DEF,5.2,1.187,4.8,100.0,63.0,False,False,False,False
 81,Rodríguez,BOU,FWD,6.0,1.171,0.533,100.0,3.2,False,False,False,False
 310,Matusiwa,IPS,MID,4.9,1.168,0.6,100.0,12.8,False,False,False,False
 381,Koumas,LIV,MID,4.9,1.165,0.933,,10.8,False,False,False,False
@@ -331,10 +331,10 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 574,Hjertø-Dahl,HUL,MID,4.7,0.788,0.267,,12.0,False,False,False,False
 559,Bamba,NEW,MID,4.7,0.748,0.4,,7.2,False,False,False,False
 543,Diarra,SUN,MID,5.3,0.729,0.533,100.0,2.6,False,False,False,False
+356,Virgil,LIV,DEF,6.4,0.718,0.933,25.0,72.0,False,False,False,False
 165,João Pedro,CHE,FWD,7.5,0.714,2.35,75.0,0.0,False,False,False,False
 255,J.Cuenca,FUL,DEF,4.4,0.703,0.2,,13.2,False,False,False,False
 422,Mazraoui,MUN,DEF,4.3,0.688,0.667,100.0,7.8,False,False,False,False
-356,Virgil,LIV,DEF,6.5,0.684,0.933,25.0,72.0,False,False,False,False
 303,Kipré,IPS,DEF,3.8,0.675,0.067,,9.4,False,False,False,False
 320,Akpom,IPS,FWD,4.9,0.645,0.867,,1.0,False,False,False,False
 435,Lacey,MUN,MID,4.9,0.634,0.333,,7.6,False,False,False,False
@@ -400,7 +400,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 158,Gittens,CHE,MID,5.8,0.08,0.0,100.0,0.0,False,False,False,False
 58,Forster,BOU,GK,3.9,0.078,0.0,,0.0,False,False,False,False
 623,Bentley,COV,GK,3.9,0.077,0.0,,0.0,False,False,False,False
-395,Lewis,MCI,DEF,4.3,0.073,0.133,,0.0,False,False,False,False
+395,Lewis,MCI,DEF,4.2,0.073,0.133,,0.0,False,False,False,False
 615,Di Gregorio,BOU,GK,4.5,0.072,0.0,,0.0,False,False,False,False
 648,Bahoya,LEE,MID,4.8,0.072,0.231,100.0,0.0,False,False,False,False
 35,Bogarde,AVL,MID,4.8,0.071,0.067,,0.0,False,False,False,False
@@ -555,7 +555,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 439,Šeško,MUN,FWD,6.8,0.0,0.0,0.0,0.0,False,False,False,False
 441,Obi,MUN,FWD,4.5,0.0,0.0,0.0,0.0,False,False,False,False
 532,Ballard,SUN,DEF,4.7,0.0,0.0,0.0,0.0,False,False,False,False
-336,Okafor,LEE,MID,5.7,0.0,0.0,0.0,51.0,False,False,False,False
+336,Okafor,LEE,MID,5.6,0.0,0.0,0.0,51.0,False,False,False,False
 326,Perri,LEE,GK,4.5,0.0,0.0,0.0,0.0,False,False,False,False
 333,Bornauw,LEE,DEF,4.5,0.0,0.0,0.0,0.0,False,False,False,False
 322,Al-Hamadi,IPS,FWD,5.0,0.0,0.0,0.0,0.0,False,False,False,False
@@ -628,7 +628,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 234,Patterson,EVE,DEF,4.5,0.0,0.0,0.0,0.0,False,False,False,False
 252,McNally,FUL,GK,4.0,0.0,0.0,0.0,0.0,False,False,False,False
 264,Bobb,FUL,MID,5.4,0.0,0.0,0.0,15.2,False,False,False,False
-268,King,FUL,MID,5.2,0.0,0.0,0.0,51.4,False,False,False,False
+268,King,FUL,MID,5.1,0.0,0.0,0.0,51.4,False,False,False,False
 269,Sessegnon,FUL,DEF,4.3,0.0,0.0,0.0,47.4,False,False,False,False
 544,Xhaka,SUN,MID,5.2,0.0,0.0,0.0,0.0,False,False,False,False
 240,Iroegbunam,HUL,MID,5.0,0.0,0.0,0.0,8.8,False,False,False,False

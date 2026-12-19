@@ -2831,8 +2831,8 @@
      "name": "Van Hecke",
      "team": "TOT",
      "pos": "DEF",
-     "price": 5.3,
-     "pred": 1.24,
+     "price": 5.2,
+     "pred": 1.19,
      "start": false,
      "points": null,
      "minutes": null
@@ -2908,8 +2908,8 @@
      "name": "Gro\u00df",
      "team": "BHA",
      "pos": "MID",
-     "price": 6.3,
-     "pred": 6.92,
+     "price": 6.4,
+     "pred": 7.06,
      "start": true,
      "points": null,
      "minutes": null
