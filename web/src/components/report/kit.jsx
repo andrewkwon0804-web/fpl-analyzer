@@ -100,7 +100,7 @@ export function Figure({ n, title, children, caption, takeaway, table, file, con
           <span className="max-w-[68ch]">{caption}</span>
           {table && (
             <button onClick={() => download(`${file || `figure-${n}`}.csv`, toCsv(table.columns, table.rows))}
-              className="font-medium text-[10.5px] text-text3 hover:text-mint">Download CSV ↓</button>
+              className="font-medium text-[10.5px] text-text3 hover:text-mint">Download CSV <span aria-hidden="true">↓</span></button>
           )}
         </figcaption>
       )}

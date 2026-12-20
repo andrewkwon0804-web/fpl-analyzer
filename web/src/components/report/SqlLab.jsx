@@ -283,7 +283,7 @@ export default function SqlLab({ queries }) {
               {result && result.columns.length > 0 && (
                 <div className="flex items-center gap-2">
                   <Seg label="Result view" options={[["table", "Table"], ["chart", "Chart"]]} value={view} onChange={setView} />
-                  <button onClick={csv} className="font-medium text-[10.5px] text-text3 hover:text-mint">CSV ↓</button>
+                  <button onClick={csv} aria-label="Download query results as CSV" className="font-medium text-[10.5px] text-text3 hover:text-mint">CSV <span aria-hidden="true">↓</span></button>
                 </div>
               )}
             </div>
