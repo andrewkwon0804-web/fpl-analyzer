@@ -168,7 +168,7 @@ Note on query 02: the data stores ownership as a raw count of managers, not a pe
 
 ```
 run_pipeline.py          one command to rebuild everything (--refresh: the weekly update only)
-src/fpl/                 ingest, load_db, run_sql, leakage, model, live, ledger, picks, report, exports
+src/fpl/                 fetch_official, ingest, load_db, run_sql, leakage, model, live, ledger, picks, model_team, report, site_seo, exports
 .github/workflows/       refresh.yml (scheduled data refresh), ci.yml (site build on every push)
 reports/ledger/          picks saved before each deadline, and their scores
 sql/schema.sql           relational schema with keys and constraints
@@ -181,7 +181,7 @@ web/                     the website's source (React, Vite, three.js, Observable
 docs/                    the built website (GitHub Pages)
 sql/analysis/            standalone analysis queries
 sql/tableau_exports.sql  flat views for Tableau
-tests/                   pytest checks for duplicates, double gameweeks, missing xG, and leakage
+tests/                   pytest checks for duplicates, double gameweeks, missing xG and leakage, plus unit tests for the pipeline's helpers
 app/                     Streamlit web app (reads the CSVs above)
 reports/                 metrics, SQL results, figures
 tableau/                 Tableau workbook, its generator script and CSV extracts
