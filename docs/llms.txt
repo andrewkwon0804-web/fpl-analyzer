@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 16 (using games through gameweek 15).
-Data source: official FPL API. Last refreshed: 2026-12-20.
+Data source: official FPL API. Last refreshed: 2026-12-21.
 
 ## Pages
 
@@ -16,7 +16,7 @@ Data source: official FPL API. Last refreshed: 2026-12-20.
 
 ## This week's best XI
 
-Groß, Tavernier, Haaland, Gabriel, De Cuyper, Rice, Gibbs-White, Calvert-Lewin, B.Fernandes, Vuskovic, Verbruggen. Captain: Groß.
+Groß, Tavernier, Haaland, Gabriel, De Cuyper, Rice, Calvert-Lewin, Gibbs-White, B.Fernandes, Vuskovic, Verbruggen. Captain: Groß.
 
 ## Top 15 predicted players, gameweek 16
 
@@ -26,15 +26,15 @@ Groß, Tavernier, Haaland, Gabriel, De Cuyper, Rice, Gibbs-White, Calvert-Lewin,
 - Gabriel (Arsenal, DEF, £8.3m): 5.7 predicted points
 - De Cuyper (Brighton, DEF, £5.8m): 5.7 predicted points
 - Rice (Arsenal, MID, £7.4m): 5.4 predicted points
+- Calvert-Lewin (Leeds, FWD, £6.5m): 5.0 predicted points
 - Gibbs-White (Nott'm Forest, MID, £8.0m): 5.0 predicted points
-- Calvert-Lewin (Leeds, FWD, £6.4m): 4.9 predicted points
 - B.Fernandes (Man Utd, MID, £11.7m): 4.7 predicted points
 - Isak (Liverpool, FWD, £9.2m): 4.7 predicted points
 - Vuskovic (Brighton, DEF, £5.6m): 4.5 predicted points
 - Muharemović (Leeds, DEF, £5.4m): 4.5 predicted points
-- Ødegaard (Arsenal, MID, £6.7m): 4.5 predicted points
+- Ødegaard (Arsenal, MID, £6.8m): 4.4 predicted points
 - Enzo (Man City, MID, £6.8m): 4.4 predicted points
-- Rogers (Chelsea, MID, £8.0m): 4.3 predicted points
+- Neto (Chelsea, MID, £6.6m): 4.4 predicted points
 
 ## Method in short
 
