@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from fpl.model import baselines, paired_bootstrap
+from fpl.model import baselines, paired_bootstrap, per_gameweek
 
 
 def weekly(mae, xi, cap):
@@ -45,3 +45,31 @@ def test_baselines_fall_back_when_history_is_missing():
     out = baselines(df)
     assert out["Season average"].tolist() == [5.0, 4.0, 0.0]
     assert out["Form (last 5 GW avg)"].tolist() == [7.0, 4.0, 0.0]
+
+
+def test_per_gameweek_scores_picks_and_skips_constant_predictions():
+    """A constant prediction has no rank correlation, a captain with 0 minutes is
+    flagged, and MAE only counts players averaging 60+ minutes."""
+    positions = ["GK"] * 2 + ["DEF"] * 5 + ["MID"] * 5 + ["FWD"] * 3
+    ids = list(range(15))
+    df = pd.DataFrame({
+        "gw": [1] * 15 + [2] * 15,
+        "player_id": ids * 2,
+        "position": positions * 2,
+        "target_points": ids * 2,
+        "minutes_actual": [0] + [90] * 14 + [90] * 15,
+        "minutes_l5": [np.nan] * 15 + [90] * 5 + [30] * 10,
+    })
+    # GW1: everyone predicted 0. GW2: same order as actual points, off by 1 for regulars.
+    pred = pd.Series([0.0] * 15 + [i + 1 for i in ids[:5]] + [2.0 * i for i in ids[5:]])
+    table = per_gameweek(df, pred)
+
+    gw1 = table.loc[1]
+    assert np.isnan(gw1["rank_corr"]) and np.isnan(gw1["mae_regulars"])
+    assert gw1["captain_benched"] and gw1["captain_points"] == 0  # tie broken by player_id
+    assert gw1["xi_points"] == 0 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 12
+
+    gw2 = table.loc[2]
+    assert np.isclose(gw2["rank_corr"], 1.0) and gw2["mae_regulars"] == 1.0
+    assert not gw2["captain_benched"] and gw2["captain_points"] == 14
+    assert gw2["xi_points"] == 1 + 4 + 5 + 6 + 8 + 9 + 10 + 11 + 12 + 13 + 14 + 14
