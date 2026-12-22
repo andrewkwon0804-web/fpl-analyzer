@@ -2789,7 +2789,7 @@
      "in": 68
     }
    ],
-   "bank": 0.6,
+   "bank": 0.7,
    "free_transfers": 1,
    "captain": 124,
    "squad": [
@@ -2919,8 +2919,8 @@
      "name": "Tavernier",
      "team": "BOU",
      "pos": "MID",
-     "price": 6.9,
-     "pred": 6.05,
+     "price": 6.8,
+     "pred": 5.91,
      "start": true,
      "points": null,
      "minutes": null
