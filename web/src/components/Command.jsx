@@ -33,22 +33,24 @@ export default function Command({ data, open, setOpen, onPlayer, places }) {
       .slice(0, t ? 8 : 4).map((p) => ({ label: p.name, kind: `${p.short} ${p.pos}`, value: p.pred.toFixed(1), run: () => onPlayer(p) }));
     return [...players, ...pages.filter((x) => !t || norm(x.label).includes(t))];
   }, [q, data, onPlayer, places]);
+  useEffect(() => { if (open) document.getElementById(`cmd-opt-${cur}`)?.scrollIntoView({ block: "nearest" }); }, [cur, open]);
   const run = (it) => { setOpen(false); setTimeout(it.run, 60); };
   const tr = useTransition(open, { from: { o: 0, s: 0.97 }, enter: { o: 1, s: 1 }, leave: { o: 0, s: 0.98 }, config: { tension: 380, friction: 30 } });
   return tr((st, show) => show && (
     <animated.div style={{ opacity: st.o }} className="fixed inset-0 z-[150] grid place-items-start bg-bg/60 px-4 pt-[14vh] backdrop-blur-sm" onPointerDown={(e) => e.target === e.currentTarget && setOpen(false)}>
       <animated.div style={{ transform: st.s.to((s) => `scale(${s})`) }} role="dialog" aria-label="Search"
         className="mx-auto w-full max-w-[560px] overflow-hidden rounded-[6px] border border-line2 bg-surface shadow-2xl">
-        <input ref={input} autoFocus aria-label="Search players, sections and pages" value={q} onChange={(e) => { setQ(e.target.value); setCur(0); }}
+        <input ref={input} autoFocus aria-label="Search players, sections and pages" role="combobox" aria-expanded="true" aria-controls="cmd-list"
+          aria-activedescendant={items[cur] ? `cmd-opt-${cur}` : undefined} value={q} onChange={(e) => { setQ(e.target.value); setCur(0); }}
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") { e.preventDefault(); setCur((c) => Math.min(items.length - 1, c + 1)); }
             if (e.key === "ArrowUp") { e.preventDefault(); setCur((c) => Math.max(0, c - 1)); }
             if (e.key === "Enter" && items[cur]) run(items[cur]);
           }}
           placeholder="Search players, sections and pages" className="h-14 w-full border-b border-line bg-transparent px-5 text-[16px] outline-none placeholder:text-text3" />
-        <ul className="max-h-[50vh] overflow-auto p-2" role="listbox">
+        <ul className="max-h-[50vh] overflow-auto p-2" role="listbox" id="cmd-list">
           {items.map((it, i) => (
-            <li key={it.label + it.kind} role="option" aria-selected={i === cur} onPointerMove={() => setCur(i)} onClick={() => run(it)}
+            <li key={it.label + it.kind} id={`cmd-opt-${i}`} role="option" aria-selected={i === cur} onPointerMove={() => setCur(i)} onClick={() => run(it)}
               className={`flex cursor-pointer items-center justify-between rounded-[4px] px-3 py-2.5 ${i === cur ? "bg-raised" : ""}`}>
               <span>{it.label} <small className="ml-1.5 text-text3">{it.kind}</small></span>
               {it.value && <span className="num font-display text-mint">{it.value}</span>}
