@@ -3,7 +3,7 @@
 > Predicted Fantasy Premier League points for every player, from a gradient boosting model trained on
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
-Season 2026-27, predictions for gameweek 16 (using games through gameweek 15).
+Season 2026-27, predictions for gameweek 17 (using games through gameweek 16).
 Data source: official FPL API. Last refreshed: 2026-12-22.
 
 ## Pages
@@ -16,25 +16,25 @@ Data source: official FPL API. Last refreshed: 2026-12-22.
 
 ## This week's best XI
 
-Groß, Tavernier, Haaland, Gabriel, De Cuyper, Rice, Calvert-Lewin, Gibbs-White, B.Fernandes, Vuskovic, Verbruggen. Captain: Groß.
+B.Fernandes, Groß, Haaland, Gibbs-White, Mbeumo, Gabriel, N.Jackson, Rice, De Cuyper, Raya, Branthwaite. Captain: B.Fernandes.
 
-## Top 15 predicted players, gameweek 16
+## Top 15 predicted players, gameweek 17
 
-- Groß (Brighton, MID, £6.4m): 7.1 predicted points
-- Tavernier (Bournemouth, MID, £6.8m): 5.9 predicted points
-- Haaland (Man City, FWD, £15.9m): 5.7 predicted points
-- Gabriel (Arsenal, DEF, £8.3m): 5.7 predicted points
-- De Cuyper (Brighton, DEF, £5.8m): 5.7 predicted points
-- Rice (Arsenal, MID, £7.4m): 5.4 predicted points
-- Calvert-Lewin (Leeds, FWD, £6.5m): 5.0 predicted points
-- Gibbs-White (Nott'm Forest, MID, £8.0m): 5.0 predicted points
-- B.Fernandes (Man Utd, MID, £11.7m): 4.7 predicted points
-- Isak (Liverpool, FWD, £9.2m): 4.7 predicted points
-- Vuskovic (Brighton, DEF, £5.6m): 4.5 predicted points
-- Muharemović (Leeds, DEF, £5.4m): 4.5 predicted points
-- Ødegaard (Arsenal, MID, £6.8m): 4.4 predicted points
-- Enzo (Man City, MID, £6.8m): 4.4 predicted points
-- Verbruggen (Brighton, GK, £5.0m): 4.4 predicted points
+- B.Fernandes (Man Utd, MID, £11.7m): 8.2 predicted points
+- Groß (Brighton, MID, £6.4m): 5.9 predicted points
+- Haaland (Man City, FWD, £15.9m): 5.8 predicted points
+- Gibbs-White (Nott'm Forest, MID, £8.0m): 5.7 predicted points
+- Mbeumo (Man Utd, MID, £7.5m): 5.6 predicted points
+- Gabriel (Arsenal, DEF, £8.3m): 5.5 predicted points
+- N.Jackson (Aston Villa, FWD, £7.1m): 5.3 predicted points
+- Rice (Arsenal, MID, £7.4m): 5.2 predicted points
+- Wirtz (Liverpool, MID, £8.1m): 5.0 predicted points
+- Thiago (Brentford, FWD, £7.8m): 5.0 predicted points
+- Rogers (Chelsea, MID, £8.0m): 4.9 predicted points
+- De Cuyper (Brighton, DEF, £5.8m): 4.6 predicted points
+- Raya (Arsenal, GK, £6.2m): 4.6 predicted points
+- Branthwaite (Everton, DEF, £5.5m): 4.6 predicted points
+- Neto (Chelsea, MID, £6.6m): 4.6 predicted points
 
 ## Method in short
 
