@@ -216,6 +216,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 569,Gonzalo,FUL,FWD,5.6,1.947,1.812,,32.2,False,False,False,False
 144,Gusto,CHE,DEF,4.7,1.929,0.812,100.0,30.6,False,False,False,False
 256,Tete,FUL,DEF,4.4,1.924,1.562,100.0,72.2,False,False,False,False
+305,Davis,IPS,DEF,3.9,1.895,2.625,100.0,75.8,False,False,False,False
 102,Yarmoliuk,BRE,MID,4.6,1.866,1.562,100.0,24.0,False,False,False,False
 488,I.Sangaré,NFO,MID,4.6,1.863,1.125,100.0,33.0,False,False,False,False
 514,Tel,TOT,MID,5.6,1.854,1.625,100.0,17.6,False,False,False,False
@@ -264,7 +265,6 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 570,Palacios,FUL,MID,5.2,1.463,1.5,,30.0,False,False,False,False
 421,Heaven,MUN,DEF,4.2,1.46,0.312,100.0,23.2,False,False,False,False
 582,Madjo,AVL,FWD,5.3,1.452,0.938,100.0,10.6,False,False,False,False
-305,Davis,IPS,DEF,3.9,1.421,1.969,75.0,75.8,False,False,False,False
 331,Gudmundsson,LEE,DEF,4.5,1.402,1.75,50.0,64.6,False,False,False,False
 553,Isidor,SUN,FWD,5.3,1.359,1.969,75.0,58.0,False,False,False,False
 548,Rigg,SUN,MID,4.7,1.351,0.844,75.0,58.2,False,False,False,False
@@ -276,6 +276,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 347,Nmecha,LEE,FWD,5.2,1.317,1.312,100.0,12.2,False,False,False,False
 213,Lerma,CRY,MID,4.8,1.316,1.938,,48.0,False,False,False,False
 521,Kulusevski,TOT,MID,6.5,1.307,0.562,100.0,6.4,False,False,False,False
+635,Larsson,FUL,MID,5.0,1.295,1.214,100.0,15.6,False,False,False,False
 74,Brooks,BOU,MID,4.9,1.257,0.562,100.0,16.2,False,False,False,False
 588,Khalaili,CRY,DEF,4.9,1.256,1.625,100.0,30.0,False,False,False,False
 222,Strand Larsen,CRY,FWD,5.9,1.254,1.875,75.0,24.6,False,False,False,False
@@ -304,7 +305,6 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 20,Dowman,ARS,MID,5.2,1.032,0.312,100.0,9.6,False,False,False,False
 104,Onyeka,COV,MID,4.7,1.026,1.062,100.0,24.0,False,False,False,False
 646,Fofana,SUN,MID,5.3,0.996,0.5,,12.8,False,False,False,False
-635,Larsson,FUL,MID,5.0,0.971,0.911,75.0,15.6,False,False,False,False
 282,Giles,HUL,DEF,4.0,0.963,1.531,50.0,42.6,False,False,False,False
 520,Bergvall,TOT,MID,5.3,0.956,1.0,100.0,13.0,False,False,False,False
 7,Lewis-Skelly,ARS,MID,5.2,0.891,1.125,,10.6,False,False,False,False
@@ -351,12 +351,12 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 11,Mosquera,ARS,DEF,5.0,0.374,0.75,100.0,0.0,False,False,False,False
 285,McNair,HUL,DEF,3.9,0.334,0.188,100.0,1.6,False,False,False,False
 81,Rodríguez,BOU,FWD,6.0,0.331,0.5,100.0,3.2,False,False,False,False
+318,Philogene,IPS,MID,5.3,0.33,0.688,100.0,14.6,False,False,False,False
 651,J.Angulo,SUN,FWD,4.4,0.32,0.143,,0.2,False,False,False,False
 195,Simms,COV,FWD,4.7,0.299,0.688,,5.4,False,False,False,False
 378,McConnell,LIV,MID,4.3,0.297,0.125,,0.4,False,False,False,False
 204,Mitchell,CRY,DEF,4.2,0.287,1.125,50.0,27.8,False,False,False,False
 419,Martinez,MUN,DEF,4.8,0.272,0.312,50.0,23.8,False,False,False,False
-318,Philogene,IPS,MID,5.3,0.248,0.516,75.0,14.6,False,False,False,False
 648,Bahoya,LEE,MID,4.8,0.243,0.214,75.0,0.2,False,False,False,False
 212,Hughes,CRY,MID,4.2,0.225,0.312,,0.8,False,False,False,False
 446,Schär,NEW,DEF,4.8,0.222,0.75,100.0,0.0,False,False,False,False
@@ -383,6 +383,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 160,Garnacho,AVL,MID,5.6,0.109,0.25,100.0,0.0,False,False,False,False
 270,Reed,FUL,MID,4.2,0.105,0.0,,0.0,False,False,False,False
 56,Abraham,AVL,FWD,5.5,0.105,0.25,100.0,0.0,False,False,False,False
+262,Smith Rowe,FUL,MID,5.2,0.098,0.188,100.0,0.0,False,False,False,False
 3,Meslier,ARS,GK,4.9,0.097,0.0,,0.0,False,False,False,False
 321,Walle Egeli,IPS,FWD,4.3,0.097,0.125,,0.0,False,False,False,False
 228,King,EVE,GK,4.4,0.094,0.0,,0.0,False,False,False,False
@@ -402,7 +403,6 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 126,O'Riley,BHA,MID,5.4,0.077,0.125,100.0,0.0,False,False,False,False
 351,Mamardashvili,LIV,GK,4.8,0.076,0.0,,0.0,False,False,False,False
 301,Palmer,IPS,GK,3.9,0.075,0.0,,0.0,False,False,False,False
-262,Smith Rowe,FUL,MID,5.2,0.074,0.141,75.0,0.0,False,False,False,False
 524,Olusesi,TOT,MID,4.3,0.074,0.0,,0.0,False,False,False,False
 438,Fletcher,MUN,MID,4.3,0.073,0.0,,0.0,False,False,False,False
 370,Chiesa,LIV,MID,5.3,0.073,0.062,100.0,0.0,False,False,False,False
