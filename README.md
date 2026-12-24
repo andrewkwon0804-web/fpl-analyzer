@@ -137,7 +137,7 @@ open FPL archive (CSV)                 SQLite: fpl.db
                   business questions      input audit     time-split training    CSVs for Tableau
 ```
 
-**Data.** Every player in every match from 2022-23 to the current 2026-27 season: about 117,000 player-match rows Finished seasons come from the community-maintained [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League) archive of the official FPL API. The archive lags the live season, so 2026-27 comes straight from the official API ([`src/fpl/fetch_official.py`](src/fpl/fetch_official.py)); for the gameweeks both cover, every row matches. FPL only started publishing per-match xG in gameweek 16 of 2022-23; the archive stores the earlier weeks as 0, so the pipeline treats them as missing (a test checks this).
+**Data.** Every player in every match from 2022-23 to the current 2026-27 season: about 117,000 player-match rows. Finished seasons come from the community-maintained [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League) archive of the official FPL API. The archive lags the live season, so 2026-27 comes straight from the official API ([`src/fpl/fetch_official.py`](src/fpl/fetch_official.py)); for the gameweeks both cover, every row matches. FPL only started publishing per-match xG in gameweek 16 of 2022-23; the archive stores the earlier weeks as 0, so the pipeline treats them as missing (a test checks this).
 
 **Cleaning.** Dropped exact duplicate rows in the 2025-26 export, converted prices from tenths to £m, mapped team names to ids per season, excluded the one-season "assistant manager" chip, and summed double gameweeks into one row per player per gameweek.
 
