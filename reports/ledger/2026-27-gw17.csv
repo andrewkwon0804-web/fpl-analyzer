@@ -20,9 +20,9 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 512,Kudus,TOT,MID,6.4,4.13,3.125,100.0,77.6,False,False,False,False
 226,Pickford,EVE,GK,5.5,4.108,3.0,,90.0,False,False,False,False
 233,Mykolenko,EVE,DEF,4.5,4.044,3.125,100.0,88.6,False,False,False,False
-127,Gomez,BHA,MID,5.0,4.029,5.562,,78.4,False,False,True,False
 249,Barry,EVE,FWD,5.7,4.022,4.75,,82.6,False,False,False,False
 499,Pedro Porro,TOT,DEF,5.3,4.018,1.938,100.0,62.6,False,False,False,False
+127,Gomez,BHA,MID,5.1,4.006,5.562,,78.4,False,False,True,False
 368,Szoboszlai,LIV,MID,6.9,3.98,3.562,100.0,87.4,False,False,False,False
 236,Dewsbury-Hall,EVE,MID,6.7,3.956,4.562,,89.6,False,False,False,False
 515,Maddison,TOT,MID,6.2,3.916,2.812,100.0,61.8,False,False,False,False
@@ -110,7 +110,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 114,Boscagli,BHA,DEF,4.5,2.882,3.875,100.0,43.0,False,False,False,False
 96,Damsgaard,BRE,MID,5.2,2.874,2.062,100.0,72.2,False,False,False,False
 558,Schlager,NFO,MID,4.9,2.848,3.25,100.0,86.0,False,False,False,False
-129,Ayari,BHA,MID,5.3,2.837,3.562,100.0,44.6,False,False,False,False
+129,Ayari,BHA,MID,5.2,2.842,3.562,100.0,44.6,False,False,False,False
 41,Buendía,AVL,MID,5.7,2.835,2.688,,36.2,False,False,False,False
 112,Van Hecke,TOT,DEF,5.2,2.829,4.688,100.0,63.0,False,False,False,False
 469,N.Williams,NFO,DEF,4.8,2.819,2.875,100.0,68.8,False,False,False,False
@@ -131,7 +131,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 73,Adams,BOU,MID,5.0,2.673,2.938,100.0,84.4,False,False,False,False
 613,Ahoka,SUN,MID,4.4,2.673,1.867,,90.0,False,False,False,False
 647,Osorio,CRY,MID,5.4,2.667,2.929,,41.4,False,False,False,False
-210,Wharton,CRY,MID,5.3,2.665,3.062,100.0,89.4,False,False,False,False
+210,Wharton,CRY,MID,5.2,2.665,3.062,100.0,89.4,False,False,False,False
 306,Greaves,IPS,DEF,3.8,2.659,0.5,,54.0,False,False,False,False
 165,João Pedro,CHE,FWD,7.5,2.656,3.0,100.0,5.6,False,False,False,False
 123,Hinshelwood,BHA,MID,5.8,2.641,2.125,100.0,47.0,False,False,False,False
@@ -374,7 +374,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 442,Pope,NEW,GK,4.8,0.137,0.0,,0.0,False,False,False,False
 51,George Hemmings,AVL,MID,4.2,0.13,0.625,100.0,0.0,False,False,False,False
 497,Dubravka,TOT,GK,3.8,0.128,0.0,,0.0,False,False,False,False
-508,Davies,TOT,DEF,3.9,0.128,0.5,,0.0,False,False,False,False
+508,Davies,TOT,DEF,3.8,0.128,0.5,,0.0,False,False,False,False
 392,Aït-Nouri,MCI,DEF,5.1,0.127,0.0,,0.0,False,False,False,False
 628,Allan,MCI,MID,6.0,0.123,0.286,,1.6,False,False,False,False
 325,Darlow,MUN,GK,4.4,0.121,0.0,100.0,0.0,False,False,False,False
@@ -447,8 +447,9 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 680,Casey,FUL,MID,4.5,0.046,0.0,,0.0,False,False,False,False
 294,Zambrano,HUL,MID,4.4,0.046,0.0,100.0,0.0,False,False,False,False
 396,Vitor Reis,MCI,DEF,4.4,0.045,0.062,,0.0,False,False,False,False
-179,Latibeaudiere,COV,DEF,3.9,0.045,0.062,,0.0,False,False,False,False
 177,Kesler-Hayden,COV,DEF,3.9,0.045,0.062,100.0,0.0,False,False,False,False
+179,Latibeaudiere,COV,DEF,3.9,0.045,0.062,,0.0,False,False,False,False
+178,Bidwell,COV,DEF,3.9,0.045,0.0,,0.0,False,False,False,False
 65,J.Araujo,BOU,DEF,4.4,0.045,0.0,100.0,0.0,False,False,False,False
 664,Salia,NEW,FWD,4.5,0.045,0.0,,0.0,False,False,False,False
 681,Bernardinho Cá,NEW,FWD,4.5,0.044,0.0,,0.0,False,False,False,False
@@ -473,10 +474,9 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 414,Heaton,MUN,GK,4.0,0.031,0.0,100.0,0.0,False,False,False,False
 662,Nicoll-Jazuli,CHE,MID,4.5,0.031,0.083,,0.0,False,False,False,False
 665,Mills,NEW,MID,4.5,0.03,0.0,,0.0,False,False,False,False
-666,Thompson,NEW,MID,4.5,0.03,0.0,,0.0,False,False,False,False
 659,Miley,NEW,MID,4.5,0.03,0.0,,0.0,False,False,False,False
+666,Thompson,NEW,MID,4.5,0.03,0.0,,0.0,False,False,False,False
 660,Fredrick,BRE,DEF,4.0,0.03,0.0,,0.0,False,False,False,False
-178,Bidwell,COV,DEF,4.0,0.03,0.0,,0.0,False,False,False,False
 355,Davies,LIV,GK,3.9,0.03,0.0,,0.0,False,False,False,False
 658,Ibrahim,BHA,MID,4.5,0.029,0.0,,0.0,False,False,False,False
 678,Chambers,LIV,DEF,4.0,0.028,0.0,,0.0,False,False,False,False
