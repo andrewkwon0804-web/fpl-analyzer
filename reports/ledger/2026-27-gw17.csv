@@ -102,7 +102,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 16,Madueke,ARS,MID,6.2,2.929,2.562,100.0,74.2,False,False,False,False
 583,Chavarria,CHE,DEF,4.9,2.902,1.5,100.0,86.4,False,False,False,False
 483,Ndoye,NFO,MID,5.4,2.898,3.25,100.0,43.8,False,False,False,False
-31,Konsa,ARS,DEF,4.6,2.897,3.938,100.0,54.0,False,False,False,False
+31,Konsa,ARS,DEF,4.5,2.897,3.938,100.0,54.0,False,False,False,False
 581,Diomande,NFO,DEF,5.3,2.892,1.5,,72.0,False,False,False,False
 43,Tielemans,MUN,MID,5.5,2.89,2.938,100.0,66.4,False,False,False,False
 271,Muniz,FUL,FWD,5.3,2.887,2.75,,81.6,False,False,False,False
@@ -114,7 +114,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 41,Buendía,AVL,MID,5.7,2.835,2.688,,36.2,False,False,False,False
 112,Van Hecke,TOT,DEF,5.2,2.829,4.688,100.0,63.0,False,False,False,False
 469,N.Williams,NFO,DEF,4.8,2.819,2.875,100.0,68.8,False,False,False,False
-455,Tonali,TOT,MID,5.2,2.812,2.75,100.0,72.0,False,False,False,False
+455,Tonali,TOT,MID,5.1,2.812,2.75,100.0,72.0,False,False,False,False
 501,Danso,SUN,DEF,5.0,2.799,1.312,100.0,72.0,False,False,False,False
 10,White,ARS,DEF,5.2,2.795,3.75,100.0,44.8,False,False,False,False
 188,Torp,COV,MID,5.2,2.778,2.062,,66.2,False,False,False,False
@@ -417,7 +417,7 @@ player_id,web_name,team_short,position,price,predicted_points,pred_season_avg,ch
 292,Ömür,HUL,MID,4.8,0.064,0.0,,0.0,False,False,False,False
 50,Burrowes,AVL,MID,4.3,0.064,0.0,,0.0,False,False,False,False
 158,Gittens,CHE,MID,5.8,0.064,0.0,75.0,0.0,False,False,False,False
-288,Dowell,HUL,MID,4.3,0.061,0.0,,0.0,False,False,False,False
+288,Dowell,HUL,MID,4.2,0.061,0.0,,0.0,False,False,False,False
 468,John,NFO,GK,4.4,0.06,0.0,,0.0,False,False,False,False
 577,Tomiyasu,CRY,DEF,4.3,0.059,0.188,100.0,0.0,False,False,False,False
 352,Woodman,LIV,GK,3.9,0.057,0.0,,0.0,False,False,False,False
