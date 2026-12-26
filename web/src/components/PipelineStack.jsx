@@ -12,6 +12,7 @@ import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPa
 import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
 import { reduced } from "../lib/motion.js";
 import { usePop } from "./Popover.jsx";
+import { goTo } from "./Nav.jsx";
 
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = (x) => 1 - Math.pow(1 - clamp(x), 3);
@@ -289,7 +290,7 @@ export default function PipelineStack({ data }) {
             </div>
             <p className="mt-4 text-[15px] text-text">{l.head}</p>
             <p className="mt-2 text-[13px] leading-relaxed text-text3">{l.body}</p>
-            <a href={LINKS[i][0]} onClick={(e) => { if (LINKS[i][0].startsWith("#")) { e.preventDefault(); document.querySelector(LINKS[i][0])?.scrollIntoView({ behavior: "smooth" }); } }}
+            <a href={LINKS[i][0]} onClick={(e) => { if (LINKS[i][0].startsWith("#")) { e.preventDefault(); goTo(LINKS[i][0]); } }}
               className={`grid font-medium text-[12px] text-mint transition-[grid-template-rows,opacity,margin] duration-500 ${sel === i || hover === i ? "mt-4 grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
               <span className="overflow-hidden">{LINKS[i][1]} ›</span>
             </a>
