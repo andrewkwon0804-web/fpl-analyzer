@@ -3026,7 +3026,7 @@
      "team": "CRY",
      "pos": "DEF",
      "price": 4.2,
-     "pred": 0.29,
+     "pred": 0.57,
      "start": false,
      "points": null,
      "minutes": null
@@ -3059,7 +3059,7 @@
      "team": "NEW",
      "pos": "FWD",
      "price": 5.7,
-     "pred": 0.0,
+     "pred": 1.86,
      "start": false,
      "points": null,
      "minutes": null
