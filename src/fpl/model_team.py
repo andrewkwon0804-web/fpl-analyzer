@@ -116,6 +116,8 @@ def score_week(rows: pd.DataFrame, start: list, captain: int) -> dict:
 
 
 def week_pool(df: pd.DataFrame, gw: int, owned: list) -> pd.DataFrame:
+    """Players available in gameweek gw, indexed by player_id, plus any owned player with no row
+    that week, who is kept at his last known price with no predicted points so he can be sold."""
     pool = df[df.gw == gw].set_index("player_id")
     missing = [i for i in owned if i not in pool.index]  # e.g. a player who left the league
     if missing:
