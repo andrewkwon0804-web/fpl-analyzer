@@ -1,7 +1,7 @@
 """Tests for model_team.py that need no database."""
 import pandas as pd
 
-from fpl.model_team import score_week
+from fpl.model_team import score_week, week_pool
 
 POSITIONS = ["GK"] * 2 + ["DEF"] * 5 + ["MID"] * 5 + ["FWD"] * 3
 START = [0, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13]  # 4-4-2; bench is 1 (GK), 6, 11, 14
@@ -33,3 +33,17 @@ def test_no_armband_when_captain_and_vice_both_miss():
     assert week["armband"] is None
     assert week["subs"] == [(12, 14), (13, 6)]  # the bench GK can't come on for a FWD
     assert week["points"] == 11 * 2
+
+
+def test_week_pool_keeps_owned_players_who_left_the_league():
+    """An owned player with no row this gameweek is added from his last row,
+    with no predicted points, no points and no minutes, so he can be sold."""
+    df = pd.DataFrame({  # player 1 has no gameweek 4 row
+        "player_id": [1, 2, 2], "gw": [3, 3, 4], "web_name": ["Gone", "Stay", "Stay"],
+        "team_short": ["AAA", "BBB", "BBB"], "position": ["MID", "FWD", "FWD"],
+        "price": [5.0, 7.0, 7.1], "pred": [3.0, 4.0, 4.5], "actual": [2, 6, 1], "minutes": [90, 90, 80],
+    })
+    pool = week_pool(df, 4, owned=[1, 2])
+    assert sorted(pool.index) == [1, 2]
+    assert pool.loc[2, ["pred", "actual", "minutes"]].tolist() == [4.5, 1, 80]
+    assert pool.loc[1, ["price", "pred", "actual", "minutes"]].tolist() == [5.0, 0.0, 0, 0]
