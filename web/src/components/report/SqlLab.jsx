@@ -252,7 +252,7 @@ export default function SqlLab({ queries }) {
           {/* presets */}
           <div className="no-scrollbar flex gap-1 overflow-x-auto border-b border-line px-3 py-2">
             {queries.map((q, i) => (
-              <button key={q.file} onClick={() => pick(i)}
+              <button key={q.file} onClick={() => pick(i)} aria-pressed={i === preset && isPreset}
                 className={`h-8 shrink-0 rounded-[4px] px-3 text-[12.5px] transition-colors ${i === preset && isPreset ? "bg-raised text-text" : "text-text3 hover:text-text2"}`}>
                 {NAMES[q.file] || q.file}
               </button>
