@@ -17,7 +17,15 @@ CHECK_COLUMNS = ["fpl_xp", "points_l3", "points_l5", "points_std", "xg_l5", "ict
 
 
 def leakage_table(df: pd.DataFrame) -> pd.DataFrame:
-    df = df.sort_values(["season", "player_id", "gw"]).copy()
+    """Correlate each CHECK_COLUMNS input with this gameweek's and next gameweek's points.
+
+    Next gameweek's points come from the same player's following row. Only rows where
+    the player averaged 60+ minutes over the last 5, played 60+ this week and next, and
+    has a positive fpl_xp are kept. A column is marked LEAKS when its correlation with
+    this gameweek is more than twice its correlation with the next. The sample size is
+    stored in the result's attrs["n"].
+    """
+    df =df.sort_values(["season", "player_id", "gw"]).copy()
     grp = df.groupby(["season", "player_id"])
     df["points_next"] = grp["target_points"].shift(-1)
     df["minutes_next"] = grp["minutes_actual"].shift(-1)
