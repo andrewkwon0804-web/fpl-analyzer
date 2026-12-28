@@ -127,6 +127,12 @@ def week_pool(df: pd.DataFrame, gw: int, owned: list) -> pd.DataFrame:
 
 
 def simulate() -> dict:
+    """Replay the model's own FPL team week by week, from gameweek 1 to the next deadline.
+
+    Played weeks are scored with the predictions made before each deadline; the next week
+    is picked but not scored. Picks already in LOG are reused, and new ones are added to
+    it, so a past decision never changes. Returns {"weeks": [...], "fpl": fpl_context()}.
+    """
     played = pd.read_csv(LIVE / "season_so_far_predictions.csv").rename(
         columns={"predicted_points": "pred", "actual_points": "actual"})
     nxt = pd.read_csv(LIVE / "next_gameweek_predictions.csv")
