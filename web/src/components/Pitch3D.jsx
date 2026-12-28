@@ -72,7 +72,7 @@ export default function Pitch3D({ data }) {
               <div key={p.id} className="absolute [transform-style:preserve-3d]" style={{ left: `${x * 100}%`, top: `${y * 100}%` }}>
                 {/* glow where the pin meets the grass */}
                 <animated.div className="absolute h-10 w-10 -translate-x-1/2 -translate-y-1/2 rounded-full"
-                  style={{ opacity: k, background: `radial-gradient(circle, rgb(var(--${isCap ? "mint" : "mint"}) / ${isCap ? 0.55 : 0.35}), transparent 70%)` }} />
+                  style={{ opacity: k, background: `radial-gradient(circle, rgb(var(--mint) / ${isCap ? 0.55 : 0.35}), transparent 70%)` }} />
                 {/* the pin: a thin bar standing up out of the pitch */}
                 <animated.div className="absolute left-0 top-0 w-[8px] origin-bottom rounded-full"
                   style={{ height: H, marginTop: -H, marginLeft: -4,
