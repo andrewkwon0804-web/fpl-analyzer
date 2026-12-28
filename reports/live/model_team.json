@@ -2963,8 +2963,8 @@
   },
   {
    "gw": 17,
-   "finished": false,
-   "points": null,
+   "finished": true,
+   "points": 59,
    "hits": 0,
    "transfers": [
     {
@@ -2984,6 +2984,189 @@
      "price": 8.3,
      "pred": 5.48,
      "start": true,
+     "points": 2,
+     "minutes": 90
+    },
+    {
+     "id": 115,
+     "name": "De Cuyper",
+     "team": "BHA",
+     "pos": "DEF",
+     "price": 5.8,
+     "pred": 4.62,
+     "start": true,
+     "points": 10,
+     "minutes": 80
+    },
+    {
+     "id": 388,
+     "name": "Gu\u00e9hi",
+     "team": "MCI",
+     "pos": "DEF",
+     "price": 5.8,
+     "pred": 3.73,
+     "start": true,
+     "points": 2,
+     "minutes": 90
+    },
+    {
+     "id": 112,
+     "name": "Van Hecke",
+     "team": "TOT",
+     "pos": "DEF",
+     "price": 5.2,
+     "pred": 2.83,
+     "start": false,
+     "points": 9,
+     "minutes": 90
+    },
+    {
+     "id": 204,
+     "name": "Mitchell",
+     "team": "CRY",
+     "pos": "DEF",
+     "price": 4.2,
+     "pred": 0.57,
+     "start": false,
+     "points": 2,
+     "minutes": 90
+    },
+    {
+     "id": 166,
+     "name": "N.Jackson",
+     "team": "AVL",
+     "pos": "FWD",
+     "price": 7.0,
+     "pred": 5.28,
+     "start": true,
+     "points": 9,
+     "minutes": 76
+    },
+    {
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "pos": "FWD",
+     "price": 6.5,
+     "pred": 3.85,
+     "start": true,
+     "points": 2,
+     "minutes": 90
+    },
+    {
+     "id": 464,
+     "name": "Wissa",
+     "team": "NEW",
+     "pos": "FWD",
+     "price": 5.7,
+     "pred": 1.86,
+     "start": false,
+     "points": 0,
+     "minutes": 0
+    },
+    {
+     "id": 226,
+     "name": "Pickford",
+     "team": "EVE",
+     "pos": "GK",
+     "price": 5.5,
+     "pred": 4.11,
+     "start": true,
+     "points": 2,
+     "minutes": 90
+    },
+    {
+     "id": 529,
+     "name": "Roefs",
+     "team": "SUN",
+     "pos": "GK",
+     "price": 4.8,
+     "pred": 3.4,
+     "start": false,
+     "points": 6,
+     "minutes": 90
+    },
+    {
+     "id": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "pos": "MID",
+     "price": 11.7,
+     "pred": 8.17,
+     "start": true,
+     "points": 6,
+     "minutes": 90
+    },
+    {
+     "id": 124,
+     "name": "Gro\u00df",
+     "team": "BHA",
+     "pos": "MID",
+     "price": 6.4,
+     "pred": 5.87,
+     "start": true,
+     "points": 3,
+     "minutes": 90
+    },
+    {
+     "id": 13,
+     "name": "Rice",
+     "team": "ARS",
+     "pos": "MID",
+     "price": 7.4,
+     "pred": 5.16,
+     "start": true,
+     "points": 2,
+     "minutes": 90
+    },
+    {
+     "id": 40,
+     "name": "Rogers",
+     "team": "CHE",
+     "pos": "MID",
+     "price": 8.0,
+     "pred": 4.86,
+     "start": true,
+     "points": 5,
+     "minutes": 90
+    },
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "LIV",
+     "pos": "MID",
+     "price": 6.9,
+     "pred": 3.98,
+     "start": true,
+     "points": 10,
+     "minutes": 90
+    }
+   ],
+   "subs": []
+  },
+  {
+   "gw": 18,
+   "finished": false,
+   "points": null,
+   "hits": 0,
+   "transfers": [
+    {
+     "out": 226,
+     "in": 57
+    }
+   ],
+   "bank": 1.0,
+   "free_transfers": 1,
+   "captain": 426,
+   "squad": [
+    {
+     "id": 4,
+     "name": "Gabriel",
+     "team": "ARS",
+     "pos": "DEF",
+     "price": 8.4,
+     "pred": 5.44,
+     "start": true,
      "points": null,
      "minutes": null
     },
@@ -2993,7 +3176,7 @@
      "team": "BHA",
      "pos": "DEF",
      "price": 5.8,
-     "pred": 4.62,
+     "pred": 3.72,
      "start": true,
      "points": null,
      "minutes": null
@@ -3004,7 +3187,7 @@
      "team": "MCI",
      "pos": "DEF",
      "price": 5.8,
-     "pred": 3.73,
+     "pred": 3.71,
      "start": true,
      "points": null,
      "minutes": null
@@ -3014,8 +3197,8 @@
      "name": "Van Hecke",
      "team": "TOT",
      "pos": "DEF",
-     "price": 5.2,
-     "pred": 2.83,
+     "price": 5.1,
+     "pred": 2.64,
      "start": false,
      "points": null,
      "minutes": null
@@ -3026,7 +3209,7 @@
      "team": "CRY",
      "pos": "DEF",
      "price": 4.2,
-     "pred": 0.57,
+     "pred": 1.55,
      "start": false,
      "points": null,
      "minutes": null
@@ -3037,7 +3220,7 @@
      "team": "AVL",
      "pos": "FWD",
      "price": 7.0,
-     "pred": 5.28,
+     "pred": 4.97,
      "start": true,
      "points": null,
      "minutes": null
@@ -3048,7 +3231,7 @@
      "team": "LEE",
      "pos": "FWD",
      "price": 6.5,
-     "pred": 3.85,
+     "pred": 4.8,
      "start": true,
      "points": null,
      "minutes": null
@@ -3059,18 +3242,18 @@
      "team": "NEW",
      "pos": "FWD",
      "price": 5.7,
-     "pred": 1.86,
+     "pred": 1.87,
      "start": false,
      "points": null,
      "minutes": null
     },
     {
-     "id": 226,
-     "name": "Pickford",
-     "team": "EVE",
+     "id": 57,
+     "name": "Petrovi\u0107",
+     "team": "BOU",
      "pos": "GK",
-     "price": 5.5,
-     "pred": 4.11,
+     "price": 4.5,
+     "pred": 4.23,
      "start": true,
      "points": null,
      "minutes": null
@@ -3081,7 +3264,7 @@
      "team": "SUN",
      "pos": "GK",
      "price": 4.8,
-     "pred": 3.4,
+     "pred": 2.93,
      "start": false,
      "points": null,
      "minutes": null
@@ -3092,7 +3275,18 @@
      "team": "MUN",
      "pos": "MID",
      "price": 11.7,
-     "pred": 8.17,
+     "pred": 6.72,
+     "start": true,
+     "points": null,
+     "minutes": null
+    },
+    {
+     "id": 40,
+     "name": "Rogers",
+     "team": "CHE",
+     "pos": "MID",
+     "price": 8.1,
+     "pred": 4.96,
      "start": true,
      "points": null,
      "minutes": null
@@ -3103,7 +3297,7 @@
      "team": "BHA",
      "pos": "MID",
      "price": 6.4,
-     "pred": 5.87,
+     "pred": 4.91,
      "start": true,
      "points": null,
      "minutes": null
@@ -3114,18 +3308,7 @@
      "team": "ARS",
      "pos": "MID",
      "price": 7.4,
-     "pred": 5.16,
-     "start": true,
-     "points": null,
-     "minutes": null
-    },
-    {
-     "id": 40,
-     "name": "Rogers",
-     "team": "CHE",
-     "pos": "MID",
-     "price": 8.0,
-     "pred": 4.86,
+     "pred": 4.31,
      "start": true,
      "points": null,
      "minutes": null
@@ -3136,7 +3319,7 @@
      "team": "LIV",
      "pos": "MID",
      "price": 6.9,
-     "pred": 3.98,
+     "pred": 3.84,
      "start": true,
      "points": null,
      "minutes": null
@@ -3209,6 +3392,10 @@
   "16": {
    "average": 68,
    "highest": 155
+  },
+  "17": {
+   "average": 60,
+   "highest": 136
   }
  }
 }

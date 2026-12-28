@@ -3,8 +3,8 @@
 > Predicted Fantasy Premier League points for every player, from a gradient boosting model trained on
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
-Season 2026-27, predictions for gameweek 17 (using games through gameweek 16).
-Data source: official FPL API. Last refreshed: 2026-12-26.
+Season 2026-27, predictions for gameweek 18 (using games through gameweek 17).
+Data source: official FPL API. Last refreshed: 2026-12-28.
 
 ## Pages
 
@@ -16,25 +16,25 @@ Data source: official FPL API. Last refreshed: 2026-12-26.
 
 ## This week's best XI
 
-B.Fernandes, Groß, Haaland, Gibbs-White, Mbeumo, Gabriel, N.Jackson, Rice, De Cuyper, Raya, Branthwaite. Captain: B.Fernandes.
+B.Fernandes, Haaland, Thiago, Gabriel, Ødegaard, N.Jackson, Rogers, Neto, Raya, Hill, Silva. Captain: B.Fernandes.
 
-## Top 15 predicted players, gameweek 17
+## Top 15 predicted players, gameweek 18
 
-- B.Fernandes (Man Utd, MID, £11.7m): 8.2 predicted points
-- Groß (Brighton, MID, £6.4m): 5.9 predicted points
-- Haaland (Man City, FWD, £15.9m): 5.8 predicted points
-- Gibbs-White (Nott'm Forest, MID, £8.0m): 5.7 predicted points
-- Mbeumo (Man Utd, MID, £7.5m): 5.6 predicted points
-- Gabriel (Arsenal, DEF, £8.3m): 5.5 predicted points
-- N.Jackson (Aston Villa, FWD, £7.0m): 5.3 predicted points
-- Rice (Arsenal, MID, £7.4m): 5.2 predicted points
-- Thiago (Brentford, FWD, £7.9m): 5.0 predicted points
-- Wirtz (Liverpool, MID, £8.1m): 5.0 predicted points
-- Rogers (Chelsea, MID, £8.0m): 4.9 predicted points
-- De Cuyper (Brighton, DEF, £5.8m): 4.6 predicted points
-- Raya (Arsenal, GK, £6.2m): 4.6 predicted points
-- Branthwaite (Everton, DEF, £5.5m): 4.6 predicted points
-- Neto (Chelsea, MID, £6.6m): 4.6 predicted points
+- B.Fernandes (Man Utd, MID, £11.7m): 6.7 predicted points
+- Haaland (Man City, FWD, £15.9m): 6.5 predicted points
+- Thiago (Brentford, FWD, £7.9m): 5.5 predicted points
+- Gabriel (Arsenal, DEF, £8.4m): 5.4 predicted points
+- Ødegaard (Arsenal, MID, £6.8m): 5.0 predicted points
+- N.Jackson (Aston Villa, FWD, £7.0m): 5.0 predicted points
+- Rogers (Chelsea, MID, £8.1m): 5.0 predicted points
+- Neto (Chelsea, MID, £6.6m): 4.9 predicted points
+- Groß (Brighton, MID, £6.4m): 4.9 predicted points
+- Barnes (Newcastle, MID, £6.7m): 4.8 predicted points
+- Calvert-Lewin (Leeds, FWD, £6.5m): 4.8 predicted points
+- Raya (Arsenal, GK, £6.2m): 4.7 predicted points
+- Mbeumo (Man Utd, MID, £7.5m): 4.6 predicted points
+- Gibbs-White (Nott'm Forest, MID, £7.9m): 4.5 predicted points
+- Hill (Bournemouth, DEF, £6.0m): 4.5 predicted points
 
 ## Method in short
 
