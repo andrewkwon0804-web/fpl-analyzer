@@ -212,7 +212,7 @@ export default function PlannerTab({ data }) {
             </div>
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
-            <label className="flex items-center gap-2 text-text2">Bank £<input type="number" min="0" max="100" step="0.1" value={bank} onChange={(e) => setBank(e.target.value)}
+            <label className="flex items-center gap-2 text-text2">Bank £<input type="number" min="0" max="100" step="0.1" value={bank} onChange={(e) => setBank(e.target.value)} aria-label="Bank in £m"
               className="h-8 w-16 rounded-[3px] border border-line2 bg-bg/60 px-2 font-mono text-text outline-none focus:border-mint" />m</label>
             <div className="flex items-center gap-2 text-text2">Free transfers
               <div role="group" aria-label="Free transfers" className="flex overflow-hidden rounded-[3px] border border-line2">
