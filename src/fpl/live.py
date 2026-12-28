@@ -24,6 +24,12 @@ def train_on_finished_seasons(df: pd.DataFrame):
 
 
 def score_live_season(df: pd.DataFrame, model) -> tuple:
+    """Grade the model against the baselines on the live season's played gameweeks.
+
+    Returns (results, edges, weekly, live): the error and ranking metrics per method, the
+    model's paired-bootstrap edge over each baseline with its 95% interval, best-XI points
+    per gameweek for each method, and the live rows with the model's predictions added.
+    """
     live = df[df.season == LIVE_SEASON].reset_index(drop=True)
     live["pred_model"] = model.predict(live[FEATURES])
     candidates = {"Gradient boosting model": live["pred_model"], **baselines(live)}
