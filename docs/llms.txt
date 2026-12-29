@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 18 (using games through gameweek 17).
-Data source: official FPL API. Last refreshed: 2026-12-28.
+Data source: official FPL API. Last refreshed: 2026-12-29.
 
 ## Pages
 
