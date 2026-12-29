@@ -59,3 +59,25 @@ def test_clean_player_match_drops_duplicates_and_nulls_untracked_xg(tmp_path, mo
     assert out["price"].tolist() == [8.5, 8.5]
     assert out["team_id"].tolist() == [1, 1]
     assert out["defensive_contribution"].isna().all()  # column absent before 2025-26
+
+
+def test_clean_fixtures_renames_columns_and_reads_finished_flag(tmp_path, monkeypatch):
+    """FPL's fixture columns get the database names, and an unplayed fixture keeps blank scores."""
+    from fpl import load_db
+
+    (tmp_path / "2025-26").mkdir()
+    pd.DataFrame({
+        "id": [1, 2], "event": [1, 2], "kickoff_time": ["2025-08-15T19:00:00Z", None],
+        "team_h": [1, 3], "team_a": [2, 4], "team_h_score": [2, None], "team_a_score": [1, None],
+        "team_h_difficulty": [3, 2], "team_a_difficulty": [4, 5], "finished": ["True", "False"],
+    }).to_csv(tmp_path / "2025-26" / "fixtures.csv", index=False)
+    monkeypatch.setattr(load_db, "RAW_DIR", tmp_path)
+
+    out = load_db.clean_fixtures("2025-26")
+    assert out["fixture_id"].tolist() == [1, 2]
+    assert out["gw"].tolist() == [1, 2]
+    assert out[["home_team_id", "away_team_id"]].values.tolist() == [[1, 2], [3, 4]]
+    assert out["home_score"].iloc[0] == 2 and pd.isna(out["home_score"].iloc[1])
+    assert out[["home_difficulty", "away_difficulty"]].values.tolist() == [[3, 4], [2, 5]]
+    assert out["finished"].tolist() == [1, 0]
+    assert (out["season"] == "2025-26").all()
