@@ -86,6 +86,12 @@ def apply_news(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def predict_next_gameweek(model) -> pd.DataFrame:
+    """Predicted points for every player in the next gameweek, best first.
+
+    Reads player_upcoming, applies the manual news overrides, and scales the model's
+    prediction (and the season-average and form baselines) by chance of playing.
+    Returns an empty frame when there is no upcoming gameweek.
+    """
     with sqlite3.connect(DB_PATH) as con:
         up = pd.read_sql("SELECT * FROM player_upcoming", con)
     if up.empty:
