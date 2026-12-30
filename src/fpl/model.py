@@ -42,6 +42,12 @@ PARAM_GRID = [
 
 
 def load_features() -> pd.DataFrame:
+    """Read the player_features table and add the two columns the model needs on top.
+
+    Assistant managers (position 'AM') are dropped, since they score by different rules.
+    position_code maps GK/DEF/MID/FWD to 0-3, and defcon_rule is 1 for seasons that pay
+    defensive-contribution points.
+    """
     with sqlite3.connect(DB_PATH) as con:
         df = pd.read_sql("SELECT * FROM player_features WHERE position <> 'AM'", con)
     df["position_code"] = df["position"].map(POSITION_CODES)
