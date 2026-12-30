@@ -18,6 +18,11 @@ from fpl.model import (LIVE_FEATURES as FEATURES, POSITION_CODES, TARGET, baseli
 
 
 def train_on_finished_seasons(df: pd.DataFrame):
+    """Fit the live model on every finished season, using the settings tuned in model.py.
+
+    The hyperparameters come from reports/best_params.json, so model.py must have run first.
+    Rows from the live season are left out, so its played gameweeks stay unseen for the test.
+    """
     params = json.loads((REPORTS_DIR / "best_params.json").read_text())
     fit = df[df.season.isin(FINISHED_SEASONS)]
     return make_model(**params).fit(fit[FEATURES], fit[TARGET])
