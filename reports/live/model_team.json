@@ -3155,7 +3155,7 @@
      "in": 57
     }
    ],
-   "bank": 1.0,
+   "bank": 0.9,
    "free_transfers": 1,
    "captain": 426,
    "squad": [
@@ -3175,7 +3175,7 @@
      "name": "De Cuyper",
      "team": "BHA",
      "pos": "DEF",
-     "price": 5.8,
+     "price": 5.9,
      "pred": 3.72,
      "start": true,
      "points": null,
@@ -3230,8 +3230,8 @@
      "name": "Calvert-Lewin",
      "team": "LEE",
      "pos": "FWD",
-     "price": 6.5,
-     "pred": 4.8,
+     "price": 6.6,
+     "pred": 4.85,
      "start": true,
      "points": null,
      "minutes": null
@@ -3274,8 +3274,8 @@
      "name": "B.Fernandes",
      "team": "MUN",
      "pos": "MID",
-     "price": 11.7,
-     "pred": 6.72,
+     "price": 11.8,
+     "pred": 6.56,
      "start": true,
      "points": null,
      "minutes": null
