@@ -26,3 +26,17 @@ def test_prerender_escapes_names_and_skips_missing_last_gw():
     assert "<NEW>" not in out
     assert "result</h2>" not in out
     assert "Who to pick for gameweek 16." in out
+
+
+def test_llms_lists_top_15_and_names_the_xi_and_captain():
+    """llms.txt keeps only the first 15 players, lists every XI player and names the captain."""
+    from fpl.site_seo import llms
+    players = [{"name": f"P{i}", "team": "Arsenal", "pos": "MID", "price": 5.0 + i / 10,
+                "pred": 20 - i, "xi": i in (0, 16)} for i in range(17)]
+    out = llms({"meta": {"season": "2026-27", "gw": 18, "played": 17, "refreshed_at": "2026-12-31T09:00:00Z"},
+                "players": players, "byId_captain": "P0", "last_season_edge": 120})
+    assert "- P14 (Arsenal, MID, £6.4m): 6.0 predicted points" in out
+    assert "- P15 (" not in out
+    assert "P0, P16. Captain: P0." in out
+    assert "Last refreshed: 2026-12-31." in out
+    assert "Data source: open FPL archive." in out
