@@ -12,6 +12,10 @@ from fpl.config import LIVE_SEASON, RAW_DIR, RAW_FILES, SEASONS, SOURCE_BASE
 
 
 def download(season: str, key: str, force: bool = False) -> None:
+    """Save one archive file (a RAW_FILES key) to data/raw/<season>/.
+
+    A file already on disk is kept unless force is set, so finished seasons download once.
+    """
     rel = RAW_FILES[key]
     dest = RAW_DIR / season / rel.split("/")[-1]
     if dest.exists() and not force:
