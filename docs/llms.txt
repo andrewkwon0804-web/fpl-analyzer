@@ -3,7 +3,7 @@
 > Predicted Fantasy Premier League points for every player, from a gradient boosting model trained on
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
-Season 2026-27, predictions for gameweek 18 (using games through gameweek 17).
+Season 2026-27, predictions for gameweek 19 (using games through gameweek 18).
 Data source: official FPL API. Last refreshed: 2026-12-31.
 
 ## Pages
@@ -16,25 +16,25 @@ Data source: official FPL API. Last refreshed: 2026-12-31.
 
 ## This week's best XI
 
-B.Fernandes, Haaland, Thiago, Gabriel, Ødegaard, N.Jackson, Truffert, Rogers, Neto, Raya, Silva. Captain: B.Fernandes.
+Gibbs-White, Haaland, Wirtz, Isak, Szoboszlai, Gabriel, B.Fernandes, Groß, De Cuyper, Ajer, Raya. Captain: Gibbs-White.
 
-## Top 15 predicted players, gameweek 18
+## Top 15 predicted players, gameweek 19
 
-- B.Fernandes (Man Utd, MID, £11.8m): 6.6 predicted points
+- Gibbs-White (Nott'm Forest, MID, £7.9m): 6.8 predicted points
 - Haaland (Man City, FWD, £15.9m): 6.5 predicted points
-- Thiago (Brentford, FWD, £8.0m): 5.6 predicted points
-- Gabriel (Arsenal, DEF, £8.4m): 5.4 predicted points
-- Ødegaard (Arsenal, MID, £6.9m): 5.1 predicted points
-- N.Jackson (Aston Villa, FWD, £7.0m): 5.0 predicted points
-- Truffert (Bournemouth, DEF, £5.4m): 5.0 predicted points
-- Rogers (Chelsea, MID, £8.1m): 5.0 predicted points
-- Neto (Chelsea, MID, £6.6m): 4.9 predicted points
-- Groß (Brighton, MID, £6.4m): 4.9 predicted points
-- Barnes (Newcastle, MID, £6.8m): 4.8 predicted points
-- Calvert-Lewin (Leeds, FWD, £6.6m): 4.8 predicted points
-- Raya (Arsenal, GK, £6.2m): 4.7 predicted points
-- Mbeumo (Man Utd, MID, £7.5m): 4.6 predicted points
-- Gibbs-White (Nott'm Forest, MID, £7.9m): 4.5 predicted points
+- Wirtz (Liverpool, MID, £8.0m): 6.3 predicted points
+- Isak (Liverpool, FWD, £9.1m): 5.7 predicted points
+- Szoboszlai (Liverpool, MID, £6.9m): 5.5 predicted points
+- Gabriel (Arsenal, DEF, £8.4m): 5.5 predicted points
+- B.Fernandes (Man Utd, MID, £11.8m): 5.2 predicted points
+- Groß (Brighton, MID, £6.4m): 5.1 predicted points
+- De Cuyper (Brighton, DEF, £5.9m): 5.0 predicted points
+- Havertz (Arsenal, FWD, £7.6m): 5.0 predicted points
+- Rice (Arsenal, MID, £7.4m): 4.8 predicted points
+- Ødegaard (Arsenal, MID, £6.9m): 4.8 predicted points
+- Calvert-Lewin (Leeds, FWD, £6.6m): 4.7 predicted points
+- Ajer (Brentford, DEF, £4.8m): 4.7 predicted points
+- Raya (Arsenal, GK, £6.2m): 4.5 predicted points
 
 ## Method in short
 

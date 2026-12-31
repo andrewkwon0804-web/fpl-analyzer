@@ -44705,6 +44705,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Raya,GK,Arsenal,2,90,6.2,3.0,1,2.8
 2026-27,16,Raya,GK,Arsenal,2,90,6.2,2.0,1,2.0
 2026-27,17,Raya,GK,Arsenal,2,90,6.2,2.0,1,2.2
+2026-27,18,Raya,GK,Arsenal,2,90,6.2,2.0,1,2.2
 2026-27,11,Arrizabalaga,GK,Arsenal,1,20,4.9,3.0,1,0.0
 2026-27,1,Gabriel,DEF,Arsenal,5,90,8.0,2.0,1,
 2026-27,2,Gabriel,DEF,Arsenal,8,90,8.0,3.0,1,5.0
@@ -44723,6 +44724,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gabriel,DEF,Arsenal,2,90,8.2,3.0,1,4.4
 2026-27,16,Gabriel,DEF,Arsenal,3,90,8.3,2.0,1,3.2
 2026-27,17,Gabriel,DEF,Arsenal,2,90,8.3,2.0,1,3.6
+2026-27,18,Gabriel,DEF,Arsenal,2,90,8.4,2.0,1,3.8
 2026-27,4,J.Timber,DEF,Arsenal,1,45,6.5,3.0,1,0.0
 2026-27,5,J.Timber,DEF,Arsenal,0,59,6.5,4.0,1,0.25
 2026-27,6,J.Timber,DEF,Arsenal,1,27,6.5,3.0,1,0.2
@@ -44735,9 +44737,11 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,J.Timber,DEF,Arsenal,2,90,6.5,3.0,1,3.8
 2026-27,16,J.Timber,DEF,Arsenal,1,15,6.5,2.0,1,2.0
 2026-27,17,J.Timber,DEF,Arsenal,1,34,6.5,2.0,1,2.0
+2026-27,18,J.Timber,DEF,Arsenal,1,90,6.5,2.0,1,1.0
 2026-27,13,Saliba,DEF,Arsenal,3,90,5.9,4.0,1,0.0
 2026-27,15,Saliba,DEF,Arsenal,2,90,5.9,3.0,1,0.6
 2026-27,17,Saliba,DEF,Arsenal,4,90,5.9,2.0,1,1.0
+2026-27,18,Saliba,DEF,Arsenal,2,90,6.0,2.0,1,1.8
 2026-27,1,Lewis-Skelly,MID,Arsenal,3,90,5.5,2.0,1,
 2026-27,2,Lewis-Skelly,MID,Arsenal,3,70,5.5,3.0,1,3.0
 2026-27,3,Lewis-Skelly,MID,Arsenal,2,66,5.5,3.0,1,3.0
@@ -44776,6 +44780,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hincapie,DEF,Arsenal,1,19,5.2,3.0,1,1.0
 2026-27,16,Hincapie,DEF,Arsenal,7,90,5.2,2.0,1,1.0
 2026-27,17,Hincapie,DEF,Arsenal,1,34,5.2,2.0,1,2.4
+2026-27,18,Hincapie,DEF,Arsenal,8,90,5.2,2.0,1,2.4
 2026-27,1,White,DEF,Arsenal,11,90,5.5,2.0,1,
 2026-27,2,White,DEF,Arsenal,7,90,5.5,3.0,1,11.0
 2026-27,3,White,DEF,Arsenal,2,90,5.5,3.0,1,9.0
@@ -44812,6 +44817,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Rice,MID,Arsenal,2,90,7.4,3.0,1,2.8
 2026-27,16,Rice,MID,Arsenal,4,90,7.4,2.0,1,2.6
 2026-27,17,Rice,MID,Arsenal,2,90,7.4,2.0,1,2.8
+2026-27,18,Rice,MID,Arsenal,2,83,7.4,2.0,1,3.2
 2026-27,1,Eze,MID,Arsenal,1,14,6.5,2.0,1,
 2026-27,2,Eze,MID,Arsenal,1,45,6.5,3.0,1,1.0
 2026-27,4,Eze,MID,Arsenal,1,9,6.3,3.0,1,0.67
@@ -44826,6 +44832,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Eze,MID,Arsenal,1,8,6.2,3.0,1,5.0
 2026-27,16,Eze,MID,Arsenal,1,15,6.2,2.0,1,5.0
 2026-27,17,Eze,MID,Arsenal,1,20,6.2,2.0,1,3.2
+2026-27,18,Eze,MID,Arsenal,1,6,6.2,2.0,1,2.6
 2026-27,1,Ødegaard,MID,Arsenal,11,75,6.5,2.0,1,
 2026-27,2,Ødegaard,MID,Arsenal,3,70,6.6,3.0,1,11.0
 2026-27,3,Ødegaard,MID,Arsenal,10,76,6.6,3.0,1,7.0
@@ -44843,6 +44850,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ødegaard,MID,Arsenal,15,90,6.6,3.0,1,4.2
 2026-27,16,Ødegaard,MID,Arsenal,2,82,6.7,2.0,1,5.0
 2026-27,17,Ødegaard,MID,Arsenal,6,90,6.8,2.0,1,4.4
+2026-27,18,Ødegaard,MID,Arsenal,4,90,6.8,2.0,1,5.4
 2026-27,1,Madueke,MID,Arsenal,1,22,6.5,2.0,1,
 2026-27,3,Madueke,MID,Arsenal,1,1,6.3,3.0,1,0.5
 2026-27,6,Madueke,MID,Arsenal,2,90,6.2,3.0,1,0.4
@@ -44857,6 +44865,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Madueke,MID,Arsenal,2,71,6.2,3.0,1,4.6
 2026-27,16,Madueke,MID,Arsenal,2,74,6.2,2.0,1,3.4
 2026-27,17,Madueke,MID,Arsenal,1,33,6.2,2.0,1,2.2
+2026-27,18,Madueke,MID,Arsenal,6,76,6.2,2.0,1,2.0
 2026-27,1,Merino,MID,Arsenal,1,14,6.0,2.0,1,
 2026-27,2,Merino,MID,Arsenal,1,19,6.0,3.0,1,1.0
 2026-27,3,Merino,MID,Arsenal,0,13,5.9,3.0,1,1.0
@@ -44881,12 +44890,14 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,8,Zubimendi,MID,Arsenal,1,10,5.2,3.0,1,0.6
 2026-27,10,Zubimendi,MID,Arsenal,1,1,5.2,3.0,1,0.4
 2026-27,16,Zubimendi,MID,Arsenal,1,7,5.2,2.0,1,0.0
+2026-27,18,Zubimendi,MID,Arsenal,1,6,5.2,2.0,1,0.2
 2026-27,5,Dowman,MID,Arsenal,1,9,5.3,4.0,1,0.0
 2026-27,8,Dowman,MID,Arsenal,1,10,5.3,3.0,1,0.2
 2026-27,12,Dowman,MID,Arsenal,1,10,5.2,4.0,1,0.2
 2026-27,14,Dowman,MID,Arsenal,1,20,5.2,3.0,1,0.2
 2026-27,15,Dowman,MID,Arsenal,1,18,5.2,3.0,1,0.4
 2026-27,17,Dowman,MID,Arsenal,0,56,5.2,2.0,1,0.6
+2026-27,18,Dowman,MID,Arsenal,1,13,5.2,2.0,1,0.4
 2026-27,7,Nørgaard,MID,Everton,0,5,4.8,3.0,1,0.0
 2026-27,11,Nørgaard,MID,Everton,1,5,4.8,4.0,1,0.0
 2026-27,3,Gyökeres,FWD,Arsenal,1,12,7.3,3.0,1,0.0
@@ -44902,6 +44913,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Gyökeres,FWD,Arsenal,1,29,7.0,3.0,1,1.0
 2026-27,15,Gyökeres,FWD,Arsenal,1,8,6.9,3.0,1,1.0
 2026-27,17,Gyökeres,FWD,Arsenal,1,4,6.9,2.0,1,1.0
+2026-27,18,Gyökeres,FWD,Arsenal,1,13,6.9,2.0,1,1.0
 2026-27,1,Havertz,FWD,Arsenal,6,90,7.5,2.0,1,
 2026-27,2,Havertz,FWD,Arsenal,2,90,7.5,3.0,1,6.0
 2026-27,3,Havertz,FWD,Arsenal,8,77,7.5,3.0,1,4.0
@@ -44919,6 +44931,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Havertz,FWD,Arsenal,6,81,7.4,3.0,1,3.6
 2026-27,16,Havertz,FWD,Arsenal,8,90,7.4,2.0,1,4.4
 2026-27,17,Havertz,FWD,Arsenal,9,85,7.5,2.0,1,5.0
+2026-27,18,Havertz,FWD,Arsenal,5,76,7.5,2.0,1,5.2
 2026-27,2,Martinez,GK,Chelsea,2,90,5.0,4.0,1,0.0
 2026-27,3,Martinez,GK,Chelsea,3,90,5.0,5.0,1,1.0
 2026-27,4,Martinez,GK,Chelsea,2,90,5.0,3.0,1,1.67
@@ -44932,6 +44945,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Martinez,GK,Chelsea,2,90,4.9,5.0,1,2.0
 2026-27,16,Martinez,GK,Chelsea,1,90,4.9,3.0,1,2.4
 2026-27,17,Martinez,GK,Chelsea,3,90,4.9,2.0,1,2.4
+2026-27,18,Martinez,GK,Chelsea,6,90,4.9,2.0,1,2.6
 2026-27,1,M.Bizot,GK,Aston Villa,1,90,4.5,4.0,1,
 2026-27,2,Konsa,DEF,Arsenal,1,11,4.5,3.0,1,0.0
 2026-27,3,Konsa,DEF,Arsenal,4,90,4.4,3.0,1,0.5
@@ -44946,6 +44960,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Konsa,DEF,Arsenal,1,90,4.9,4.0,1,8.4
 2026-27,14,Konsa,DEF,Arsenal,3,90,4.8,3.0,1,4.0
 2026-27,16,Konsa,DEF,Arsenal,1,90,4.6,2.0,1,1.0
+2026-27,18,Konsa,DEF,Arsenal,1,1,4.5,2.0,1,0.8
 2026-27,1,Cash,DEF,Aston Villa,-1,90,4.5,4.0,1,
 2026-27,2,Cash,DEF,Aston Villa,2,77,4.5,4.0,1,-1.0
 2026-27,3,Cash,DEF,Aston Villa,6,84,4.5,3.0,1,0.5
@@ -44960,6 +44975,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Cash,DEF,Aston Villa,1,33,4.3,2.0,1,1.0
 2026-27,16,Cash,DEF,Aston Villa,6,77,4.3,4.0,1,1.2
 2026-27,17,Cash,DEF,Aston Villa,5,65,4.3,3.0,1,2.4
+2026-27,18,Cash,DEF,Aston Villa,0,90,4.3,4.0,1,3.4
 2026-27,1,Mings,DEF,Aston Villa,1,16,4.5,4.0,1,
 2026-27,3,Mings,DEF,Aston Villa,6,90,4.5,3.0,1,0.5
 2026-27,4,Mings,DEF,Aston Villa,0,65,4.5,2.0,1,2.33
@@ -44969,6 +44985,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mings,DEF,Aston Villa,6,74,4.4,2.0,1,0.0
 2026-27,16,Mings,DEF,Aston Villa,1,12,4.4,4.0,1,1.2
 2026-27,17,Mings,DEF,Aston Villa,6,90,4.4,3.0,1,1.4
+2026-27,18,Mings,DEF,Aston Villa,-4,39,4.4,4.0,1,2.6
 2026-27,1,Pau,DEF,Aston Villa,0,73,4.5,4.0,1,
 2026-27,2,Pau,DEF,Aston Villa,2,90,4.5,4.0,1,0.0
 2026-27,4,Pau,DEF,Aston Villa,1,24,4.5,2.0,1,0.67
@@ -44982,6 +44999,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Pau,DEF,Aston Villa,1,90,4.4,2.0,1,3.2
 2026-27,15,Pau,DEF,Aston Villa,1,15,4.4,2.0,1,3.0
 2026-27,16,Pau,DEF,Aston Villa,8,90,4.4,4.0,1,2.8
+2026-27,18,Pau,DEF,Aston Villa,6,90,4.4,4.0,1,2.2
 2026-27,1,Bogarde,MID,Aston Villa,1,16,5.0,4.0,1,
 2026-27,1,Maatsen,DEF,Aston Villa,0,81,4.5,4.0,1,
 2026-27,2,Maatsen,DEF,Aston Villa,1,90,4.5,4.0,1,0.0
@@ -44997,6 +45015,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Maatsen,DEF,Aston Villa,8,90,4.4,2.0,1,1.6
 2026-27,16,Maatsen,DEF,Aston Villa,8,90,4.4,4.0,1,3.2
 2026-27,17,Maatsen,DEF,Aston Villa,6,90,4.4,3.0,1,3.8
+2026-27,18,Maatsen,DEF,Aston Villa,1,80,4.4,4.0,1,4.8
 2026-27,1,Lindelöf,DEF,Aston Villa,-2,90,4.5,4.0,1,
 2026-27,2,Lindelöf,DEF,Aston Villa,2,90,4.5,4.0,1,-2.0
 2026-27,3,Lindelöf,DEF,Aston Villa,6,90,4.5,3.0,1,0.0
@@ -45028,6 +45047,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Rogers,MID,Chelsea,10,90,8.0,5.0,1,2.8
 2026-27,16,Rogers,MID,Chelsea,2,90,8.0,3.0,1,4.4
 2026-27,17,Rogers,MID,Chelsea,5,90,8.0,2.0,1,3.8
+2026-27,18,Rogers,MID,Chelsea,16,90,8.1,2.0,1,4.4
 2026-27,1,Buendía,MID,Aston Villa,2,85,6.0,4.0,1,
 2026-27,2,Buendía,MID,Aston Villa,2,90,6.0,4.0,1,2.0
 2026-27,3,Buendía,MID,Aston Villa,3,74,6.0,3.0,1,2.0
@@ -45043,12 +45063,14 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Buendía,MID,Aston Villa,4,34,5.7,2.0,1,1.8
 2026-27,16,Buendía,MID,Aston Villa,1,12,5.7,4.0,1,2.6
 2026-27,17,Buendía,MID,Aston Villa,3,65,5.6,3.0,1,2.6
+2026-27,18,Buendía,MID,Aston Villa,1,9,5.6,4.0,1,3.2
 2026-27,1,Guessand,MID,Crystal Palace,1,27,5.5,3.0,1,
 2026-27,2,Guessand,MID,Crystal Palace,1,27,5.5,4.0,1,1.0
 2026-27,11,Guessand,MID,Crystal Palace,1,11,5.3,2.0,1,0.0
 2026-27,12,Guessand,MID,Crystal Palace,4,81,5.3,3.0,1,0.2
 2026-27,16,Guessand,MID,Crystal Palace,1,10,5.3,3.0,1,1.0
 2026-27,17,Guessand,MID,Crystal Palace,1,1,5.3,4.0,1,1.0
+2026-27,18,Guessand,MID,Crystal Palace,1,19,5.3,3.0,1,0.4
 2026-27,1,Tielemans,MID,Man Utd,2,66,6.0,3.0,1,
 2026-27,2,Tielemans,MID,Man Utd,4,90,6.0,2.0,1,2.0
 2026-27,3,Tielemans,MID,Man Utd,2,90,5.9,3.0,1,3.0
@@ -45065,6 +45087,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tielemans,MID,Man Utd,2,62,5.6,2.0,1,4.0
 2026-27,16,Tielemans,MID,Man Utd,1,24,5.6,5.0,1,3.0
 2026-27,17,Tielemans,MID,Man Utd,9,87,5.5,2.0,1,2.4
+2026-27,18,Tielemans,MID,Man Utd,3,85,5.5,2.0,1,3.8
 2026-27,1,McGinn,MID,Aston Villa,1,81,5.5,4.0,1,
 2026-27,2,McGinn,MID,Aston Villa,1,90,5.5,4.0,1,1.0
 2026-27,3,McGinn,MID,Aston Villa,3,90,5.4,3.0,1,1.0
@@ -45082,6 +45105,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,McGinn,MID,Aston Villa,6,90,5.4,2.0,1,3.2
 2026-27,16,McGinn,MID,Aston Villa,2,87,5.4,4.0,1,2.4
 2026-27,17,McGinn,MID,Aston Villa,3,90,5.3,3.0,1,2.6
+2026-27,18,McGinn,MID,Aston Villa,14,90,5.3,4.0,1,3.0
 2026-27,1,Barkley,MID,Aston Villa,2,73,5.0,4.0,1,
 2026-27,2,Barkley,MID,Aston Villa,2,77,5.0,4.0,1,2.0
 2026-27,3,Barkley,MID,Aston Villa,3,90,5.0,3.0,1,2.0
@@ -45097,6 +45121,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Barkley,MID,Aston Villa,1,12,4.9,2.0,1,0.8
 2026-27,16,Barkley,MID,Aston Villa,1,2,4.8,4.0,1,0.6
 2026-27,17,Barkley,MID,Aston Villa,2,90,4.8,3.0,1,0.6
+2026-27,18,Barkley,MID,Aston Villa,1,9,4.8,4.0,1,0.8
 2026-27,1,Kamara,MID,Aston Villa,2,90,5.0,4.0,1,
 2026-27,2,Kamara,MID,Aston Villa,2,90,5.0,4.0,1,2.0
 2026-27,3,Kamara,MID,Aston Villa,3,90,5.0,3.0,1,2.0
@@ -45113,6 +45138,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kamara,MID,Aston Villa,5,90,5.0,2.0,1,2.2
 2026-27,16,Kamara,MID,Aston Villa,3,90,5.0,4.0,1,2.4
 2026-27,17,Kamara,MID,Aston Villa,2,90,4.9,3.0,1,2.4
+2026-27,18,Kamara,MID,Aston Villa,4,80,4.9,4.0,1,2.2
 2026-27,1,George Hemmings,MID,Aston Villa,2,90,4.5,4.0,1,
 2026-27,2,George Hemmings,MID,Aston Villa,2,70,4.5,4.0,1,2.0
 2026-27,3,George Hemmings,MID,Aston Villa,3,74,4.5,3.0,1,2.0
@@ -45135,6 +45161,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Alysson,MID,Aston Villa,6,45,5.0,2.0,1,5.8
 2026-27,15,Alysson,MID,Aston Villa,13,15,5.0,2.0,1,6.6
 2026-27,16,Alysson,MID,Aston Villa,15,72,5.0,4.0,1,6.0
+2026-27,18,Alysson,MID,Aston Villa,1,29,5.1,4.0,1,7.0
 2026-27,4,Manzambi,MID,Aston Villa,1,27,5.9,2.0,1,0.0
 2026-27,5,Manzambi,MID,Aston Villa,13,71,5.9,3.0,1,0.25
 2026-27,6,Manzambi,MID,Aston Villa,5,85,5.9,3.0,1,2.8
@@ -45149,6 +45176,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Manzambi,MID,Aston Villa,11,55,6.3,2.0,1,3.0
 2026-27,16,Manzambi,MID,Aston Villa,11,77,6.2,4.0,1,4.8
 2026-27,17,Manzambi,MID,Aston Villa,8,90,6.2,3.0,1,6.8
+2026-27,18,Manzambi,MID,Aston Villa,4,80,6.3,4.0,1,6.6
 2026-27,1,Gomes,MID,Aston Villa,-2,39,5.5,4.0,1,
 2026-27,5,Gomes,MID,Aston Villa,4,90,5.5,3.0,1,-0.5
 2026-27,6,Gomes,MID,Aston Villa,2,85,5.5,3.0,1,0.4
@@ -45182,6 +45210,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Petrović,GK,Bournemouth,1,90,4.5,5.0,1,3.6
 2026-27,16,Petrović,GK,Bournemouth,2,90,4.5,2.0,1,3.4
 2026-27,17,Petrović,GK,Bournemouth,3,90,4.5,3.0,1,2.6
+2026-27,18,Petrović,GK,Bournemouth,6,90,4.5,2.0,1,2.8
 2026-27,1,Hill,DEF,Bournemouth,1,90,5.5,5.0,1,
 2026-27,2,Hill,DEF,Bournemouth,4,90,5.5,3.0,1,1.0
 2026-27,3,Hill,DEF,Bournemouth,1,90,5.5,3.0,1,2.5
@@ -45199,6 +45228,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hill,DEF,Bournemouth,8,90,5.8,5.0,1,6.2
 2026-27,16,Hill,DEF,Bournemouth,5,90,5.9,2.0,1,7.0
 2026-27,17,Hill,DEF,Bournemouth,4,90,6.0,3.0,1,5.2
+2026-27,18,Hill,DEF,Bournemouth,0,44,6.0,2.0,1,5.2
 2026-27,1,Truffert,DEF,Bournemouth,1,90,5.5,5.0,1,
 2026-27,2,Truffert,DEF,Bournemouth,4,90,5.5,3.0,1,1.0
 2026-27,3,Truffert,DEF,Bournemouth,0,90,5.5,3.0,1,2.5
@@ -45223,6 +45253,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,11,Diakité,DEF,Bournemouth,1,3,4.9,2.0,1,0.8
 2026-27,12,Diakité,DEF,Bournemouth,1,13,4.9,2.0,1,1.0
 2026-27,16,Diakité,DEF,Bournemouth,1,24,4.9,2.0,1,0.4
+2026-27,18,Diakité,DEF,Bournemouth,1,45,4.9,2.0,1,0.2
 2026-27,1,Smith,DEF,Bournemouth,1,90,4.5,5.0,1,
 2026-27,2,Smith,DEF,Bournemouth,1,90,4.5,3.0,1,1.0
 2026-27,3,Smith,DEF,Bournemouth,0,90,4.5,3.0,1,1.0
@@ -45242,6 +45273,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,17,Smith,DEF,Bournemouth,2,85,4.5,3.0,1,3.2
 2026-27,6,Soler,DEF,Bournemouth,1,6,4.0,4.0,1,0.0
 2026-27,17,Soler,DEF,Bournemouth,1,9,4.0,3.0,1,0.0
+2026-27,18,Soler,DEF,Bournemouth,8,90,4.0,2.0,1,0.2
 2026-27,1,Rayan,MID,Bournemouth,2,88,6.5,5.0,1,
 2026-27,2,Rayan,MID,Bournemouth,2,90,6.5,3.0,1,2.0
 2026-27,3,Rayan,MID,Bournemouth,2,88,6.5,3.0,1,2.0
@@ -45259,6 +45291,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Rayan,MID,Bournemouth,2,81,6.3,5.0,1,2.4
 2026-27,16,Rayan,MID,Bournemouth,1,25,6.3,2.0,1,2.4
 2026-27,17,Rayan,MID,Bournemouth,2,90,6.3,3.0,1,2.0
+2026-27,18,Rayan,MID,Bournemouth,3,61,6.3,2.0,1,2.0
 2026-27,1,Tavernier,MID,Bournemouth,10,90,6.0,5.0,1,
 2026-27,2,Tavernier,MID,Bournemouth,1,90,6.0,3.0,1,10.0
 2026-27,3,Tavernier,MID,Bournemouth,10,88,6.0,3.0,1,5.5
@@ -45276,6 +45309,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tavernier,MID,Bournemouth,2,71,7.0,5.0,1,4.8
 2026-27,16,Tavernier,MID,Bournemouth,3,80,6.9,2.0,1,4.6
 2026-27,17,Tavernier,MID,Bournemouth,2,90,6.8,3.0,1,3.6
+2026-27,18,Tavernier,MID,Bournemouth,1,27,6.7,2.0,1,2.0
 2026-27,1,Scott,MID,Bournemouth,2,90,6.0,5.0,1,
 2026-27,2,Scott,MID,Bournemouth,12,86,6.0,3.0,1,2.0
 2026-27,3,Scott,MID,Bournemouth,10,90,6.0,3.0,1,7.0
@@ -45288,6 +45322,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Scott,MID,Bournemouth,2,90,5.9,5.0,1,1.6
 2026-27,16,Scott,MID,Bournemouth,1,56,5.9,2.0,1,2.0
 2026-27,17,Scott,MID,Bournemouth,2,80,5.9,3.0,1,2.2
+2026-27,18,Scott,MID,Bournemouth,1,28,5.9,2.0,1,1.8
 2026-27,1,Kluivert,MID,Bournemouth,3,74,6.0,5.0,1,
 2026-27,2,Kluivert,MID,Bournemouth,3,80,6.0,3.0,1,3.0
 2026-27,3,Kluivert,MID,Bournemouth,1,75,6.0,3.0,1,3.0
@@ -45302,6 +45337,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kluivert,MID,Bournemouth,5,63,5.9,5.0,1,3.4
 2026-27,16,Kluivert,MID,Bournemouth,2,90,5.9,2.0,1,3.8
 2026-27,17,Kluivert,MID,Bournemouth,2,61,5.9,3.0,1,2.4
+2026-27,18,Kluivert,MID,Bournemouth,14,90,5.9,2.0,1,2.2
 2026-27,1,Cook,MID,Bournemouth,3,75,5.0,5.0,1,
 2026-27,2,Cook,MID,Bournemouth,3,68,5.0,3.0,1,3.0
 2026-27,3,Cook,MID,Bournemouth,1,14,5.0,3.0,1,3.0
@@ -45315,6 +45351,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,11,Cook,MID,Bournemouth,1,21,4.9,2.0,1,2.2
 2026-27,14,Cook,MID,Bournemouth,1,27,4.9,3.0,1,0.6
 2026-27,16,Cook,MID,Bournemouth,0,33,4.8,2.0,1,0.4
+2026-27,18,Cook,MID,Bournemouth,3,90,4.8,2.0,1,0.2
 2026-27,1,Gannon-Doak,MID,Bournemouth,1,1,5.0,5.0,1,
 2026-27,3,Gannon-Doak,MID,Bournemouth,1,1,5.0,3.0,1,0.5
 2026-27,4,Gannon-Doak,MID,Bournemouth,1,8,4.9,3.0,1,0.67
@@ -45342,6 +45379,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Adams,MID,Bournemouth,4,90,5.0,5.0,1,3.0
 2026-27,16,Adams,MID,Bournemouth,6,90,5.0,2.0,1,3.0
 2026-27,17,Adams,MID,Bournemouth,4,90,5.0,3.0,1,3.6
+2026-27,18,Adams,MID,Bournemouth,5,90,5.0,2.0,1,4.2
 2026-27,2,Brooks,MID,Bournemouth,1,9,5.0,3.0,1,0.0
 2026-27,3,Brooks,MID,Bournemouth,1,14,5.0,3.0,1,0.5
 2026-27,4,Brooks,MID,Bournemouth,0,7,5.0,3.0,1,0.67
@@ -45352,6 +45390,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Brooks,MID,Bournemouth,1,19,4.9,3.0,1,0.4
 2026-27,15,Brooks,MID,Bournemouth,1,18,4.9,5.0,1,0.6
 2026-27,16,Brooks,MID,Bournemouth,1,9,4.9,2.0,1,0.8
+2026-27,18,Brooks,MID,Bournemouth,6,28,4.9,2.0,1,0.8
 2026-27,2,Christie,MID,Bournemouth,1,3,5.0,3.0,1,0.0
 2026-27,3,Christie,MID,Bournemouth,1,1,5.0,3.0,1,0.5
 2026-27,4,Christie,MID,Bournemouth,1,24,5.0,3.0,1,0.67
@@ -45367,6 +45406,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Christie,MID,Bournemouth,1,27,5.0,3.0,1,3.2
 2026-27,15,Christie,MID,Bournemouth,0,26,5.0,5.0,1,2.6
 2026-27,17,Christie,MID,Bournemouth,1,9,5.0,3.0,1,0.6
+2026-27,18,Christie,MID,Bournemouth,2,61,5.0,2.0,1,0.6
 2026-27,1,Tóth.A,MID,Bournemouth,1,15,5.0,5.0,1,
 2026-27,5,Tóth.A,MID,Bournemouth,1,2,4.9,4.0,1,0.25
 2026-27,7,Adli,MID,Bournemouth,1,11,4.8,2.0,1,0.0
@@ -45388,6 +45428,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kroupi.Jr,MID,Bournemouth,1,26,7.3,5.0,1,1.2
 2026-27,16,Kroupi.Jr,MID,Bournemouth,1,25,7.3,2.0,1,1.2
 2026-27,17,Kroupi.Jr,MID,Bournemouth,2,62,7.3,3.0,1,1.2
+2026-27,18,Kroupi.Jr,MID,Bournemouth,3,62,7.3,2.0,1,1.6
 2026-27,1,Evanilson,FWD,Bournemouth,4,74,6.0,5.0,1,
 2026-27,2,Evanilson,FWD,Bournemouth,5,80,6.0,3.0,1,4.0
 2026-27,3,Evanilson,FWD,Bournemouth,2,90,6.0,3.0,1,4.5
@@ -45405,6 +45446,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Evanilson,FWD,Bournemouth,2,71,6.8,5.0,1,5.2
 2026-27,16,Evanilson,FWD,Bournemouth,2,64,6.8,2.0,1,3.8
 2026-27,17,Evanilson,FWD,Bournemouth,1,27,6.7,3.0,1,3.0
+2026-27,18,Evanilson,FWD,Bournemouth,2,76,6.6,2.0,1,1.8
 2026-27,2,Rodríguez,FWD,Bournemouth,1,9,6.0,3.0,1,0.0
 2026-27,4,Rodríguez,FWD,Bournemouth,1,1,6.0,3.0,1,0.33
 2026-27,6,Rodríguez,FWD,Bournemouth,1,18,6.0,4.0,1,0.4
@@ -45414,6 +45456,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Rodríguez,FWD,Bournemouth,1,5,6.0,2.0,1,0.6
 2026-27,13,Rodríguez,FWD,Bournemouth,1,11,6.0,4.0,1,0.6
 2026-27,17,Rodríguez,FWD,Bournemouth,1,4,6.0,3.0,1,0.4
+2026-27,18,Rodríguez,FWD,Bournemouth,4,13,6.0,2.0,1,0.4
 2026-27,1,Kelleher,GK,Brentford,7,90,5.0,3.0,1,
 2026-27,2,Kelleher,GK,Brentford,2,90,5.0,4.0,1,7.0
 2026-27,3,Kelleher,GK,Brentford,2,90,5.0,2.0,1,4.5
@@ -45430,6 +45473,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Kelleher,GK,Brentford,5,90,5.0,4.0,1,5.0
 2026-27,15,Kelleher,GK,Brentford,11,90,5.0,2.0,1,4.6
 2026-27,16,Kelleher,GK,Brentford,-4,30,5.0,3.0,1,6.4
+2026-27,18,Kelleher,GK,Brentford,3,90,5.0,2.0,1,3.0
 2026-27,16,Valdimarsson,GK,Brentford,0,57,4.4,3.0,1,0.0
 2026-27,1,Collins,DEF,Brentford,6,90,5.5,3.0,1,
 2026-27,2,Collins,DEF,Brentford,3,90,5.5,4.0,1,6.0
@@ -45446,6 +45490,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Van den Berg,DEF,Brentford,8,90,4.9,2.0,1,3.6
 2026-27,16,Van den Berg,DEF,Brentford,0,90,4.9,3.0,1,5.0
 2026-27,17,Van den Berg,DEF,Brentford,10,90,4.9,2.0,1,3.8
+2026-27,18,Van den Berg,DEF,Brentford,4,90,4.9,2.0,1,4.4
 2026-27,1,Lewis-Potter,MID,Brentford,10,90,5.5,3.0,1,
 2026-27,2,Lewis-Potter,MID,Brentford,6,87,5.5,4.0,1,10.0
 2026-27,3,Lewis-Potter,MID,Brentford,2,90,5.5,2.0,1,8.0
@@ -45463,6 +45508,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Lewis-Potter,MID,Brentford,9,75,5.6,2.0,1,4.8
 2026-27,16,Lewis-Potter,MID,Brentford,2,62,5.6,3.0,1,6.4
 2026-27,17,Lewis-Potter,MID,Brentford,3,71,5.7,2.0,1,3.6
+2026-27,18,Lewis-Potter,MID,Brentford,2,81,5.7,2.0,1,3.6
 2026-27,1,Ajer,DEF,Brentford,8,90,4.5,3.0,1,
 2026-27,2,Ajer,DEF,Brentford,3,90,4.5,4.0,1,8.0
 2026-27,3,Ajer,DEF,Brentford,2,90,4.5,2.0,1,5.5
@@ -45479,6 +45525,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Ajer,DEF,Brentford,2,90,4.6,4.0,1,6.4
 2026-27,16,Ajer,DEF,Brentford,2,90,4.7,3.0,1,4.8
 2026-27,17,Ajer,DEF,Brentford,7,90,4.7,2.0,1,4.0
+2026-27,18,Ajer,DEF,Brentford,2,90,4.8,2.0,1,2.6
 2026-27,1,Kayode,DEF,Brentford,13,75,4.5,3.0,1,
 2026-27,2,Kayode,DEF,Brentford,2,87,4.6,4.0,1,13.0
 2026-27,3,Kayode,DEF,Brentford,1,45,4.6,2.0,1,7.5
@@ -45496,6 +45543,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kayode,DEF,Brentford,6,90,4.5,2.0,1,4.0
 2026-27,16,Kayode,DEF,Brentford,0,90,4.5,3.0,1,5.0
 2026-27,17,Kayode,DEF,Brentford,6,90,4.5,2.0,1,3.8
+2026-27,18,Kayode,DEF,Brentford,1,90,4.6,2.0,1,3.2
 2026-27,2,Henry,DEF,Brentford,1,2,4.5,4.0,1,0.0
 2026-27,1,Hickey,DEF,Brentford,1,14,4.5,3.0,1,
 2026-27,2,Hickey,DEF,Brentford,1,2,4.5,4.0,1,1.0
@@ -45523,6 +45571,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Pinnock,DEF,Coventry City,-1,90,4.5,3.0,1,3.0
 2026-27,16,Pinnock,DEF,Coventry City,4,90,4.5,3.0,1,2.2
 2026-27,17,Pinnock,DEF,Coventry City,1,90,4.5,3.0,1,2.4
+2026-27,18,Pinnock,DEF,Coventry City,1,90,4.5,3.0,1,2.4
 2026-27,3,Schuster,DEF,Brentford,4,73,4.5,2.0,1,0.0
 2026-27,4,Schuster,DEF,Brentford,3,90,4.5,3.0,1,1.33
 2026-27,5,Schuster,DEF,Brentford,14,90,4.5,3.0,1,1.75
@@ -45544,6 +45593,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Schade,MID,Brentford,0,29,5.9,2.0,1,2.2
 2026-27,16,Schade,MID,Brentford,1,27,5.8,3.0,1,2.0
 2026-27,17,Schade,MID,Brentford,1,31,5.7,2.0,1,2.0
+2026-27,18,Schade,MID,Brentford,5,90,5.7,2.0,1,1.0
 2026-27,1,O.Dango,MID,Brentford,3,66,6.5,3.0,1,
 2026-27,2,O.Dango,MID,Brentford,1,29,6.5,4.0,1,3.0
 2026-27,3,O.Dango,MID,Brentford,1,45,6.5,2.0,1,2.0
@@ -45561,6 +45611,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,O.Dango,MID,Brentford,6,60,6.2,2.0,1,6.0
 2026-27,16,O.Dango,MID,Brentford,7,62,6.3,3.0,1,7.0
 2026-27,17,O.Dango,MID,Brentford,1,58,6.4,2.0,1,7.8
+2026-27,18,O.Dango,MID,Brentford,1,17,6.4,2.0,1,5.2
 2026-27,1,Damsgaard,MID,Brentford,1,14,5.5,3.0,1,
 2026-27,2,Damsgaard,MID,Brentford,3,68,5.5,4.0,1,1.0
 2026-27,3,Damsgaard,MID,Brentford,8,85,5.5,2.0,1,2.0
@@ -45576,6 +45627,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Damsgaard,MID,Brentford,3,86,5.2,2.0,1,2.0
 2026-27,16,Damsgaard,MID,Brentford,1,32,5.2,3.0,1,2.6
 2026-27,17,Damsgaard,MID,Brentford,5,71,5.2,2.0,1,2.2
+2026-27,18,Damsgaard,MID,Brentford,2,84,5.2,2.0,1,2.6
 2026-27,1,Jensen,MID,Brentford,6,66,5.5,3.0,1,
 2026-27,6,Jensen,MID,Brentford,1,23,5.4,3.0,1,1.2
 2026-27,7,Jensen,MID,Brentford,1,45,5.4,4.0,1,0.2
@@ -45605,12 +45657,14 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Janelt,MID,Brentford,3,90,5.0,2.0,1,3.8
 2026-27,16,Janelt,MID,Brentford,2,90,5.0,3.0,1,4.0
 2026-27,17,Janelt,MID,Brentford,3,90,5.0,2.0,1,2.4
+2026-27,18,Janelt,MID,Brentford,4,90,5.0,2.0,1,2.4
 2026-27,5,Carvalho,MID,Brentford,6,3,5.0,3.0,1,0.0
 2026-27,11,Carvalho,MID,Brentford,6,9,5.0,3.0,1,0.0
 2026-27,12,Carvalho,MID,Brentford,0,3,5.0,3.0,1,1.2
 2026-27,13,Carvalho,MID,Brentford,3,2,5.0,4.0,1,1.2
 2026-27,14,Carvalho,MID,Brentford,1,5,5.0,4.0,1,1.8
 2026-27,15,Carvalho,MID,Brentford,1,3,5.0,2.0,1,2.0
+2026-27,18,Carvalho,MID,Brentford,6,5,5.0,2.0,1,1.0
 2026-27,5,Henderson,MID,Chelsea,2,90,4.9,4.0,1,0.0
 2026-27,6,Henderson,MID,Chelsea,18,90,4.9,3.0,1,0.4
 2026-27,7,Henderson,MID,Chelsea,3,90,4.9,3.0,1,4.0
@@ -45621,6 +45675,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Henderson,MID,Chelsea,2,61,4.9,2.0,1,1.4
 2026-27,15,Henderson,MID,Chelsea,0,24,4.9,5.0,1,1.4
 2026-27,17,Henderson,MID,Chelsea,2,90,4.9,2.0,1,0.6
+2026-27,18,Henderson,MID,Chelsea,1,6,4.9,2.0,1,0.8
 2026-27,1,Yarmoliuk,MID,Brentford,1,23,5.0,3.0,1,
 2026-27,2,Yarmoliuk,MID,Brentford,1,21,5.0,4.0,1,1.0
 2026-27,3,Yarmoliuk,MID,Brentford,0,45,4.9,2.0,1,1.0
@@ -45635,6 +45690,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Yarmoliuk,MID,Brentford,4,45,4.6,2.0,1,1.0
 2026-27,16,Yarmoliuk,MID,Brentford,1,27,4.6,3.0,1,1.6
 2026-27,17,Yarmoliuk,MID,Brentford,1,58,4.6,2.0,1,1.2
+2026-27,18,Yarmoliuk,MID,Brentford,2,81,4.6,2.0,1,1.4
 2026-27,1,Onyeka,MID,Coventry City,2,90,5.0,5.0,1,
 2026-27,3,Onyeka,MID,Coventry City,2,62,5.0,5.0,1,1.0
 2026-27,4,Onyeka,MID,Coventry City,2,72,4.9,4.0,1,1.33
@@ -45646,6 +45702,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Onyeka,MID,Coventry City,2,62,4.8,4.0,1,0.6
 2026-27,13,Onyeka,MID,Coventry City,1,13,4.8,2.0,1,0.8
 2026-27,16,Onyeka,MID,Coventry City,1,45,4.7,3.0,1,0.8
+2026-27,18,Onyeka,MID,Coventry City,-1,65,4.7,3.0,1,0.4
 2026-27,1,Anthony,MID,Brentford,1,23,6.0,3.0,1,
 2026-27,2,Anthony,MID,Brentford,2,60,6.0,4.0,1,1.0
 2026-27,3,Anthony,MID,Brentford,1,45,6.0,2.0,1,1.5
@@ -45662,6 +45719,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Anthony,MID,Brentford,10,90,5.9,2.0,1,3.4
 2026-27,16,Anthony,MID,Brentford,2,90,5.9,3.0,1,5.4
 2026-27,17,Anthony,MID,Brentford,3,88,5.9,2.0,1,3.8
+2026-27,18,Anthony,MID,Brentford,8,72,5.9,2.0,1,3.8
 2026-27,1,Thiago,FWD,Brentford,0,82,8.0,3.0,1,
 2026-27,2,Thiago,FWD,Brentford,2,90,8.0,4.0,1,0.0
 2026-27,3,Thiago,FWD,Brentford,2,90,8.0,2.0,1,1.0
@@ -45676,6 +45734,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Thiago,FWD,Brentford,2,90,7.7,2.0,1,1.4
 2026-27,16,Thiago,FWD,Brentford,5,80,7.8,3.0,1,2.2
 2026-27,17,Thiago,FWD,Brentford,2,90,7.9,2.0,1,3.2
+2026-27,18,Thiago,FWD,Brentford,15,90,7.9,2.0,1,3.6
 2026-27,1,Wilson,FWD,Brentford,1,7,5.5,3.0,1,
 2026-27,2,Wilson,FWD,Brentford,1,2,5.5,4.0,1,1.0
 2026-27,3,Wilson,FWD,Brentford,1,4,5.5,2.0,1,1.0
@@ -45702,6 +45761,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Verbruggen,GK,Brighton,2,90,4.9,3.0,1,5.8
 2026-27,16,Verbruggen,GK,Brighton,8,90,4.9,2.0,1,5.0
 2026-27,17,Verbruggen,GK,Brighton,7,90,5.0,2.0,1,6.2
+2026-27,18,Verbruggen,GK,Brighton,2,90,5.0,3.0,1,7.2
 2026-27,1,Rushworth,GK,Coventry City,1,90,4.5,5.0,1,
 2026-27,2,Rushworth,GK,Coventry City,2,90,4.5,3.0,1,1.0
 2026-27,3,Rushworth,GK,Coventry City,2,90,4.5,5.0,1,1.5
@@ -45719,6 +45779,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Rushworth,GK,Coventry City,-1,90,4.5,3.0,1,3.0
 2026-27,16,Rushworth,GK,Coventry City,4,90,4.4,3.0,1,2.4
 2026-27,17,Rushworth,GK,Coventry City,1,90,4.4,3.0,1,2.8
+2026-27,18,Rushworth,GK,Coventry City,2,90,4.4,3.0,1,2.6
 2026-27,1,Van Hecke,DEF,Spurs,1,90,5.0,4.0,1,
 2026-27,2,Van Hecke,DEF,Spurs,1,90,5.0,3.0,1,1.0
 2026-27,3,Van Hecke,DEF,Spurs,8,90,4.9,3.0,1,1.0
@@ -45735,6 +45796,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Van Hecke,DEF,Spurs,2,90,5.3,4.0,1,6.4
 2026-27,16,Van Hecke,DEF,Spurs,3,90,5.2,4.0,1,3.0
 2026-27,17,Van Hecke,DEF,Spurs,9,90,5.2,3.0,1,2.4
+2026-27,18,Van Hecke,DEF,Spurs,2,90,5.1,4.0,1,2.8
 2026-27,2,F.Kadıoğlu,DEF,Brighton,0,90,4.5,4.0,1,0.0
 2026-27,3,F.Kadıoğlu,DEF,Brighton,2,77,4.4,3.0,1,0.0
 2026-27,4,F.Kadıoğlu,DEF,Brighton,6,90,4.4,2.0,1,0.67
@@ -45749,6 +45811,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,F.Kadıoğlu,DEF,Brighton,2,79,4.3,3.0,1,3.6
 2026-27,16,F.Kadıoğlu,DEF,Brighton,6,86,4.3,2.0,1,4.0
 2026-27,17,F.Kadıoğlu,DEF,Brighton,6,90,4.3,2.0,1,5.2
+2026-27,18,F.Kadıoğlu,DEF,Brighton,3,76,4.3,3.0,1,6.0
 2026-27,1,Boscagli,DEF,Brighton,6,90,4.5,3.0,1,
 2026-27,2,Boscagli,DEF,Brighton,-1,90,4.5,4.0,1,6.0
 2026-27,3,Boscagli,DEF,Brighton,2,90,4.5,3.0,1,2.5
@@ -45781,6 +45844,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,De Cuyper,DEF,Brighton,2,90,5.7,3.0,1,4.0
 2026-27,16,De Cuyper,DEF,Brighton,14,86,5.7,2.0,1,3.2
 2026-27,17,De Cuyper,DEF,Brighton,10,80,5.8,2.0,1,5.8
+2026-27,18,De Cuyper,DEF,Brighton,2,67,5.8,3.0,1,7.4
 2026-27,1,Dunk,DEF,Brighton,6,90,4.5,3.0,1,
 2026-27,2,Dunk,DEF,Brighton,-1,90,4.5,4.0,1,6.0
 2026-27,3,Dunk,DEF,Brighton,5,90,4.5,3.0,1,2.5
@@ -45806,6 +45870,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Costinha,DEF,Brighton,1,10,4.5,3.0,1,3.2
 2026-27,16,Costinha,DEF,Brighton,1,3,4.5,2.0,1,2.2
 2026-27,17,Costinha,DEF,Brighton,1,19,4.5,2.0,1,2.8
+2026-27,18,Costinha,DEF,Brighton,1,13,4.5,3.0,1,3.0
 2026-27,5,Svoboda,DEF,Brighton,1,4,5.0,4.0,1,0.0
 2026-27,7,Svoboda,DEF,Brighton,1,1,5.0,2.0,1,0.2
 2026-27,12,Svoboda,DEF,Brighton,2,90,5.0,3.0,1,0.2
@@ -45816,6 +45881,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Minteh,MID,Brighton,1,22,5.8,3.0,1,0.6
 2026-27,16,Minteh,MID,Brighton,6,10,5.8,2.0,1,0.6
 2026-27,17,Minteh,MID,Brighton,1,9,5.8,2.0,1,1.6
+2026-27,18,Minteh,MID,Brighton,1,13,5.8,3.0,1,1.6
 2026-27,1,Hinshelwood,MID,Brighton,16,63,6.0,3.0,1,
 2026-27,7,Hinshelwood,MID,Brighton,6,19,5.9,2.0,1,0.0
 2026-27,8,Hinshelwood,MID,Brighton,1,45,5.9,4.0,1,1.2
@@ -45827,6 +45893,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hinshelwood,MID,Brighton,2,72,5.8,3.0,1,1.2
 2026-27,16,Hinshelwood,MID,Brighton,2,73,5.8,2.0,1,1.4
 2026-27,17,Hinshelwood,MID,Brighton,16,90,5.8,2.0,1,1.6
+2026-27,18,Hinshelwood,MID,Brighton,2,66,5.8,3.0,1,4.8
 2026-27,1,Groß,MID,Brighton,2,90,5.5,3.0,1,
 2026-27,2,Groß,MID,Brighton,13,90,5.5,4.0,1,2.0
 2026-27,3,Groß,MID,Brighton,1,90,5.5,3.0,1,7.5
@@ -45844,6 +45911,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Groß,MID,Brighton,10,90,6.3,3.0,1,4.4
 2026-27,16,Groß,MID,Brighton,8,90,6.4,2.0,1,4.4
 2026-27,17,Groß,MID,Brighton,3,90,6.4,2.0,1,5.2
+2026-27,18,Groß,MID,Brighton,5,90,6.4,3.0,1,5.4
 2026-27,1,Georginio,FWD,Brighton,5,90,5.5,3.0,1,
 2026-27,5,Georginio,FWD,Brighton,1,14,5.4,4.0,1,1.25
 2026-27,6,Georginio,FWD,Brighton,4,2,5.3,3.0,1,1.2
@@ -45857,6 +45925,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Georginio,FWD,Brighton,2,78,5.2,3.0,1,1.4
 2026-27,15,Georginio,FWD,Brighton,1,17,5.2,3.0,1,1.6
 2026-27,16,Georginio,FWD,Brighton,1,10,5.2,2.0,1,1.6
+2026-27,18,Georginio,FWD,Brighton,1,8,5.1,3.0,1,1.0
 2026-27,4,O'Riley,MID,Brighton,1,6,5.5,2.0,1,0.0
 2026-27,5,O'Riley,MID,Brighton,1,4,5.4,4.0,1,0.25
 2026-27,1,Gomez,MID,Brighton,6,85,5.0,3.0,1,
@@ -45876,6 +45945,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gomez,MID,Brighton,11,90,5.1,3.0,1,4.0
 2026-27,16,Gomez,MID,Brighton,16,79,5.0,2.0,1,4.4
 2026-27,17,Gomez,MID,Brighton,2,70,5.1,2.0,1,7.0
+2026-27,18,Gomez,MID,Brighton,3,76,5.1,3.0,1,7.0
 2026-27,1,Ayari,MID,Brighton,2,63,5.5,3.0,1,
 2026-27,3,Ayari,MID,Brighton,2,90,5.4,3.0,1,1.0
 2026-27,4,Ayari,MID,Brighton,8,90,5.4,2.0,1,1.33
@@ -45892,6 +45962,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ayari,MID,Brighton,1,17,5.4,3.0,1,2.4
 2026-27,16,Ayari,MID,Brighton,1,16,5.3,2.0,1,2.0
 2026-27,17,Ayari,MID,Brighton,6,19,5.2,2.0,1,1.6
+2026-27,18,Ayari,MID,Brighton,1,23,5.2,3.0,1,2.4
 2026-27,1,Wieffer,DEF,Brighton,7,77,5.0,3.0,1,
 2026-27,2,Wieffer,DEF,Brighton,0,79,5.0,4.0,1,7.0
 2026-27,9,Wieffer,DEF,Brighton,1,26,4.8,5.0,1,0.0
@@ -45899,6 +45970,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Wieffer,DEF,Brighton,1,32,4.8,3.0,1,0.2
 2026-27,15,Wieffer,DEF,Brighton,3,90,4.8,3.0,1,0.2
 2026-27,17,Wieffer,DEF,Brighton,0,9,4.8,2.0,1,0.8
+2026-27,18,Wieffer,DEF,Brighton,0,22,4.8,3.0,1,0.6
 2026-27,6,Baleba,MID,Man Utd,3,31,4.9,3.0,1,0.0
 2026-27,7,Baleba,MID,Man Utd,2,73,4.9,4.0,1,0.6
 2026-27,8,Baleba,MID,Man Utd,2,71,4.9,3.0,1,1.0
@@ -45936,6 +46008,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kostoulas,FWD,Brighton,8,72,5.4,3.0,1,1.2
 2026-27,16,Kostoulas,FWD,Brighton,2,79,5.4,2.0,1,2.4
 2026-27,17,Kostoulas,FWD,Brighton,11,70,5.4,2.0,1,2.6
+2026-27,18,Kostoulas,FWD,Brighton,8,81,5.4,3.0,1,4.8
 2026-27,1,Sánchez,GK,Chelsea,2,90,5.0,2.0,1,
 2026-27,1,James,DEF,Chelsea,0,90,5.5,2.0,1,
 2026-27,2,James,DEF,Chelsea,1,22,5.5,4.0,1,0.0
@@ -45954,6 +46027,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gusto,DEF,Chelsea,1,14,4.7,5.0,1,1.0
 2026-27,16,Gusto,DEF,Chelsea,1,61,4.7,3.0,1,1.0
 2026-27,17,Gusto,DEF,Chelsea,10,74,4.7,2.0,1,1.0
+2026-27,18,Gusto,DEF,Chelsea,10,70,4.7,2.0,1,3.0
 2026-27,2,Fofana,DEF,Chelsea,0,67,5.0,4.0,1,0.0
 2026-27,3,Fofana,DEF,Chelsea,3,90,5.0,5.0,1,0.0
 2026-27,4,Fofana,DEF,Chelsea,1,85,5.0,3.0,1,1.0
@@ -45987,6 +46061,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Colwill,DEF,Chelsea,5,90,4.8,4.0,1,3.0
 2026-27,15,Colwill,DEF,Chelsea,4,90,4.8,5.0,1,2.8
 2026-27,16,Colwill,DEF,Chelsea,0,90,4.8,3.0,1,3.6
+2026-27,18,Colwill,DEF,Chelsea,6,90,4.8,2.0,1,3.4
 2026-27,1,Acheampong,DEF,Chelsea,3,90,4.5,2.0,1,
 2026-27,2,Acheampong,DEF,Chelsea,1,22,4.5,4.0,1,3.0
 2026-27,3,Acheampong,DEF,Chelsea,1,90,4.5,5.0,1,2.0
@@ -46002,6 +46077,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Acheampong,DEF,Chelsea,3,90,4.5,5.0,1,2.4
 2026-27,16,Acheampong,DEF,Chelsea,1,90,4.5,3.0,1,3.0
 2026-27,17,Acheampong,DEF,Chelsea,2,90,4.5,2.0,1,3.0
+2026-27,18,Acheampong,DEF,Chelsea,1,19,4.5,2.0,1,3.2
 2026-27,6,Palestra,DEF,Chelsea,1,18,5.3,3.0,1,0.0
 2026-27,7,Palestra,DEF,Chelsea,1,1,5.3,3.0,1,0.2
 2026-27,8,Palestra,DEF,Chelsea,0,25,5.3,3.0,1,0.4
@@ -46022,6 +46098,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Disasi,DEF,Crystal Palace,4,90,4.4,2.0,1,2.2
 2026-27,16,Disasi,DEF,Crystal Palace,3,90,4.4,3.0,1,2.4
 2026-27,17,Disasi,DEF,Crystal Palace,8,90,4.4,4.0,1,2.8
+2026-27,18,Disasi,DEF,Crystal Palace,2,90,4.4,3.0,1,4.2
 2026-27,1,Palmer,MID,Chelsea,13,82,9.5,2.0,1,
 2026-27,2,Palmer,MID,Chelsea,7,90,9.5,4.0,1,13.0
 2026-27,3,Palmer,MID,Chelsea,1,90,9.6,5.0,1,10.0
@@ -46039,6 +46116,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Palmer,MID,Chelsea,7,90,9.5,5.0,1,2.6
 2026-27,16,Palmer,MID,Chelsea,1,28,9.5,3.0,1,3.6
 2026-27,17,Palmer,MID,Chelsea,6,90,9.5,2.0,1,3.4
+2026-27,18,Palmer,MID,Chelsea,3,79,9.5,2.0,1,4.2
 2026-27,1,Enzo,MID,Man City,1,25,7.0,2.0,1,
 2026-27,3,Enzo,MID,Man City,3,75,6.9,2.0,1,0.5
 2026-27,4,Enzo,MID,Man City,2,81,6.9,3.0,1,1.33
@@ -46055,6 +46133,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Enzo,MID,Man City,4,90,6.8,3.0,1,4.6
 2026-27,16,Enzo,MID,Man City,6,77,6.8,3.0,1,5.0
 2026-27,17,Enzo,MID,Man City,2,63,6.8,3.0,1,6.0
+2026-27,18,Enzo,MID,Man City,0,26,6.8,3.0,1,5.2
 2026-27,1,Neto,MID,Chelsea,1,14,6.5,2.0,1,
 2026-27,2,Neto,MID,Chelsea,7,67,6.5,4.0,1,1.0
 2026-27,3,Neto,MID,Chelsea,2,80,6.5,5.0,1,4.0
@@ -46072,6 +46151,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Neto,MID,Chelsea,9,90,6.5,5.0,1,4.4
 2026-27,16,Neto,MID,Chelsea,2,90,6.5,3.0,1,6.0
 2026-27,17,Neto,MID,Chelsea,2,90,6.6,2.0,1,6.2
+2026-27,18,Neto,MID,Chelsea,3,83,6.6,2.0,1,4.8
 2026-27,1,Estêvão,MID,Chelsea,1,7,6.5,2.0,1,
 2026-27,3,Estêvão,MID,Chelsea,1,9,6.4,5.0,1,0.5
 2026-27,4,Estêvão,MID,Chelsea,1,4,6.4,3.0,1,0.67
@@ -46085,6 +46165,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Estêvão,MID,Chelsea,8,7,6.3,4.0,1,3.0
 2026-27,15,Estêvão,MID,Chelsea,1,14,6.3,5.0,1,4.0
 2026-27,16,Estêvão,MID,Chelsea,2,90,6.3,3.0,1,4.0
+2026-27,18,Gittens,MID,Chelsea,1,6,5.8,2.0,1,0.0
 2026-27,2,Caicedo,MID,Chelsea,1,13,5.5,4.0,1,0.0
 2026-27,6,Caicedo,MID,Chelsea,2,71,5.3,3.0,1,0.2
 2026-27,7,Caicedo,MID,Chelsea,3,90,5.3,3.0,1,0.6
@@ -46098,6 +46179,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Caicedo,MID,Chelsea,1,75,5.3,5.0,1,5.4
 2026-27,16,Caicedo,MID,Chelsea,4,90,5.3,3.0,1,5.0
 2026-27,17,Caicedo,MID,Chelsea,3,74,5.3,2.0,1,5.6
+2026-27,18,Caicedo,MID,Chelsea,15,83,5.3,2.0,1,5.4
 2026-27,1,Garnacho,MID,Aston Villa,1,4,6.0,4.0,1,
 2026-27,2,Garnacho,MID,Aston Villa,1,12,6.0,4.0,1,1.0
 2026-27,3,Garnacho,MID,Aston Villa,1,15,5.9,3.0,1,1.0
@@ -46117,6 +46199,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Lavia,MID,Chelsea,4,90,5.0,5.0,1,2.4
 2026-27,16,Lavia,MID,Chelsea,2,61,5.0,3.0,1,2.8
 2026-27,17,Lavia,MID,Chelsea,0,15,5.0,2.0,1,3.0
+2026-27,18,Lavia,MID,Chelsea,6,90,5.0,2.0,1,2.2
 2026-27,1,Andrey Santos,MID,Man Utd,2,66,5.0,3.0,1,
 2026-27,2,Andrey Santos,MID,Man Utd,1,10,5.0,2.0,1,2.0
 2026-27,3,Andrey Santos,MID,Man Utd,1,6,4.9,3.0,1,1.5
@@ -46129,6 +46212,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Andrey Santos,MID,Man Utd,2,71,4.6,2.0,1,1.0
 2026-27,16,Andrey Santos,MID,Man Utd,1,65,4.6,5.0,1,1.4
 2026-27,17,Andrey Santos,MID,Man Utd,1,11,4.6,2.0,1,1.4
+2026-27,18,Andrey Santos,MID,Man Utd,4,90,4.6,2.0,1,1.6
 2026-27,1,Quenda,MID,Chelsea,1,8,5.5,2.0,1,
 2026-27,5,Quenda,MID,Chelsea,1,19,5.3,4.0,1,0.25
 2026-27,7,Quenda,MID,Chelsea,1,1,5.3,3.0,1,0.2
@@ -46138,6 +46222,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,11,Quenda,MID,Chelsea,1,17,5.2,3.0,1,1.2
 2026-27,12,Quenda,MID,Chelsea,1,5,5.2,3.0,1,1.4
 2026-27,17,Quenda,MID,Chelsea,1,1,5.2,2.0,1,0.2
+2026-27,18,Quenda,MID,Chelsea,1,10,5.2,2.0,1,0.2
 2026-27,1,João Pedro,FWD,Chelsea,11,90,7.5,2.0,1,
 2026-27,2,João Pedro,FWD,Chelsea,9,90,7.6,4.0,1,11.0
 2026-27,3,João Pedro,FWD,Chelsea,1,90,7.7,5.0,1,10.0
@@ -46146,6 +46231,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,7,João Pedro,FWD,Chelsea,2,90,7.8,3.0,1,6.8
 2026-27,16,João Pedro,FWD,Chelsea,1,28,7.5,3.0,1,0.0
 2026-27,17,João Pedro,FWD,Chelsea,17,65,7.5,2.0,1,0.2
+2026-27,18,João Pedro,FWD,Chelsea,5,10,7.7,2.0,1,3.6
 2026-27,2,N.Jackson,FWD,Aston Villa,2,70,6.5,4.0,1,0.0
 2026-27,3,N.Jackson,FWD,Aston Villa,2,84,6.5,3.0,1,1.0
 2026-27,4,N.Jackson,FWD,Aston Villa,0,45,6.5,2.0,1,1.33
@@ -46162,6 +46248,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,N.Jackson,FWD,Aston Villa,20,90,7.1,2.0,1,3.6
 2026-27,16,N.Jackson,FWD,Aston Villa,2,87,7.1,4.0,1,5.4
 2026-27,17,N.Jackson,FWD,Aston Villa,9,76,7.0,3.0,1,5.4
+2026-27,18,N.Jackson,FWD,Aston Villa,2,80,7.0,4.0,1,6.8
 2026-27,2,Delap,FWD,Nott'm Forest,1,24,5.5,4.0,1,0.0
 2026-27,3,Delap,FWD,Nott'm Forest,2,73,5.5,3.0,1,0.5
 2026-27,4,Delap,FWD,Nott'm Forest,5,90,5.5,3.0,1,1.0
@@ -46177,6 +46264,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Delap,FWD,Nott'm Forest,11,83,5.3,3.0,1,3.6
 2026-27,16,Delap,FWD,Nott'm Forest,9,67,5.3,3.0,1,3.2
 2026-27,17,Delap,FWD,Nott'm Forest,1,90,5.3,3.0,1,4.8
+2026-27,18,Delap,FWD,Nott'm Forest,7,90,5.3,3.0,1,4.2
 2026-27,10,Emegha,FWD,Chelsea,1,3,4.9,3.0,1,0.0
 2026-27,11,Emegha,FWD,Chelsea,8,63,4.9,3.0,1,0.2
 2026-27,12,Emegha,FWD,Chelsea,12,45,4.9,3.0,1,1.8
@@ -46198,6 +46286,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Thomas,DEF,Coventry City,1,90,4.0,3.0,1,2.6
 2026-27,16,Thomas,DEF,Coventry City,4,90,3.9,3.0,1,2.8
 2026-27,17,Thomas,DEF,Coventry City,1,90,3.9,3.0,1,3.0
+2026-27,18,Thomas,DEF,Coventry City,3,90,3.9,3.0,1,3.0
 2026-27,1,van Ewijk,DEF,Coventry City,1,90,4.0,5.0,1,
 2026-27,2,van Ewijk,DEF,Coventry City,2,90,4.0,3.0,1,1.0
 2026-27,3,van Ewijk,DEF,Coventry City,3,90,4.0,5.0,1,1.5
@@ -46214,6 +46303,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,van Ewijk,DEF,Coventry City,-2,90,3.9,3.0,1,2.4
 2026-27,16,van Ewijk,DEF,Coventry City,2,90,3.8,3.0,1,1.8
 2026-27,17,van Ewijk,DEF,Coventry City,3,90,3.8,3.0,1,2.0
+2026-27,18,van Ewijk,DEF,Coventry City,6,90,3.8,3.0,1,2.4
 2026-27,1,Dasilva,DEF,Coventry City,1,90,4.0,5.0,1,
 2026-27,2,Dasilva,DEF,Coventry City,2,90,4.0,3.0,1,1.0
 2026-27,3,Dasilva,DEF,Coventry City,2,84,4.0,5.0,1,1.5
@@ -46252,6 +46342,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Rudoni,MID,Coventry City,8,90,5.0,3.0,1,6.6
 2026-27,15,Rudoni,MID,Coventry City,2,90,5.1,3.0,1,6.4
 2026-27,16,Rudoni,MID,Coventry City,2,63,5.1,3.0,1,6.4
+2026-27,18,Rudoni,MID,Coventry City,9,80,5.0,3.0,1,4.4
 2026-27,1,Grimes,MID,Coventry City,2,90,5.0,5.0,1,
 2026-27,2,Grimes,MID,Coventry City,2,90,5.0,3.0,1,2.0
 2026-27,3,Grimes,MID,Coventry City,2,90,5.0,5.0,1,2.0
@@ -46266,6 +46357,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Grimes,MID,Coventry City,1,27,4.7,4.0,1,1.4
 2026-27,13,Grimes,MID,Coventry City,3,84,4.7,2.0,1,1.2
 2026-27,14,Grimes,MID,Coventry City,2,61,4.7,3.0,1,1.4
+2026-27,18,Grimes,MID,Coventry City,2,80,4.7,3.0,1,1.0
 2026-27,2,Sakamoto,MID,Coventry City,1,31,5.0,3.0,1,0.0
 2026-27,6,Sakamoto,MID,Coventry City,1,29,4.8,3.0,1,0.2
 2026-27,7,Sakamoto,MID,Coventry City,2,77,4.8,3.0,1,0.4
@@ -46279,6 +46371,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Sakamoto,MID,Coventry City,2,72,4.8,3.0,1,3.2
 2026-27,16,Sakamoto,MID,Coventry City,8,26,4.8,3.0,1,3.2
 2026-27,17,Sakamoto,MID,Coventry City,2,90,4.8,3.0,1,3.4
+2026-27,18,Sakamoto,MID,Coventry City,2,90,4.8,3.0,1,3.4
 2026-27,2,Mason-Clark,MID,Coventry City,1,57,5.5,3.0,1,0.0
 2026-27,3,Mason-Clark,MID,Coventry City,2,70,5.4,5.0,1,0.5
 2026-27,4,Mason-Clark,MID,Coventry City,1,59,5.4,4.0,1,1.0
@@ -46290,6 +46383,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Mason-Clark,MID,Coventry City,1,28,5.2,3.0,1,0.2
 2026-27,15,Mason-Clark,MID,Coventry City,1,25,5.2,3.0,1,0.4
 2026-27,17,Mason-Clark,MID,Coventry City,6,15,5.2,3.0,1,0.6
+2026-27,18,Mason-Clark,MID,Coventry City,1,9,5.2,3.0,1,1.8
 2026-27,1,Torp,MID,Coventry City,1,28,5.5,5.0,1,
 2026-27,2,Torp,MID,Coventry City,1,19,5.5,3.0,1,1.0
 2026-27,4,Torp,MID,Coventry City,1,6,5.4,4.0,1,0.67
@@ -46303,6 +46397,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Torp,MID,Coventry City,4,72,5.2,3.0,1,2.8
 2026-27,16,Torp,MID,Coventry City,7,80,5.2,3.0,1,2.8
 2026-27,17,Torp,MID,Coventry City,2,73,5.2,3.0,1,3.8
+2026-27,18,Torp,MID,Coventry City,1,9,5.2,3.0,1,4.0
 2026-27,1,Tchaouna,MID,Coventry City,2,81,5.5,5.0,1,
 2026-27,2,Tchaouna,MID,Coventry City,1,58,5.5,3.0,1,2.0
 2026-27,3,Tchaouna,MID,Coventry City,1,27,5.5,5.0,1,1.5
@@ -46325,11 +46420,13 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Thomas-Asante,FWD,Coventry City,2,72,5.0,3.0,1,4.2
 2026-27,16,Thomas-Asante,FWD,Coventry City,2,90,5.0,3.0,1,4.4
 2026-27,17,Thomas-Asante,FWD,Coventry City,4,33,5.0,3.0,1,4.0
+2026-27,18,Thomas-Asante,FWD,Coventry City,2,80,5.0,3.0,1,4.6
 2026-27,1,Simms,FWD,Coventry City,2,69,5.0,5.0,1,
 2026-27,3,Simms,FWD,Coventry City,1,19,5.0,5.0,1,1.0
 2026-27,5,Simms,FWD,Coventry City,1,16,5.0,3.0,1,0.75
 2026-27,6,Simms,FWD,Coventry City,6,12,4.9,3.0,1,0.8
 2026-27,12,Simms,FWD,Coventry City,1,27,4.8,4.0,1,0.0
+2026-27,18,Simms,FWD,Coventry City,1,24,4.7,3.0,1,0.0
 2026-27,1,Henderson,GK,Crystal Palace,2,90,5.0,3.0,1,
 2026-27,2,Henderson,GK,Crystal Palace,1,90,5.0,4.0,1,2.0
 2026-27,3,Henderson,GK,Crystal Palace,2,90,5.0,2.0,1,1.5
@@ -46342,6 +46439,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Henderson,GK,Crystal Palace,4,90,4.9,2.0,1,2.0
 2026-27,16,Henderson,GK,Crystal Palace,2,90,4.9,3.0,1,2.4
 2026-27,17,Henderson,GK,Crystal Palace,4,90,4.9,4.0,1,2.4
+2026-27,18,Henderson,GK,Crystal Palace,1,90,4.9,3.0,1,3.0
 2026-27,4,Benitez,GK,Crystal Palace,2,90,4.5,2.0,1,0.0
 2026-27,5,Benitez,GK,Crystal Palace,6,90,4.5,4.0,1,0.5
 2026-27,6,Benitez,GK,Crystal Palace,3,90,4.5,2.0,1,1.6
@@ -46356,6 +46454,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,7,Lacroix,DEF,Chelsea,6,90,5.9,3.0,1,1.8
 2026-27,8,Lacroix,DEF,Chelsea,3,90,5.9,3.0,1,2.8
 2026-27,17,Lacroix,DEF,Chelsea,3,90,5.8,2.0,1,0.0
+2026-27,18,Lacroix,DEF,Chelsea,6,90,5.8,2.0,1,0.6
 2026-27,1,Muñoz,DEF,Nott'm Forest,0,54,5.5,3.0,1,
 2026-27,3,Muñoz,DEF,Nott'm Forest,1,31,5.4,3.0,1,0.0
 2026-27,4,Muñoz,DEF,Nott'm Forest,2,90,5.4,3.0,1,0.33
@@ -46389,6 +46488,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Richards,DEF,Crystal Palace,2,90,4.8,2.0,1,2.0
 2026-27,16,Richards,DEF,Crystal Palace,3,90,4.8,3.0,1,2.2
 2026-27,17,Richards,DEF,Crystal Palace,3,90,4.8,4.0,1,2.2
+2026-27,18,Richards,DEF,Crystal Palace,2,90,4.8,3.0,1,2.2
 2026-27,1,Canvot,DEF,Crystal Palace,1,90,5.0,3.0,1,
 2026-27,2,Canvot,DEF,Crystal Palace,0,90,5.0,4.0,1,1.0
 2026-27,3,Canvot,DEF,Crystal Palace,1,90,4.9,2.0,1,0.5
@@ -46402,6 +46502,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Canvot,DEF,Crystal Palace,2,90,4.7,3.0,1,1.0
 2026-27,15,Canvot,DEF,Crystal Palace,4,90,4.7,2.0,1,0.8
 2026-27,17,Canvot,DEF,Crystal Palace,2,86,4.7,4.0,1,1.4
+2026-27,18,Canvot,DEF,Crystal Palace,3,90,4.7,3.0,1,1.8
 2026-27,1,Mitchell,DEF,Crystal Palace,1,90,4.5,3.0,1,
 2026-27,2,Mitchell,DEF,Crystal Palace,0,90,4.5,4.0,1,1.0
 2026-27,3,Mitchell,DEF,Crystal Palace,15,73,4.5,2.0,1,0.5
@@ -46416,6 +46517,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Mitchell,DEF,Crystal Palace,1,90,4.4,3.0,1,1.2
 2026-27,13,Mitchell,DEF,Crystal Palace,1,49,4.4,4.0,1,1.4
 2026-27,17,Mitchell,DEF,Crystal Palace,2,90,4.2,4.0,1,0.4
+2026-27,18,Mitchell,DEF,Crystal Palace,0,27,4.2,3.0,1,0.6
 2026-27,1,Chadi Riad,DEF,Crystal Palace,1,72,4.5,3.0,1,
 2026-27,2,Mingueza,DEF,Crystal Palace,1,15,4.5,4.0,1,0.0
 2026-27,3,Mingueza,DEF,Crystal Palace,1,1,4.4,2.0,1,0.5
@@ -46442,6 +46544,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Johnson,MID,Everton,0,8,5.8,3.0,1,1.0
 2026-27,15,Johnson,MID,Everton,1,2,5.7,4.0,1,0.6
 2026-27,16,Johnson,MID,Everton,1,6,5.7,3.0,1,0.6
+2026-27,18,Johnson,MID,Everton,3,78,5.7,4.0,1,0.4
 2026-27,1,Wharton,MID,Crystal Palace,4,90,5.5,3.0,1,
 2026-27,2,Wharton,MID,Crystal Palace,2,90,5.5,4.0,1,4.0
 2026-27,3,Wharton,MID,Crystal Palace,2,90,5.5,2.0,1,3.0
@@ -46459,6 +46562,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Wharton,MID,Crystal Palace,2,90,5.3,2.0,1,3.2
 2026-27,16,Wharton,MID,Crystal Palace,4,90,5.3,3.0,1,3.2
 2026-27,17,Wharton,MID,Crystal Palace,2,90,5.2,4.0,1,3.8
+2026-27,18,Wharton,MID,Crystal Palace,3,70,5.2,3.0,1,2.2
 2026-27,1,Yeremy,MID,Crystal Palace,1,35,5.5,3.0,1,
 2026-27,2,Yeremy,MID,Crystal Palace,5,67,5.5,4.0,1,1.0
 2026-27,3,Yeremy,MID,Crystal Palace,5,88,5.5,2.0,1,3.0
@@ -46475,11 +46579,13 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Yeremy,MID,Crystal Palace,3,85,5.5,2.0,1,5.6
 2026-27,16,Yeremy,MID,Crystal Palace,5,79,5.5,3.0,1,6.0
 2026-27,17,Yeremy,MID,Crystal Palace,4,90,5.5,4.0,1,4.6
+2026-27,18,Yeremy,MID,Crystal Palace,2,90,5.5,3.0,1,5.4
 2026-27,3,Hughes,MID,Crystal Palace,1,16,4.5,2.0,1,0.0
 2026-27,4,Hughes,MID,Crystal Palace,1,13,4.5,2.0,1,0.33
 2026-27,7,Hughes,MID,Crystal Palace,1,9,4.4,4.0,1,0.4
 2026-27,9,Hughes,MID,Crystal Palace,1,2,4.3,3.0,1,0.4
 2026-27,13,Hughes,MID,Crystal Palace,1,4,4.2,4.0,1,0.2
+2026-27,18,Hughes,MID,Crystal Palace,1,20,4.1,3.0,1,0.2
 2026-27,4,Lerma,MID,Crystal Palace,1,6,4.9,2.0,1,0.0
 2026-27,5,Lerma,MID,Crystal Palace,0,45,4.9,4.0,1,0.25
 2026-27,6,Lerma,MID,Crystal Palace,8,71,4.8,2.0,1,0.2
@@ -46510,6 +46616,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kamada,MID,Crystal Palace,3,90,5.0,2.0,1,2.4
 2026-27,16,Kamada,MID,Crystal Palace,3,90,5.0,3.0,1,2.6
 2026-27,17,Kamada,MID,Crystal Palace,7,90,5.0,4.0,1,2.8
+2026-27,18,Kamada,MID,Crystal Palace,1,90,5.0,3.0,1,3.8
 2026-27,1,Strand Larsen,FWD,Crystal Palace,1,27,6.0,3.0,1,
 2026-27,2,Strand Larsen,FWD,Crystal Palace,2,62,6.0,4.0,1,1.0
 2026-27,3,Strand Larsen,FWD,Crystal Palace,1,45,6.0,2.0,1,1.5
@@ -46523,6 +46630,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Strand Larsen,FWD,Crystal Palace,0,21,5.9,4.0,1,3.6
 2026-27,14,Strand Larsen,FWD,Crystal Palace,1,12,5.9,3.0,1,3.6
 2026-27,17,Strand Larsen,FWD,Crystal Palace,1,23,5.9,4.0,1,1.4
+2026-27,18,Strand Larsen,FWD,Crystal Palace,2,62,5.8,3.0,1,0.4
 2026-27,1,Mateta,FWD,Crystal Palace,2,62,6.5,3.0,1,
 2026-27,7,Mateta,FWD,Crystal Palace,1,29,6.3,4.0,1,0.0
 2026-27,8,Mateta,FWD,Crystal Palace,2,61,6.3,3.0,1,0.2
@@ -46544,6 +46652,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Nketiah,FWD,Crystal Palace,1,18,5.4,3.0,1,1.8
 2026-27,16,Nketiah,FWD,Crystal Palace,1,1,5.3,3.0,1,0.4
 2026-27,17,Nketiah,FWD,Crystal Palace,2,66,5.3,4.0,1,0.4
+2026-27,18,Nketiah,FWD,Crystal Palace,1,27,5.2,3.0,1,0.6
 2026-27,1,Pickford,GK,Everton,7,90,5.5,2.0,1,
 2026-27,2,Pickford,GK,Everton,3,90,5.5,3.0,1,7.0
 2026-27,3,Pickford,GK,Everton,1,90,5.5,2.0,1,5.0
@@ -46561,6 +46670,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Pickford,GK,Everton,2,90,5.5,4.0,1,1.8
 2026-27,16,Pickford,GK,Everton,1,90,5.5,3.0,1,1.6
 2026-27,17,Pickford,GK,Everton,2,90,5.5,2.0,1,1.6
+2026-27,18,Pickford,GK,Everton,6,90,5.5,4.0,1,1.6
 2026-27,1,Tarkowski,DEF,Everton,6,90,6.0,2.0,1,
 2026-27,2,Tarkowski,DEF,Everton,12,90,6.0,3.0,1,6.0
 2026-27,3,Tarkowski,DEF,Everton,3,90,6.0,2.0,1,9.0
@@ -46575,6 +46685,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tarkowski,DEF,Everton,3,90,6.1,4.0,1,-0.4
 2026-27,16,Tarkowski,DEF,Everton,3,90,6.1,3.0,1,-0.2
 2026-27,17,Tarkowski,DEF,Everton,0,90,6.1,2.0,1,1.2
+2026-27,18,Tarkowski,DEF,Everton,8,90,6.1,4.0,1,1.2
 2026-27,1,Branthwaite,DEF,Everton,6,90,5.5,2.0,1,
 2026-27,2,Branthwaite,DEF,Everton,4,90,5.5,3.0,1,6.0
 2026-27,3,Branthwaite,DEF,Everton,3,90,5.5,2.0,1,5.0
@@ -46591,6 +46702,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Branthwaite,DEF,Everton,3,90,5.5,4.0,1,3.6
 2026-27,16,Branthwaite,DEF,Everton,3,90,5.5,3.0,1,3.6
 2026-27,17,Branthwaite,DEF,Everton,3,90,5.5,2.0,1,3.8
+2026-27,18,Branthwaite,DEF,Everton,6,90,5.5,4.0,1,3.6
 2026-27,6,Keane,DEF,Everton,1,90,4.8,3.0,1,0.0
 2026-27,9,Keane,DEF,Everton,1,8,4.7,3.0,1,0.2
 2026-27,10,Keane,DEF,Everton,1,1,4.7,2.0,1,0.4
@@ -46609,6 +46721,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,O'Brien,DEF,Everton,10,81,4.8,3.0,1,3.2
 2026-27,16,O'Brien,DEF,Everton,1,45,4.8,3.0,1,3.2
 2026-27,17,O'Brien,DEF,Everton,0,45,4.8,2.0,1,3.0
+2026-27,18,O'Brien,DEF,Everton,6,90,4.8,4.0,1,2.2
 2026-27,1,Mykolenko,DEF,Everton,6,90,4.5,2.0,1,
 2026-27,2,Mykolenko,DEF,Everton,4,90,4.5,3.0,1,6.0
 2026-27,3,Mykolenko,DEF,Everton,1,90,4.5,2.0,1,5.0
@@ -46625,6 +46738,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mykolenko,DEF,Everton,1,90,4.5,4.0,1,2.8
 2026-27,16,Mykolenko,DEF,Everton,1,83,4.5,3.0,1,1.4
 2026-27,17,Mykolenko,DEF,Everton,1,90,4.5,2.0,1,1.4
+2026-27,18,Mykolenko,DEF,Everton,6,90,4.4,4.0,1,1.0
 2026-27,1,Dewsbury-Hall,MID,Everton,11,90,6.5,2.0,1,
 2026-27,2,Dewsbury-Hall,MID,Everton,2,90,6.5,3.0,1,11.0
 2026-27,3,Dewsbury-Hall,MID,Everton,2,90,6.5,2.0,1,6.5
@@ -46642,6 +46756,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Dewsbury-Hall,MID,Everton,2,90,6.7,4.0,1,5.6
 2026-27,16,Dewsbury-Hall,MID,Everton,2,90,6.7,3.0,1,4.2
 2026-27,17,Dewsbury-Hall,MID,Everton,2,90,6.7,2.0,1,4.2
+2026-27,18,Dewsbury-Hall,MID,Everton,3,90,6.6,4.0,1,3.4
 2026-27,1,Ndiaye,MID,Man City,9,90,6.0,2.0,1,
 2026-27,2,Ndiaye,MID,Man City,4,90,6.0,3.0,1,9.0
 2026-27,3,Ndiaye,MID,Man City,3,86,6.0,2.0,1,6.5
@@ -46659,6 +46774,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ndiaye,MID,Man City,6,45,5.6,3.0,1,2.4
 2026-27,16,Ndiaye,MID,Man City,3,77,5.6,3.0,1,3.2
 2026-27,17,Ndiaye,MID,Man City,1,27,5.6,3.0,1,3.4
+2026-27,18,Ndiaye,MID,Man City,1,26,5.6,3.0,1,3.4
 2026-27,1,Grealish,MID,Everton,1,8,6.5,3.0,1,
 2026-27,3,Grealish,MID,Everton,1,24,6.5,2.0,1,0.5
 2026-27,4,Grealish,MID,Everton,1,25,6.5,3.0,1,0.67
@@ -46688,6 +46804,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Garner,MID,Everton,4,90,6.0,2.0,1,2.8
 2026-27,15,Garner,MID,Everton,4,90,6.0,4.0,1,3.0
 2026-27,16,Garner,MID,Everton,7,90,6.0,3.0,1,3.4
+2026-27,18,Garner,MID,Everton,3,90,6.0,4.0,1,3.6
 2026-27,2,Iroegbunam,MID,Hull City,1,4,5.0,3.0,1,0.0
 2026-27,4,Iroegbunam,MID,Hull City,0,21,5.0,4.0,1,0.33
 2026-27,5,Iroegbunam,MID,Hull City,1,45,5.0,3.0,1,0.25
@@ -46710,6 +46827,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,McNeil,MID,Crystal Palace,1,21,5.2,3.0,1,1.6
 2026-27,15,McNeil,MID,Crystal Palace,1,4,5.2,2.0,1,1.4
 2026-27,16,McNeil,MID,Crystal Palace,1,45,5.2,3.0,1,1.4
+2026-27,18,McNeil,MID,Crystal Palace,5,62,5.2,3.0,1,1.2
 2026-27,1,George,MID,Everton,3,83,5.5,2.0,1,
 2026-27,2,George,MID,Everton,2,61,5.5,3.0,1,3.0
 2026-27,3,George,MID,Everton,10,90,5.5,2.0,1,2.5
@@ -46727,6 +46845,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,George,MID,Everton,1,27,5.5,4.0,1,1.2
 2026-27,16,George,MID,Everton,2,90,5.5,3.0,1,1.0
 2026-27,17,George,MID,Everton,1,45,5.5,2.0,1,1.2
+2026-27,18,George,MID,Everton,3,90,5.4,4.0,1,1.2
 2026-27,1,Alcaraz,MID,Everton,1,1,5.0,2.0,1,
 2026-27,2,Alcaraz,MID,Everton,0,4,5.0,3.0,1,1.0
 2026-27,6,Alcaraz,MID,Everton,1,4,4.9,3.0,1,0.2
@@ -46736,6 +46855,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Alcaraz,MID,Everton,1,8,4.8,3.0,1,0.6
 2026-27,15,Alcaraz,MID,Everton,0,27,4.7,4.0,1,0.6
 2026-27,17,Alcaraz,MID,Everton,1,14,4.7,2.0,1,0.4
+2026-27,18,Alcaraz,MID,Everton,3,84,4.7,4.0,1,0.4
 2026-27,1,Armstrong,MID,Everton,8,90,5.0,2.0,1,
 2026-27,2,Armstrong,MID,Everton,2,86,5.0,3.0,1,8.0
 2026-27,3,Armstrong,MID,Everton,1,90,5.0,2.0,1,5.0
@@ -46753,6 +46873,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Armstrong,MID,Everton,1,27,5.0,4.0,1,1.4
 2026-27,16,Armstrong,MID,Everton,6,45,5.0,3.0,1,1.2
 2026-27,17,Armstrong,MID,Everton,2,90,5.0,2.0,1,2.0
+2026-27,18,Armstrong,MID,Everton,3,78,5.0,4.0,1,2.2
 2026-27,5,Dibling,MID,Everton,1,24,5.4,2.0,1,0.0
 2026-27,6,Dibling,MID,Everton,1,4,5.3,3.0,1,0.2
 2026-27,8,Dibling,MID,Everton,1,18,5.3,5.0,1,0.4
@@ -46776,6 +46897,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Röhl,MID,Everton,5,87,4.9,4.0,1,1.8
 2026-27,16,Röhl,MID,Everton,1,45,4.9,3.0,1,2.4
 2026-27,17,Röhl,MID,Everton,1,45,4.9,2.0,1,2.2
+2026-27,18,Röhl,MID,Everton,1,5,4.9,4.0,1,2.2
 2026-27,1,Hackney,MID,Everton,3,78,5.5,2.0,1,
 2026-27,2,Hackney,MID,Everton,1,28,5.5,3.0,1,3.0
 2026-27,3,Hackney,MID,Everton,4,15,5.5,2.0,1,2.0
@@ -46792,6 +46914,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hackney,MID,Everton,2,62,5.2,4.0,1,2.0
 2026-27,16,Hackney,MID,Everton,1,45,5.2,3.0,1,2.2
 2026-27,17,Hackney,MID,Everton,2,75,5.2,2.0,1,2.2
+2026-27,18,Hackney,MID,Everton,1,11,5.2,4.0,1,1.8
 2026-27,1,Beto,FWD,Everton,1,11,5.5,2.0,1,
 2026-27,2,Beto,FWD,Everton,1,20,5.5,3.0,1,1.0
 2026-27,1,Barry,FWD,Everton,8,78,5.5,2.0,1,
@@ -46811,6 +46934,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Barry,FWD,Everton,2,62,5.7,4.0,1,6.6
 2026-27,16,Barry,FWD,Everton,2,90,5.7,3.0,1,3.8
 2026-27,17,Barry,FWD,Everton,2,90,5.7,2.0,1,3.8
+2026-27,18,Barry,FWD,Everton,1,11,5.7,4.0,1,3.8
 2026-27,1,Leno,GK,Fulham,2,90,4.5,3.0,1,
 2026-27,2,Leno,GK,Fulham,3,90,4.5,3.0,1,2.0
 2026-27,3,Leno,GK,Fulham,1,90,4.5,2.0,1,2.5
@@ -46828,6 +46952,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Leno,GK,Fulham,1,90,4.5,3.0,1,2.0
 2026-27,16,Leno,GK,Fulham,7,90,4.5,4.0,1,1.6
 2026-27,17,Leno,GK,Fulham,1,90,4.5,4.0,1,2.6
+2026-27,18,Leno,GK,Fulham,2,90,4.5,4.0,1,2.4
 2026-27,2,Andersen,DEF,Fulham,1,90,5.0,3.0,1,0.0
 2026-27,3,Andersen,DEF,Fulham,1,90,5.0,2.0,1,0.5
 2026-27,5,Andersen,DEF,Fulham,1,10,5.0,2.0,1,0.5
@@ -46848,6 +46973,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Robinson,DEF,Fulham,1,90,4.4,3.0,1,3.0
 2026-27,15,Robinson,DEF,Fulham,1,90,4.3,3.0,1,2.4
 2026-27,16,Robinson,DEF,Fulham,-3,48,4.3,4.0,1,2.2
+2026-27,18,Robinson,DEF,Fulham,2,90,4.3,4.0,1,1.2
 2026-27,1,J.Cuenca,DEF,Fulham,3,90,4.5,3.0,1,
 2026-27,15,J.Cuenca,DEF,Fulham,0,66,4.4,3.0,1,0.0
 2026-27,4,Tete,DEF,Fulham,0,27,4.4,4.0,1,0.0
@@ -46862,6 +46988,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tete,DEF,Fulham,2,76,4.4,3.0,1,3.8
 2026-27,16,Tete,DEF,Fulham,1,90,4.4,4.0,1,4.0
 2026-27,17,Tete,DEF,Fulham,0,90,4.4,4.0,1,3.4
+2026-27,18,Tete,DEF,Fulham,1,65,4.4,4.0,1,2.8
 2026-27,1,Bassey,DEF,Fulham,0,90,4.5,3.0,1,
 2026-27,2,Bassey,DEF,Fulham,2,90,4.5,3.0,1,0.0
 2026-27,3,Bassey,DEF,Fulham,1,90,4.5,2.0,1,1.0
@@ -46878,6 +47005,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Bassey,DEF,Fulham,0,90,4.5,3.0,1,1.8
 2026-27,16,Bassey,DEF,Fulham,3,90,4.5,4.0,1,1.2
 2026-27,17,Bassey,DEF,Fulham,-1,90,4.5,4.0,1,1.6
+2026-27,18,Bassey,DEF,Fulham,7,90,4.5,4.0,1,0.8
 2026-27,1,Castagne,DEF,Fulham,6,90,4.5,3.0,1,
 2026-27,2,Castagne,DEF,Fulham,6,67,4.5,3.0,1,6.0
 2026-27,3,Castagne,DEF,Fulham,1,90,4.5,2.0,1,6.0
@@ -46892,6 +47020,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Castagne,DEF,Fulham,1,13,4.5,3.0,1,1.8
 2026-27,16,Castagne,DEF,Fulham,2,81,4.5,4.0,1,0.6
 2026-27,17,Castagne,DEF,Fulham,2,90,4.5,4.0,1,1.0
+2026-27,18,Castagne,DEF,Fulham,1,90,4.5,4.0,1,1.2
 2026-27,1,Diop,DEF,Ipswich Town,2,90,4.0,2.0,1,
 2026-27,2,Diop,DEF,Ipswich Town,2,90,4.0,3.0,1,2.0
 2026-27,3,Diop,DEF,Ipswich Town,3,90,4.0,4.0,1,2.0
@@ -46909,6 +47038,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Diop,DEF,Ipswich Town,-1,45,3.8,3.0,1,1.2
 2026-27,16,Diop,DEF,Ipswich Town,2,90,3.8,4.0,1,0.8
 2026-27,17,Diop,DEF,Ipswich Town,8,90,3.8,3.0,1,1.2
+2026-27,18,Diop,DEF,Ipswich Town,2,90,3.8,3.0,1,2.6
 2026-27,1,Wilson,MID,Leeds,3,65,6.5,3.0,1,
 2026-27,2,Wilson,MID,Leeds,1,45,6.5,3.0,1,3.0
 2026-27,3,Wilson,MID,Leeds,0,17,6.4,4.0,1,2.0
@@ -46924,6 +47054,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Wilson,MID,Leeds,3,77,6.1,4.0,1,1.4
 2026-27,16,Wilson,MID,Leeds,6,87,6.1,2.0,1,1.8
 2026-27,17,Wilson,MID,Leeds,2,73,6.1,3.0,1,2.2
+2026-27,18,Wilson,MID,Leeds,4,29,6.1,3.0,1,2.4
 2026-27,1,Iwobi,MID,Fulham,2,90,5.5,3.0,1,
 2026-27,2,Iwobi,MID,Fulham,2,90,5.5,3.0,1,2.0
 2026-27,3,Iwobi,MID,Fulham,2,82,5.5,2.0,1,2.0
@@ -46941,10 +47072,12 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Iwobi,MID,Fulham,2,76,5.4,3.0,1,1.6
 2026-27,16,Iwobi,MID,Fulham,3,67,5.4,4.0,1,1.6
 2026-27,17,Iwobi,MID,Fulham,2,76,5.4,4.0,1,2.0
+2026-27,18,Iwobi,MID,Fulham,2,82,5.4,4.0,1,2.0
 2026-27,2,Smith Rowe,MID,Fulham,1,14,5.5,3.0,1,0.0
 2026-27,3,Smith Rowe,MID,Fulham,1,11,5.5,2.0,1,0.5
 2026-27,4,Smith Rowe,MID,Fulham,1,13,5.4,4.0,1,0.67
 2026-27,6,Smith Rowe,MID,Fulham,0,3,5.3,2.0,1,0.6
+2026-27,18,Smith Rowe,MID,Fulham,1,7,5.2,4.0,1,0.0
 2026-27,1,Kevin,MID,Fulham,1,17,5.5,3.0,1,
 2026-27,2,Kevin,MID,Fulham,1,7,5.5,3.0,1,1.0
 2026-27,4,Kevin,MID,Fulham,1,18,5.4,4.0,1,0.67
@@ -46953,6 +47086,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Kevin,MID,Fulham,2,76,5.1,3.0,1,0.0
 2026-27,15,Kevin,MID,Fulham,2,76,5.1,3.0,1,0.4
 2026-27,16,Kevin,MID,Fulham,1,8,5.1,4.0,1,0.8
+2026-27,18,Kevin,MID,Fulham,1,24,5.1,4.0,1,1.0
 2026-27,1,Bobb,MID,Fulham,2,66,5.5,3.0,1,
 2026-27,2,Bobb,MID,Fulham,3,67,5.5,3.0,1,2.0
 2026-27,3,Bobb,MID,Fulham,2,78,5.5,2.0,1,2.5
@@ -46981,6 +47115,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Berge,MID,Fulham,2,90,4.8,3.0,1,2.8
 2026-27,16,Berge,MID,Fulham,2,90,4.8,4.0,1,2.4
 2026-27,17,Berge,MID,Fulham,4,90,4.8,4.0,1,2.0
+2026-27,18,Berge,MID,Fulham,2,90,4.8,4.0,1,2.4
 2026-27,7,Cairney,MID,Fulham,1,12,4.9,3.0,1,0.0
 2026-27,8,Cairney,MID,Fulham,1,9,4.9,2.0,1,0.2
 2026-27,9,Cairney,MID,Fulham,0,15,4.9,3.0,1,0.4
@@ -46991,6 +47126,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Cairney,MID,Fulham,1,23,4.9,3.0,1,0.8
 2026-27,16,Cairney,MID,Fulham,1,45,4.9,4.0,1,1.0
 2026-27,17,Cairney,MID,Fulham,1,45,4.9,4.0,1,1.0
+2026-27,18,Cairney,MID,Fulham,2,78,4.9,4.0,1,1.0
 2026-27,1,Lukić,MID,Ipswich Town,5,90,5.0,2.0,1,
 2026-27,2,Lukić,MID,Ipswich Town,1,72,5.0,3.0,1,5.0
 2026-27,3,Lukić,MID,Ipswich Town,2,90,5.0,4.0,1,3.0
@@ -47003,6 +47139,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Lukić,MID,Ipswich Town,1,74,4.9,4.0,1,1.8
 2026-27,15,Lukić,MID,Ipswich Town,1,45,4.9,3.0,1,2.0
 2026-27,17,Lukić,MID,Ipswich Town,3,90,4.9,3.0,1,1.4
+2026-27,18,Lukić,MID,Ipswich Town,2,73,4.9,3.0,1,1.4
 2026-27,1,King,MID,Fulham,7,90,5.5,3.0,1,
 2026-27,2,King,MID,Fulham,2,90,5.5,3.0,1,7.0
 2026-27,3,King,MID,Fulham,10,90,5.5,2.0,1,4.5
@@ -47043,6 +47180,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Muniz,FWD,Fulham,2,90,5.3,3.0,1,6.8
 2026-27,16,Muniz,FWD,Fulham,2,67,5.3,4.0,1,5.8
 2026-27,17,Muniz,FWD,Fulham,1,90,5.3,4.0,1,4.6
+2026-27,18,Muniz,FWD,Fulham,2,90,5.3,4.0,1,3.6
 2026-27,1,Egan,DEF,Hull City,8,90,4.0,2.0,1,
 2026-27,2,Egan,DEF,Hull City,9,90,4.0,2.0,1,8.0
 2026-27,3,Egan,DEF,Hull City,6,90,4.0,3.0,1,8.5
@@ -47058,6 +47196,8 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Egan,DEF,Hull City,7,90,3.9,3.0,1,2.0
 2026-27,16,Egan,DEF,Hull City,0,82,3.9,5.0,1,3.0
 2026-27,17,Egan,DEF,Hull City,8,90,3.9,4.0,1,3.0
+2026-27,18,Egan,DEF,Hull City,1,68,3.9,3.0,1,4.6
+2026-27,18,Hughes,DEF,Hull City,0,45,3.9,3.0,1,0.0
 2026-27,1,Ajayi,DEF,Hull City,14,63,4.0,2.0,1,
 2026-27,2,Ajayi,DEF,Hull City,6,90,4.0,2.0,1,14.0
 2026-27,3,Ajayi,DEF,Hull City,5,90,4.1,3.0,1,10.0
@@ -47075,6 +47215,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ajayi,DEF,Hull City,9,90,4.2,3.0,1,5.4
 2026-27,16,Ajayi,DEF,Hull City,1,90,4.2,5.0,1,6.0
 2026-27,17,Ajayi,DEF,Hull City,4,90,4.2,4.0,1,5.0
+2026-27,18,Ajayi,DEF,Hull City,-1,90,4.2,3.0,1,5.2
 2026-27,1,Coyle,DEF,Hull City,6,69,4.0,2.0,1,
 2026-27,2,Coyle,DEF,Hull City,0,45,4.0,2.0,1,6.0
 2026-27,3,Coyle,DEF,Hull City,6,63,4.0,3.0,1,3.0
@@ -47107,10 +47248,12 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Giles,DEF,Hull City,1,45,4.0,2.0,1,1.0
 2026-27,14,Giles,DEF,Hull City,6,88,4.0,3.0,1,0.8
 2026-27,15,Giles,DEF,Hull City,10,67,4.0,3.0,1,1.8
+2026-27,18,Giles,DEF,Hull City,0,90,4.0,3.0,1,3.4
 2026-27,1,McNair,DEF,Hull City,1,26,4.0,2.0,1,
 2026-27,14,McNair,DEF,Hull City,1,1,3.9,3.0,1,0.0
 2026-27,16,McNair,DEF,Hull City,1,7,3.9,5.0,1,0.2
 2026-27,17,McNair,DEF,Hull City,1,36,3.9,4.0,1,0.4
+2026-27,18,McNair,DEF,Hull City,0,90,3.9,3.0,1,0.6
 2026-27,1,Belloumi,MID,Hull City,3,90,5.0,2.0,1,
 2026-27,2,Belloumi,MID,Hull City,6,82,5.0,2.0,1,3.0
 2026-27,3,Belloumi,MID,Hull City,5,81,5.0,3.0,1,4.5
@@ -47127,6 +47270,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Belloumi,MID,Hull City,1,22,5.1,3.0,1,3.8
 2026-27,16,Belloumi,MID,Hull City,2,90,5.1,5.0,1,4.0
 2026-27,17,Belloumi,MID,Hull City,2,86,5.0,4.0,1,3.0
+2026-27,18,Belloumi,MID,Hull City,1,57,5.0,3.0,1,2.8
 2026-27,1,Millar,MID,Hull City,0,19,5.0,2.0,1,
 2026-27,2,Millar,MID,Hull City,6,31,5.0,2.0,1,0.0
 2026-27,1,Crooks,MID,Hull City,2,90,4.5,2.0,1,
@@ -47142,6 +47286,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Crooks,MID,Hull City,5,77,4.3,3.0,1,1.8
 2026-27,16,Crooks,MID,Hull City,2,73,4.3,5.0,1,2.8
 2026-27,17,Crooks,MID,Hull City,2,71,4.3,4.0,1,2.6
+2026-27,18,Crooks,MID,Hull City,3,90,4.3,3.0,1,2.8
 2026-27,1,Slater,MID,Hull City,6,90,4.5,2.0,1,
 2026-27,2,Slater,MID,Hull City,2,90,4.5,2.0,1,6.0
 2026-27,3,Slater,MID,Hull City,3,90,4.5,3.0,1,4.0
@@ -47159,6 +47304,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Slater,MID,Hull City,3,90,4.5,3.0,1,4.6
 2026-27,16,Slater,MID,Hull City,2,90,4.5,5.0,1,4.8
 2026-27,17,Slater,MID,Hull City,1,86,4.5,4.0,1,4.6
+2026-27,18,Slater,MID,Hull City,2,90,4.5,3.0,1,2.2
 2026-27,1,McBurnie,FWD,Hull City,5,90,5.5,2.0,1,
 2026-27,2,McBurnie,FWD,Hull City,1,90,5.5,2.0,1,5.0
 2026-27,3,McBurnie,FWD,Hull City,2,90,5.5,3.0,1,3.0
@@ -47186,6 +47332,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Walton,GK,Ipswich Town,0,90,4.4,3.0,1,2.4
 2026-27,16,Walton,GK,Ipswich Town,0,90,4.4,4.0,1,2.0
 2026-27,17,Walton,GK,Ipswich Town,7,90,4.4,3.0,1,1.4
+2026-27,18,Walton,GK,Ipswich Town,3,90,4.4,3.0,1,2.2
 2026-27,14,Kipré,DEF,Ipswich Town,1,2,3.8,4.0,1,0.0
 2026-27,15,Kipré,DEF,Ipswich Town,0,45,3.8,3.0,1,0.2
 2026-27,1,O'Shea,DEF,Ipswich Town,4,90,4.0,2.0,1,
@@ -47205,6 +47352,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,O'Shea,DEF,Ipswich Town,-1,90,3.9,3.0,1,2.6
 2026-27,16,O'Shea,DEF,Ipswich Town,2,90,3.9,4.0,1,2.2
 2026-27,17,O'Shea,DEF,Ipswich Town,6,90,3.9,3.0,1,2.0
+2026-27,18,O'Shea,DEF,Ipswich Town,0,90,3.9,3.0,1,2.6
 2026-27,1,Davis,DEF,Ipswich Town,2,90,4.0,2.0,1,
 2026-27,2,Davis,DEF,Ipswich Town,6,90,4.0,3.0,1,2.0
 2026-27,3,Davis,DEF,Ipswich Town,1,90,4.0,4.0,1,4.0
@@ -47222,6 +47370,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Davis,DEF,Ipswich Town,1,90,4.0,3.0,1,2.2
 2026-27,16,Davis,DEF,Ipswich Town,1,19,3.9,4.0,1,2.6
 2026-27,17,Davis,DEF,Ipswich Town,5,86,3.9,3.0,1,2.6
+2026-27,18,Davis,DEF,Ipswich Town,0,90,3.9,3.0,1,1.8
 2026-27,1,Greaves,DEF,Ipswich Town,2,90,4.0,2.0,1,
 2026-27,2,Greaves,DEF,Ipswich Town,-1,90,4.0,3.0,1,2.0
 2026-27,3,Greaves,DEF,Ipswich Town,1,90,4.0,4.0,1,0.5
@@ -47238,6 +47387,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,2,Núñez,MID,Ipswich Town,2,61,5.0,3.0,1,4.0
 2026-27,15,Núñez,MID,Ipswich Town,1,2,4.7,3.0,1,0.0
 2026-27,16,Núñez,MID,Ipswich Town,1,10,4.7,4.0,1,0.2
+2026-27,18,Núñez,MID,Ipswich Town,0,19,4.7,3.0,1,0.4
 2026-27,7,Matusiwa,MID,Ipswich Town,1,19,4.9,5.0,1,0.0
 2026-27,8,Matusiwa,MID,Ipswich Town,1,5,4.9,2.0,1,0.2
 2026-27,9,Matusiwa,MID,Ipswich Town,4,20,4.9,3.0,1,0.4
@@ -47246,6 +47396,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Matusiwa,MID,Ipswich Town,1,45,4.9,3.0,1,0.4
 2026-27,16,Matusiwa,MID,Ipswich Town,2,90,4.9,4.0,1,0.6
 2026-27,17,Matusiwa,MID,Ipswich Town,3,90,4.9,3.0,1,1.0
+2026-27,18,Matusiwa,MID,Ipswich Town,2,90,4.9,3.0,1,1.6
 2026-27,1,Clarke,MID,Ipswich Town,7,19,5.5,2.0,1,
 2026-27,3,Clarke,MID,Ipswich Town,1,24,5.5,4.0,1,3.5
 2026-27,4,Clarke,MID,Ipswich Town,1,62,5.4,2.0,1,2.67
@@ -47262,6 +47413,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Clarke,MID,Ipswich Town,1,17,5.2,3.0,1,3.0
 2026-27,16,Clarke,MID,Ipswich Town,1,28,5.2,4.0,1,1.6
 2026-27,17,Clarke,MID,Ipswich Town,3,77,5.2,3.0,1,1.6
+2026-27,18,Clarke,MID,Ipswich Town,2,70,5.1,3.0,1,1.8
 2026-27,1,Fatawu,MID,Ipswich Town,2,65,5.5,2.0,1,
 2026-27,2,Fatawu,MID,Ipswich Town,4,82,5.5,3.0,1,2.0
 2026-27,3,Fatawu,MID,Ipswich Town,2,78,5.5,4.0,1,3.0
@@ -47278,6 +47430,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Fatawu,MID,Ipswich Town,2,90,5.4,3.0,1,1.4
 2026-27,16,Fatawu,MID,Ipswich Town,2,70,5.3,4.0,1,1.6
 2026-27,17,Fatawu,MID,Ipswich Town,3,65,5.3,3.0,1,1.8
+2026-27,18,Fatawu,MID,Ipswich Town,0,34,5.3,3.0,1,2.0
 2026-27,1,Emersonn,FWD,Ipswich Town,9,65,5.5,2.0,1,
 2026-27,2,Emersonn,FWD,Ipswich Town,1,45,5.5,3.0,1,9.0
 2026-27,3,Emersonn,FWD,Ipswich Town,2,65,5.5,4.0,1,5.0
@@ -47293,6 +47446,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Emersonn,FWD,Ipswich Town,2,70,5.4,2.0,1,2.0
 2026-27,14,Emersonn,FWD,Ipswich Town,2,74,5.4,4.0,1,2.2
 2026-27,15,Emersonn,FWD,Ipswich Town,1,45,5.3,3.0,1,2.2
+2026-27,18,Emersonn,FWD,Ipswich Town,1,34,5.3,3.0,1,1.0
 2026-27,4,Philogene,MID,Ipswich Town,1,28,5.4,2.0,1,0.0
 2026-27,5,Philogene,MID,Ipswich Town,1,24,5.4,3.0,1,0.25
 2026-27,6,Philogene,MID,Ipswich Town,2,62,5.4,2.0,1,0.4
@@ -47302,6 +47456,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Philogene,MID,Ipswich Town,1,16,5.4,3.0,1,1.0
 2026-27,13,Philogene,MID,Ipswich Town,1,57,5.4,2.0,1,1.2
 2026-27,17,Philogene,MID,Ipswich Town,1,12,5.3,3.0,1,0.4
+2026-27,18,Philogene,MID,Ipswich Town,1,19,5.3,3.0,1,0.4
 2026-27,1,Akpom,FWD,Ipswich Town,1,24,5.0,2.0,1,
 2026-27,2,Akpom,FWD,Ipswich Town,5,45,5.0,3.0,1,1.0
 2026-27,5,Akpom,FWD,Ipswich Town,1,9,5.0,3.0,1,1.5
@@ -47313,6 +47468,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Akpom,FWD,Ipswich Town,1,5,5.0,2.0,1,0.6
 2026-27,16,Akpom,FWD,Ipswich Town,1,27,4.9,4.0,1,0.2
 2026-27,17,Akpom,FWD,Ipswich Town,1,23,4.9,3.0,1,0.4
+2026-27,18,Akpom,FWD,Ipswich Town,1,55,4.9,3.0,1,0.6
 2026-27,1,Walle Egeli,FWD,Ipswich Town,1,10,4.5,2.0,1,
 2026-27,6,Walle Egeli,FWD,Ipswich Town,1,9,4.5,2.0,1,0.2
 2026-27,1,McAteer,MID,Ipswich Town,1,24,4.5,2.0,1,
@@ -47325,6 +47481,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,6,Bijol,DEF,Leeds,1,4,5.0,5.0,1,2.4
 2026-27,8,Bijol,DEF,Leeds,8,90,5.0,3.0,1,0.4
 2026-27,14,Bijol,DEF,Leeds,1,1,4.9,2.0,1,0.0
+2026-27,18,Bijol,DEF,Leeds,1,11,4.8,3.0,1,0.2
 2026-27,3,Struijk,DEF,Brighton,1,1,5.0,3.0,1,0.0
 2026-27,4,Struijk,DEF,Brighton,1,12,5.0,2.0,1,0.33
 2026-27,5,Struijk,DEF,Brighton,5,85,4.9,4.0,1,0.5
@@ -47335,11 +47492,13 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Struijk,DEF,Brighton,3,90,4.9,3.0,1,2.4
 2026-27,16,Struijk,DEF,Brighton,6,90,4.9,2.0,1,3.0
 2026-27,17,Struijk,DEF,Brighton,6,90,4.9,2.0,1,4.2
+2026-27,18,Struijk,DEF,Brighton,2,90,4.9,3.0,1,5.4
 2026-27,1,Rodon,DEF,Leeds,6,90,4.5,3.0,1,
 2026-27,2,Rodon,DEF,Leeds,1,33,4.5,3.0,1,6.0
 2026-27,10,Rodon,DEF,Leeds,1,1,4.2,3.0,1,0.0
 2026-27,11,Rodon,DEF,Leeds,1,4,4.2,4.0,1,0.2
 2026-27,13,Rodon,DEF,Leeds,1,90,4.2,5.0,1,0.4
+2026-27,18,Rodon,DEF,Leeds,6,90,4.2,3.0,1,0.2
 2026-27,1,Bogle,DEF,Leeds,6,90,4.5,3.0,1,
 2026-27,2,Bogle,DEF,Leeds,2,67,4.5,3.0,1,6.0
 2026-27,3,Bogle,DEF,Leeds,14,60,4.5,4.0,1,4.0
@@ -47356,6 +47515,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Bogle,DEF,Leeds,6,90,4.9,4.0,1,3.6
 2026-27,16,Bogle,DEF,Leeds,7,90,4.9,2.0,1,3.4
 2026-27,17,Bogle,DEF,Leeds,3,90,4.9,3.0,1,4.0
+2026-27,18,Bogle,DEF,Leeds,6,90,4.9,3.0,1,3.6
 2026-27,3,Gudmundsson,DEF,Leeds,2,90,4.5,4.0,1,0.0
 2026-27,4,Gudmundsson,DEF,Leeds,6,72,4.5,3.0,1,0.67
 2026-27,5,Gudmundsson,DEF,Leeds,6,90,4.5,2.0,1,2.0
@@ -47369,6 +47529,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Gudmundsson,DEF,Leeds,2,90,4.5,2.0,1,3.0
 2026-27,15,Gudmundsson,DEF,Leeds,8,90,4.5,4.0,1,3.0
 2026-27,16,Gudmundsson,DEF,Leeds,6,61,4.5,2.0,1,4.4
+2026-27,18,Gudmundsson,DEF,Leeds,1,23,4.5,3.0,1,3.2
 2026-27,1,Justin,DEF,Leeds,10,90,4.5,3.0,1,
 2026-27,2,Justin,DEF,Leeds,2,90,4.5,3.0,1,10.0
 2026-27,3,Justin,DEF,Leeds,4,90,4.5,4.0,1,6.0
@@ -47386,6 +47547,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Justin,DEF,Leeds,6,90,4.6,4.0,1,4.0
 2026-27,16,Justin,DEF,Leeds,6,61,4.6,2.0,1,3.4
 2026-27,17,Justin,DEF,Leeds,1,90,4.6,3.0,1,3.8
+2026-27,18,Justin,DEF,Leeds,12,66,4.6,3.0,1,2.8
 2026-27,1,Muharemović,DEF,Leeds,6,90,5.0,3.0,1,
 2026-27,2,Muharemović,DEF,Leeds,4,90,5.0,3.0,1,6.0
 2026-27,3,Muharemović,DEF,Leeds,4,90,5.0,4.0,1,5.0
@@ -47403,6 +47565,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Muharemović,DEF,Leeds,8,90,5.3,4.0,1,5.0
 2026-27,16,Muharemović,DEF,Leeds,6,90,5.4,2.0,1,4.6
 2026-27,17,Muharemović,DEF,Leeds,1,90,5.5,3.0,1,5.4
+2026-27,18,Muharemović,DEF,Leeds,6,90,5.5,3.0,1,4.0
 2026-27,1,Stach,MID,Leeds,13,90,6.0,3.0,1,
 2026-27,2,Stach,MID,Leeds,4,90,6.0,3.0,1,13.0
 2026-27,3,Stach,MID,Leeds,2,90,6.0,4.0,1,8.5
@@ -47417,6 +47580,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Stach,MID,Leeds,1,45,6.0,5.0,1,0.8
 2026-27,14,Stach,MID,Leeds,1,26,6.0,2.0,1,0.8
 2026-27,16,Stach,MID,Leeds,1,28,5.9,2.0,1,0.8
+2026-27,18,Stach,MID,Leeds,14,29,5.9,3.0,1,0.6
 2026-27,1,Okafor,MID,Leeds,1,24,6.0,3.0,1,
 2026-27,2,Okafor,MID,Leeds,2,68,6.0,3.0,1,1.0
 2026-27,3,Okafor,MID,Leeds,3,61,5.9,4.0,1,1.5
@@ -47431,6 +47595,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Okafor,MID,Leeds,2,69,5.8,5.0,1,4.8
 2026-27,14,Okafor,MID,Leeds,1,45,5.8,2.0,1,5.0
 2026-27,17,Okafor,MID,Leeds,0,28,5.6,3.0,1,1.2
+2026-27,18,Okafor,MID,Leeds,3,60,5.6,3.0,1,0.6
 2026-27,1,Aaronson,MID,Leeds,3,81,5.5,3.0,1,
 2026-27,2,Aaronson,MID,Leeds,1,45,5.5,3.0,1,3.0
 2026-27,3,Aaronson,MID,Leeds,1,28,5.5,4.0,1,2.0
@@ -47459,6 +47624,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Ampadu,MID,Leeds,2,90,5.3,2.0,1,4.6
 2026-27,15,Ampadu,MID,Leeds,5,90,5.3,4.0,1,4.4
 2026-27,16,Ampadu,MID,Leeds,2,90,5.3,2.0,1,4.8
+2026-27,18,Ampadu,MID,Leeds,3,90,5.3,3.0,1,2.6
 2026-27,1,Longstaff,MID,Leeds,1,8,5.0,3.0,1,
 2026-27,4,Longstaff,MID,Leeds,1,2,4.9,3.0,1,0.33
 2026-27,7,Longstaff,MID,Leeds,1,9,4.8,2.0,1,0.2
@@ -47472,6 +47638,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Longstaff,MID,Leeds,2,90,4.8,4.0,1,5.2
 2026-27,16,Longstaff,MID,Leeds,2,90,4.8,2.0,1,5.2
 2026-27,17,Longstaff,MID,Leeds,2,90,4.8,3.0,1,5.4
+2026-27,18,Longstaff,MID,Leeds,11,90,4.8,3.0,1,2.0
 2026-27,5,Gelhardt,MID,Hull City,1,7,5.0,3.0,1,0.0
 2026-27,6,Gelhardt,MID,Hull City,8,64,5.0,3.0,1,0.2
 2026-27,7,Gelhardt,MID,Hull City,1,22,5.0,2.0,1,1.8
@@ -47480,6 +47647,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,10,Gelhardt,MID,Hull City,1,30,5.0,5.0,1,2.4
 2026-27,16,Gelhardt,MID,Hull City,1,7,5.0,5.0,1,0.0
 2026-27,17,Gelhardt,MID,Hull City,1,3,5.0,4.0,1,0.2
+2026-27,18,Gelhardt,MID,Hull City,2,76,5.0,3.0,1,0.4
 2026-27,2,James,MID,Leeds,1,22,5.0,3.0,1,0.0
 2026-27,4,James,MID,Leeds,1,7,5.0,3.0,1,0.33
 2026-27,5,James,MID,Leeds,1,23,4.9,2.0,1,0.5
@@ -47506,6 +47674,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tanaka,MID,Leeds,3,79,4.9,4.0,1,2.6
 2026-27,16,Tanaka,MID,Leeds,3,61,4.9,2.0,1,2.2
 2026-27,17,Tanaka,MID,Leeds,2,90,4.9,3.0,1,2.4
+2026-27,18,Tanaka,MID,Leeds,3,60,4.9,3.0,1,2.2
 2026-27,1,Calvert-Lewin,FWD,Leeds,1,90,6.0,3.0,1,
 2026-27,2,Calvert-Lewin,FWD,Leeds,8,90,6.0,3.0,1,1.0
 2026-27,3,Calvert-Lewin,FWD,Leeds,1,72,6.0,4.0,1,4.5
@@ -47523,6 +47692,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Calvert-Lewin,FWD,Leeds,2,90,6.3,4.0,1,6.6
 2026-27,16,Calvert-Lewin,FWD,Leeds,11,90,6.4,2.0,1,6.6
 2026-27,17,Calvert-Lewin,FWD,Leeds,2,90,6.5,3.0,1,7.0
+2026-27,18,Calvert-Lewin,FWD,Leeds,6,66,6.5,3.0,1,6.0
 2026-27,2,Nmecha,FWD,Leeds,4,21,5.5,3.0,1,0.0
 2026-27,3,Nmecha,FWD,Leeds,1,17,5.5,4.0,1,2.0
 2026-27,4,Nmecha,FWD,Leeds,1,12,5.4,3.0,1,1.67
@@ -47538,6 +47708,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Nmecha,FWD,Leeds,1,12,5.2,4.0,1,1.6
 2026-27,16,Nmecha,FWD,Leeds,1,2,5.2,2.0,1,1.4
 2026-27,17,Nmecha,FWD,Leeds,1,16,5.2,3.0,1,1.6
+2026-27,18,Nmecha,FWD,Leeds,1,23,5.2,3.0,1,1.6
 2026-27,1,A.Becker,GK,Liverpool,2,90,5.5,3.0,1,
 2026-27,2,A.Becker,GK,Liverpool,0,90,5.5,2.0,1,2.0
 2026-27,3,A.Becker,GK,Liverpool,8,90,5.5,2.0,1,1.0
@@ -47555,6 +47726,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,A.Becker,GK,Liverpool,6,90,5.5,3.0,1,3.8
 2026-27,16,A.Becker,GK,Liverpool,3,90,5.5,3.0,1,4.2
 2026-27,17,A.Becker,GK,Liverpool,2,90,5.5,3.0,1,3.4
+2026-27,18,A.Becker,GK,Liverpool,3,90,5.5,3.0,1,3.2
 2026-27,1,Virgil,DEF,Liverpool,2,90,6.5,3.0,1,
 2026-27,2,Virgil,DEF,Liverpool,1,90,6.5,2.0,1,2.0
 2026-27,3,Virgil,DEF,Liverpool,6,90,6.5,2.0,1,1.5
@@ -47580,6 +47752,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Frimpong,DEF,Liverpool,0,10,5.1,3.0,1,0.4
 2026-27,16,Frimpong,DEF,Liverpool,1,12,5.1,3.0,1,0.4
 2026-27,17,Frimpong,DEF,Liverpool,2,70,5.1,3.0,1,0.4
+2026-27,18,Frimpong,DEF,Liverpool,0,45,5.1,3.0,1,0.8
 2026-27,1,Kerkez,DEF,Liverpool,0,90,5.5,3.0,1,
 2026-27,2,Kerkez,DEF,Liverpool,1,70,5.5,2.0,1,0.0
 2026-27,3,Kerkez,DEF,Liverpool,5,90,5.5,2.0,1,0.5
@@ -47605,6 +47778,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gomez,DEF,Liverpool,5,79,4.9,3.0,1,0.6
 2026-27,16,Gomez,DEF,Liverpool,1,2,4.9,3.0,1,1.4
 2026-27,17,Gomez,DEF,Liverpool,4,90,4.9,3.0,1,1.4
+2026-27,18,Gomez,DEF,Liverpool,1,21,4.9,3.0,1,2.2
 2026-27,1,Jacquet,DEF,Liverpool,1,69,5.0,3.0,1,
 2026-27,2,Jacquet,DEF,Liverpool,3,76,5.0,2.0,1,1.0
 2026-27,3,Jacquet,DEF,Liverpool,5,90,5.0,2.0,1,2.0
@@ -47622,12 +47796,15 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Jacquet,DEF,Liverpool,8,90,5.2,3.0,1,3.8
 2026-27,16,Jacquet,DEF,Liverpool,3,90,5.2,3.0,1,4.6
 2026-27,17,Jacquet,DEF,Liverpool,2,90,5.3,3.0,1,4.0
+2026-27,18,Jacquet,DEF,Liverpool,1,90,5.3,3.0,1,3.6
+2026-27,18,Leoni,DEF,Liverpool,1,1,3.9,3.0,1,0.0
 2026-27,2,Tsimikas,DEF,Liverpool,1,19,5.0,2.0,1,0.0
 2026-27,4,Tsimikas,DEF,Liverpool,1,45,4.9,2.0,1,0.33
 2026-27,8,Tsimikas,DEF,Liverpool,1,2,4.9,4.0,1,0.2
 2026-27,9,Tsimikas,DEF,Liverpool,1,9,4.9,4.0,1,0.4
 2026-27,13,Tsimikas,DEF,Liverpool,2,62,4.8,2.0,1,0.4
 2026-27,17,Tsimikas,DEF,Liverpool,1,7,4.8,3.0,1,0.4
+2026-27,18,Tsimikas,DEF,Liverpool,1,68,4.8,3.0,1,0.6
 2026-27,1,Wirtz,MID,Liverpool,2,62,7.5,3.0,1,
 2026-27,2,Wirtz,MID,Liverpool,4,90,7.5,2.0,1,2.0
 2026-27,3,Wirtz,MID,Liverpool,3,90,7.5,2.0,1,3.0
@@ -47645,6 +47822,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Wirtz,MID,Liverpool,3,90,8.0,3.0,1,9.2
 2026-27,16,Wirtz,MID,Liverpool,6,90,8.1,3.0,1,7.2
 2026-27,17,Wirtz,MID,Liverpool,1,19,8.1,3.0,1,5.6
+2026-27,18,Wirtz,MID,Liverpool,16,90,8.1,3.0,1,4.4
 2026-27,1,Gakpo,MID,Liverpool,12,90,7.0,3.0,1,
 2026-27,2,Gakpo,MID,Liverpool,5,70,7.0,2.0,1,12.0
 2026-27,3,Gakpo,MID,Liverpool,11,90,7.1,2.0,1,8.5
@@ -47670,6 +47848,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Szoboszlai,MID,Liverpool,3,90,6.9,3.0,1,6.0
 2026-27,16,Szoboszlai,MID,Liverpool,2,77,6.9,3.0,1,5.2
 2026-27,17,Szoboszlai,MID,Liverpool,10,90,6.9,3.0,1,3.8
+2026-27,18,Szoboszlai,MID,Liverpool,11,90,6.9,3.0,1,3.8
 2026-27,1,Ngumoha,MID,Liverpool,2,62,6.0,3.0,1,
 2026-27,2,Ngumoha,MID,Liverpool,1,19,6.0,2.0,1,2.0
 2026-27,4,Ngumoha,MID,Liverpool,1,18,5.8,2.0,1,1.0
@@ -47685,8 +47864,10 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ngumoha,MID,Liverpool,1,27,5.7,3.0,1,3.6
 2026-27,16,Ngumoha,MID,Liverpool,1,2,5.7,3.0,1,3.6
 2026-27,17,Ngumoha,MID,Liverpool,2,81,5.7,3.0,1,1.2
+2026-27,18,Ngumoha,MID,Liverpool,4,45,5.7,3.0,1,1.4
 2026-27,6,Chiesa,MID,Liverpool,1,2,5.3,4.0,1,0.0
 2026-27,17,Chiesa,MID,Liverpool,1,8,5.3,3.0,1,0.0
+2026-27,18,Chiesa,MID,Liverpool,6,21,5.3,3.0,1,0.2
 2026-27,1,Gravenberch,MID,Liverpool,5,77,6.0,3.0,1,
 2026-27,2,Gravenberch,MID,Liverpool,1,19,6.0,2.0,1,5.0
 2026-27,3,Gravenberch,MID,Liverpool,1,26,6.0,2.0,1,3.0
@@ -47710,6 +47891,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Mac Allister,MID,Liverpool,1,63,5.4,4.0,1,3.8
 2026-27,16,Mac Allister,MID,Liverpool,4,90,5.4,3.0,1,2.0
 2026-27,17,Mac Allister,MID,Liverpool,9,90,5.4,3.0,1,2.2
+2026-27,18,Mac Allister,MID,Liverpool,6,90,5.4,3.0,1,3.6
 2026-27,2,Nyoni,MID,Liverpool,1,13,5.0,2.0,1,0.0
 2026-27,3,Nyoni,MID,Liverpool,1,6,5.0,2.0,1,0.5
 2026-27,5,Nyoni,MID,Liverpool,1,19,4.9,3.0,1,0.5
@@ -47725,6 +47907,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Nyoni,MID,Liverpool,5,90,4.8,3.0,1,0.8
 2026-27,16,Nyoni,MID,Liverpool,4,90,4.8,3.0,1,1.6
 2026-27,17,Nyoni,MID,Liverpool,4,90,4.8,3.0,1,2.2
+2026-27,18,Nyoni,MID,Liverpool,9,90,4.8,3.0,1,3.0
 2026-27,1,Munoz,MID,Liverpool,4,27,6.5,3.0,1,
 2026-27,2,Munoz,MID,Liverpool,6,90,6.5,2.0,1,4.0
 2026-27,3,Munoz,MID,Liverpool,3,63,6.5,2.0,1,5.0
@@ -47759,6 +47942,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Isak,FWD,Liverpool,2,79,9.4,3.0,1,3.8
 2026-27,16,Isak,FWD,Liverpool,2,76,9.3,3.0,1,2.6
 2026-27,17,Isak,FWD,Liverpool,2,90,9.2,3.0,1,2.0
+2026-27,18,Isak,FWD,Liverpool,2,84,9.1,3.0,1,2.0
 2026-27,1,Koumas,MID,Liverpool,1,12,5.0,3.0,1,
 2026-27,3,Koumas,MID,Liverpool,1,1,5.0,2.0,1,0.5
 2026-27,5,Koumas,MID,Liverpool,1,9,5.0,3.0,1,0.5
@@ -47773,6 +47957,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Koumas,MID,Liverpool,1,26,4.9,4.0,1,1.0
 2026-27,15,Koumas,MID,Liverpool,1,10,4.9,3.0,1,1.0
 2026-27,17,Koumas,MID,Liverpool,1,2,4.9,3.0,1,0.8
+2026-27,18,Koumas,MID,Liverpool,6,5,4.8,3.0,1,0.8
 2026-27,1,Donnarumma,GK,Man City,3,90,5.5,3.0,1,
 2026-27,2,Donnarumma,GK,Man City,0,90,5.5,2.0,1,3.0
 2026-27,3,Donnarumma,GK,Man City,7,90,5.5,2.0,1,1.5
@@ -47807,6 +47992,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Trafford,GK,Leeds,11,90,5.2,4.0,1,4.4
 2026-27,16,Trafford,GK,Leeds,6,90,5.2,2.0,1,4.6
 2026-27,17,Trafford,GK,Leeds,2,90,5.2,3.0,1,5.4
+2026-27,18,Trafford,GK,Leeds,6,90,5.2,3.0,1,4.4
 2026-27,1,O'Reilly,DEF,Man City,2,62,6.5,3.0,1,
 2026-27,2,O'Reilly,DEF,Man City,2,88,6.5,2.0,1,2.0
 2026-27,4,O'Reilly,DEF,Man City,1,8,6.4,3.0,1,1.33
@@ -47821,6 +48007,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,O'Reilly,DEF,Man City,11,76,6.2,4.0,1,1.2
 2026-27,16,O'Reilly,DEF,Man City,1,12,6.2,3.0,1,3.0
 2026-27,17,O'Reilly,DEF,Man City,1,26,6.1,3.0,1,2.8
+2026-27,18,O'Reilly,DEF,Man City,6,90,6.1,3.0,1,2.8
 2026-27,1,Guéhi,DEF,Man City,10,90,6.0,3.0,1,
 2026-27,2,Guéhi,DEF,Man City,2,90,6.0,2.0,1,10.0
 2026-27,3,Guéhi,DEF,Man City,8,90,6.0,2.0,1,6.0
@@ -47837,6 +48024,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Guéhi,DEF,Man City,1,90,5.9,3.0,1,3.0
 2026-27,16,Guéhi,DEF,Man City,2,90,5.9,3.0,1,3.2
 2026-27,17,Guéhi,DEF,Man City,2,90,5.8,3.0,1,3.2
+2026-27,18,Guéhi,DEF,Man City,10,90,5.8,3.0,1,3.2
 2026-27,1,Matheus N.,DEF,Man City,1,33,6.0,3.0,1,
 2026-27,4,Matheus N.,DEF,Man City,9,90,5.9,3.0,1,0.33
 2026-27,5,Matheus N.,DEF,Man City,1,90,5.9,2.0,1,2.5
@@ -47848,6 +48036,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Matheus N.,DEF,Man City,9,90,5.9,3.0,1,0.8
 2026-27,14,Matheus N.,DEF,Man City,2,90,5.9,4.0,1,2.6
 2026-27,16,Matheus N.,DEF,Man City,1,7,5.9,3.0,1,2.4
+2026-27,18,Matheus N.,DEF,Man City,6,63,5.9,3.0,1,2.4
 2026-27,1,Rúben,DEF,Man City,2,90,5.5,3.0,1,
 2026-27,2,Rúben,DEF,Man City,2,90,5.5,2.0,1,2.0
 2026-27,3,Rúben,DEF,Man City,6,90,5.5,2.0,1,2.0
@@ -47863,6 +48052,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Rúben,DEF,Man City,0,90,5.5,3.0,1,1.4
 2026-27,16,Rúben,DEF,Man City,5,82,5.5,3.0,1,1.2
 2026-27,17,Rúben,DEF,Man City,2,90,5.4,3.0,1,1.8
+2026-27,18,Rúben,DEF,Man City,7,90,5.4,3.0,1,2.2
 2026-27,1,Gvardiol,DEF,Man City,9,90,5.5,3.0,1,
 2026-27,2,Gvardiol,DEF,Man City,5,74,5.5,2.0,1,9.0
 2026-27,3,Gvardiol,DEF,Man City,8,90,5.6,2.0,1,7.0
@@ -47893,6 +48083,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Khusanov,DEF,Man City,1,90,5.3,3.0,1,2.8
 2026-27,16,Khusanov,DEF,Man City,2,90,5.3,3.0,1,2.8
 2026-27,17,Khusanov,DEF,Man City,2,90,5.3,3.0,1,2.8
+2026-27,18,Khusanov,DEF,Man City,1,26,5.3,3.0,1,2.6
 2026-27,1,Lewis,DEF,Man City,1,56,4.5,3.0,1,
 2026-27,8,Lewis,DEF,Man City,1,45,4.3,3.0,1,0.0
 2026-27,2,Vitor Reis,DEF,Man City,1,1,4.5,2.0,1,0.0
@@ -47908,6 +48099,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Semenyo,MID,Man City,1,45,8.1,3.0,1,0.8
 2026-27,16,Semenyo,MID,Man City,1,12,8.1,3.0,1,1.0
 2026-27,17,Semenyo,MID,Man City,2,62,8.1,3.0,1,1.2
+2026-27,18,Semenyo,MID,Man City,3,90,8.1,3.0,1,1.6
 2026-27,1,Foden,MID,Man City,1,81,7.0,3.0,1,
 2026-27,2,Foden,MID,Man City,9,90,7.0,2.0,1,1.0
 2026-27,3,Foden,MID,Man City,1,24,7.0,2.0,1,5.0
@@ -47934,6 +48126,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Cherki,MID,Man City,1,8,7.5,3.0,1,2.2
 2026-27,16,Cherki,MID,Man City,3,83,7.5,3.0,1,0.6
 2026-27,17,Cherki,MID,Man City,0,9,7.4,3.0,1,1.0
+2026-27,18,Cherki,MID,Man City,3,63,7.4,3.0,1,1.0
 2026-27,5,Doku,MID,Man City,1,15,7.4,2.0,1,0.0
 2026-27,6,Doku,MID,Man City,12,34,7.4,4.0,1,0.2
 2026-27,7,Doku,MID,Man City,6,76,7.4,2.0,1,2.6
@@ -47947,6 +48140,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Doku,MID,Man City,5,90,7.4,3.0,1,2.6
 2026-27,16,Doku,MID,Man City,3,90,7.4,3.0,1,3.2
 2026-27,17,Doku,MID,Man City,8,80,7.4,3.0,1,3.4
+2026-27,18,Doku,MID,Man City,2,63,7.4,3.0,1,4.6
 2026-27,2,Marmoush,FWD,Spurs,2,90,7.0,3.0,1,0.0
 2026-27,3,Marmoush,FWD,Spurs,2,83,7.0,3.0,1,1.0
 2026-27,4,Marmoush,FWD,Spurs,2,76,7.0,3.0,1,1.33
@@ -47962,6 +48156,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Marmoush,FWD,Spurs,1,1,7.0,4.0,1,2.4
 2026-27,15,Marmoush,FWD,Spurs,1,10,7.0,3.0,1,2.2
 2026-27,16,Marmoush,FWD,Spurs,1,19,7.0,4.0,1,2.0
+2026-27,18,Marmoush,FWD,Spurs,7,72,7.0,4.0,1,1.6
 2026-27,3,Sávio,MID,Spurs,3,60,6.5,3.0,1,0.0
 2026-27,4,Sávio,MID,Spurs,3,90,6.5,3.0,1,1.0
 2026-27,5,Sávio,MID,Spurs,2,90,6.5,3.0,1,1.5
@@ -47980,6 +48175,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,N.Gonzalez,MID,Newcastle,5,90,5.5,2.0,1,1.0
 2026-27,16,N.Gonzalez,MID,Newcastle,1,75,5.5,4.0,1,1.4
 2026-27,17,N.Gonzalez,MID,Newcastle,4,72,5.5,4.0,1,1.6
+2026-27,18,N.Gonzalez,MID,Newcastle,4,90,5.5,2.0,1,2.4
 2026-27,1,Kovačić,MID,Man City,1,27,5.5,3.0,1,
 2026-27,2,Kovačić,MID,Man City,1,15,5.5,2.0,1,1.0
 2026-27,7,Kovačić,MID,Man City,5,49,5.3,2.0,1,0.2
@@ -48003,6 +48199,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Haaland,FWD,Man City,6,90,15.8,3.0,1,5.4
 2026-27,16,Haaland,FWD,Man City,13,90,15.8,3.0,1,6.2
 2026-27,17,Haaland,FWD,Man City,12,90,15.9,3.0,1,8.4
+2026-27,18,Haaland,FWD,Man City,2,90,15.9,3.0,1,9.0
 2026-27,1,Lammens,GK,Man Utd,1,90,5.0,3.0,1,
 2026-27,2,Lammens,GK,Man Utd,2,90,5.0,2.0,1,1.0
 2026-27,3,Lammens,GK,Man Utd,2,90,5.0,3.0,1,1.5
@@ -48020,6 +48217,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Lammens,GK,Man Utd,1,90,4.7,2.0,1,1.6
 2026-27,16,Lammens,GK,Man Utd,2,90,4.7,5.0,1,1.6
 2026-27,17,Lammens,GK,Man Utd,7,90,4.7,2.0,1,1.6
+2026-27,18,Lammens,GK,Man Utd,6,90,4.7,2.0,1,3.0
 2026-27,1,Dorgu,MID,Man Utd,0,45,6.0,3.0,1,
 2026-27,2,Dorgu,MID,Man Utd,1,10,6.0,2.0,1,0.0
 2026-27,3,Dorgu,MID,Man Utd,1,20,5.9,3.0,1,0.5
@@ -48033,6 +48231,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Dorgu,MID,Man Utd,1,27,5.7,2.0,1,3.2
 2026-27,16,Dorgu,MID,Man Utd,1,45,5.7,5.0,1,1.2
 2026-27,17,Dorgu,MID,Man Utd,5,68,5.7,2.0,1,1.0
+2026-27,18,Dorgu,MID,Man Utd,2,90,5.7,2.0,1,1.6
 2026-27,11,De Ligt,DEF,Man Utd,2,90,4.9,4.0,1,0.0
 2026-27,13,De Ligt,DEF,Man Utd,3,80,4.9,3.0,1,0.4
 2026-27,14,De Ligt,DEF,Man Utd,2,86,4.9,2.0,1,1.0
@@ -48053,6 +48252,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Dalot,DEF,Man Utd,1,86,4.7,2.0,1,1.2
 2026-27,16,Dalot,DEF,Man Utd,3,90,4.6,5.0,1,1.4
 2026-27,17,Dalot,DEF,Man Utd,1,21,4.6,2.0,1,2.0
+2026-27,18,Dalot,DEF,Man Utd,1,4,4.6,2.0,1,2.2
 2026-27,1,Maguire,DEF,Man Utd,1,90,5.0,3.0,1,
 2026-27,2,Maguire,DEF,Man Utd,4,90,5.0,2.0,1,1.0
 2026-27,3,Maguire,DEF,Man Utd,2,90,5.0,3.0,1,2.5
@@ -48069,6 +48269,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Maguire,DEF,Man Utd,1,90,4.5,2.0,1,0.8
 2026-27,16,Maguire,DEF,Man Utd,4,90,4.5,5.0,1,1.0
 2026-27,17,Maguire,DEF,Man Utd,5,90,4.5,2.0,1,1.2
+2026-27,18,Maguire,DEF,Man Utd,10,90,4.5,2.0,1,2.4
 2026-27,2,Martinez,DEF,Man Utd,1,90,5.0,2.0,1,0.0
 2026-27,3,Martinez,DEF,Man Utd,3,90,5.0,3.0,1,0.5
 2026-27,4,Martinez,DEF,Man Utd,2,90,5.0,4.0,1,1.33
@@ -48109,6 +48310,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Mazraoui,DEF,Man Utd,1,14,4.3,2.0,1,0.6
 2026-27,16,Mazraoui,DEF,Man Utd,0,88,4.3,5.0,1,0.2
 2026-27,17,Mazraoui,DEF,Man Utd,8,77,4.3,2.0,1,0.2
+2026-27,18,Mazraoui,DEF,Man Utd,6,90,4.3,2.0,1,1.8
 2026-27,1,Shaw,DEF,Man Utd,1,90,4.5,3.0,1,
 2026-27,2,Shaw,DEF,Man Utd,2,72,4.5,2.0,1,1.0
 2026-27,3,Shaw,DEF,Man Utd,4,90,4.5,3.0,1,1.5
@@ -48120,6 +48322,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Shaw,DEF,Man Utd,1,90,4.2,2.0,1,1.6
 2026-27,16,Shaw,DEF,Man Utd,1,90,4.2,5.0,1,1.8
 2026-27,17,Shaw,DEF,Man Utd,6,90,4.2,2.0,1,2.0
+2026-27,18,Shaw,DEF,Man Utd,7,90,4.2,2.0,1,3.2
 2026-27,1,B.Fernandes,MID,Man Utd,2,90,12.0,3.0,1,
 2026-27,2,B.Fernandes,MID,Man Utd,23,90,12.0,2.0,1,2.0
 2026-27,3,B.Fernandes,MID,Man Utd,2,90,12.0,3.0,1,12.5
@@ -48136,6 +48339,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,B.Fernandes,MID,Man Utd,3,90,11.6,2.0,1,6.6
 2026-27,16,B.Fernandes,MID,Man Utd,15,90,11.7,5.0,1,5.2
 2026-27,17,B.Fernandes,MID,Man Utd,6,90,11.7,2.0,1,7.8
+2026-27,18,B.Fernandes,MID,Man Utd,8,90,11.7,2.0,1,8.2
 2026-27,1,Mbeumo,MID,Man Utd,2,90,8.0,3.0,1,
 2026-27,2,Mbeumo,MID,Man Utd,11,90,8.0,2.0,1,2.0
 2026-27,3,Mbeumo,MID,Man Utd,8,90,8.0,3.0,1,6.5
@@ -48153,6 +48357,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mbeumo,MID,Man Utd,6,90,7.6,2.0,1,2.0
 2026-27,16,Mbeumo,MID,Man Utd,2,78,7.6,5.0,1,2.8
 2026-27,17,Mbeumo,MID,Man Utd,3,78,7.5,2.0,1,3.0
+2026-27,18,Mbeumo,MID,Man Utd,5,65,7.5,2.0,1,3.4
 2026-27,1,Cunha,MID,Man Utd,2,79,8.0,3.0,1,
 2026-27,2,Cunha,MID,Man Utd,9,79,8.0,2.0,1,2.0
 2026-27,3,Cunha,MID,Man Utd,3,69,8.0,3.0,1,5.5
@@ -48177,6 +48382,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Rashford,MID,Man Utd,4,45,6.8,2.0,1,0.0
 2026-27,16,Rashford,MID,Man Utd,4,90,6.8,5.0,1,0.8
 2026-27,17,Rashford,MID,Man Utd,11,87,6.8,2.0,1,1.6
+2026-27,18,Rashford,MID,Man Utd,14,90,6.8,2.0,1,3.8
 2026-27,5,Mount,MID,Man Utd,1,10,5.4,2.0,1,0.0
 2026-27,7,Mount,MID,Man Utd,1,16,5.4,4.0,1,0.2
 2026-27,8,Mount,MID,Man Utd,2,90,5.4,3.0,1,0.4
@@ -48196,6 +48402,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Amad,MID,Man Utd,1,45,5.7,3.0,1,1.6
 2026-27,13,Amad,MID,Man Utd,2,60,5.7,3.0,1,1.4
 2026-27,15,Amad,MID,Man Utd,1,3,5.7,2.0,1,1.0
+2026-27,18,Amad,MID,Man Utd,0,24,5.6,2.0,1,0.6
 2026-27,1,Mainoo,MID,Man Utd,1,23,5.5,3.0,1,
 2026-27,2,Mainoo,MID,Man Utd,4,79,5.5,2.0,1,1.0
 2026-27,3,Mainoo,MID,Man Utd,9,83,5.5,3.0,1,2.5
@@ -48210,6 +48417,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mainoo,MID,Man Utd,1,27,5.5,2.0,1,3.0
 2026-27,16,Mainoo,MID,Man Utd,2,78,5.5,5.0,1,2.4
 2026-27,17,Mainoo,MID,Man Utd,5,90,5.5,2.0,1,2.0
+2026-27,18,Mainoo,MID,Man Utd,5,90,5.5,2.0,1,2.6
 2026-27,1,Lacey,MID,Man Utd,1,10,5.0,3.0,1,
 2026-27,8,Lacey,MID,Man Utd,1,12,4.9,3.0,1,0.0
 2026-27,10,Lacey,MID,Man Utd,1,24,4.9,3.0,1,0.2
@@ -48217,6 +48425,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Lacey,MID,Man Utd,1,18,4.9,2.0,1,0.4
 2026-27,16,Lacey,MID,Man Utd,1,12,4.9,5.0,1,0.4
 2026-27,17,Lacey,MID,Man Utd,1,2,4.9,2.0,1,0.6
+2026-27,18,Fletcher,MID,Man Utd,1,1,4.3,2.0,1,0.0
 2026-27,1,Šeško,FWD,Man Utd,1,23,7.0,3.0,1,
 2026-27,2,Šeško,FWD,Man Utd,1,10,7.0,2.0,1,1.0
 2026-27,3,Šeško,FWD,Man Utd,5,20,7.0,3.0,1,1.0
@@ -48234,6 +48443,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Zirkzee,FWD,Man Utd,1,45,5.3,2.0,1,2.4
 2026-27,16,Zirkzee,FWD,Man Utd,1,1,5.3,5.0,1,1.6
 2026-27,17,Zirkzee,FWD,Man Utd,1,2,5.3,2.0,1,1.6
+2026-27,18,Zirkzee,FWD,Man Utd,1,1,5.3,2.0,1,1.4
 2026-27,1,Thiaw,DEF,Newcastle,3,90,5.0,4.0,1,
 2026-27,2,Thiaw,DEF,Newcastle,6,90,5.0,3.0,1,3.0
 2026-27,3,Thiaw,DEF,Newcastle,-1,90,5.0,3.0,1,4.5
@@ -48250,6 +48460,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Thiaw,DEF,Newcastle,8,90,4.9,2.0,1,4.8
 2026-27,16,Thiaw,DEF,Newcastle,2,90,4.9,4.0,1,6.0
 2026-27,17,Thiaw,DEF,Newcastle,1,71,4.9,4.0,1,5.0
+2026-27,18,Thiaw,DEF,Newcastle,5,90,4.9,2.0,1,3.6
 2026-27,1,Schär,DEF,Newcastle,1,1,5.0,4.0,1,
 2026-27,5,Schär,DEF,Newcastle,1,24,4.9,3.0,1,0.25
 2026-27,8,Schär,DEF,Newcastle,7,90,4.9,2.0,1,0.2
@@ -48266,6 +48477,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,11,Botman,DEF,Newcastle,1,1,5.0,4.0,1,2.2
 2026-27,15,Botman,DEF,Newcastle,1,2,5.0,2.0,1,0.2
 2026-27,16,Botman,DEF,Newcastle,1,31,5.0,4.0,1,0.4
+2026-27,18,Botman,DEF,Newcastle,1,1,5.0,2.0,1,0.4
 2026-27,6,Burn,DEF,Newcastle,1,1,4.8,2.0,1,0.0
 2026-27,7,Burn,DEF,Newcastle,1,1,4.8,3.0,1,0.2
 2026-27,8,Burn,DEF,Newcastle,6,90,4.8,2.0,1,0.4
@@ -48278,6 +48490,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Burn,DEF,Newcastle,7,87,4.8,2.0,1,3.4
 2026-27,16,Burn,DEF,Newcastle,3,58,4.8,4.0,1,4.0
 2026-27,17,Burn,DEF,Newcastle,3,90,4.8,4.0,1,4.2
+2026-27,18,Burn,DEF,Newcastle,0,90,4.8,2.0,1,3.6
 2026-27,1,Hall,DEF,Newcastle,3,90,5.0,4.0,1,
 2026-27,2,Hall,DEF,Newcastle,11,90,5.0,3.0,1,3.0
 2026-27,3,Hall,DEF,Newcastle,4,89,5.1,3.0,1,7.0
@@ -48295,6 +48508,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hall,DEF,Newcastle,9,90,5.2,2.0,1,4.0
 2026-27,16,Hall,DEF,Newcastle,7,90,5.2,4.0,1,5.0
 2026-27,17,Hall,DEF,Newcastle,1,90,5.2,4.0,1,6.2
+2026-27,18,Hall,DEF,Newcastle,3,90,5.2,2.0,1,4.4
 2026-27,3,Livramento,DEF,Newcastle,1,1,4.9,3.0,1,0.0
 2026-27,4,Livramento,DEF,Newcastle,3,32,4.9,4.0,1,0.33
 2026-27,11,Livramento,DEF,Newcastle,1,45,4.8,4.0,1,0.0
@@ -48315,6 +48529,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Bruno G.,MID,Arsenal,2,80,6.7,3.0,1,2.6
 2026-27,15,Bruno G.,MID,Arsenal,9,89,6.7,3.0,1,2.4
 2026-27,16,Bruno G.,MID,Arsenal,2,82,6.7,2.0,1,3.6
+2026-27,18,Bruno G.,MID,Arsenal,4,90,6.7,2.0,1,3.0
 2026-27,1,Barnes,MID,Newcastle,2,90,6.0,4.0,1,
 2026-27,2,Barnes,MID,Newcastle,3,90,6.0,3.0,1,2.0
 2026-27,3,Barnes,MID,Newcastle,12,90,6.0,3.0,1,2.5
@@ -48332,6 +48547,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Barnes,MID,Newcastle,3,75,6.4,2.0,1,7.0
 2026-27,16,Barnes,MID,Newcastle,18,90,6.5,4.0,1,7.2
 2026-27,17,Barnes,MID,Newcastle,2,84,6.6,4.0,1,9.4
+2026-27,18,Barnes,MID,Newcastle,15,90,6.7,2.0,1,8.0
 2026-27,1,Elanga,MID,Newcastle,9,75,6.0,4.0,1,
 2026-27,2,Elanga,MID,Newcastle,8,81,6.0,3.0,1,9.0
 2026-27,3,Elanga,MID,Newcastle,1,76,6.1,3.0,1,8.5
@@ -48344,6 +48560,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Elanga,MID,Newcastle,2,79,6.0,2.0,1,2.6
 2026-27,16,Elanga,MID,Newcastle,1,7,6.0,4.0,1,2.4
 2026-27,17,Elanga,MID,Newcastle,1,17,5.9,4.0,1,2.4
+2026-27,18,Elanga,MID,Newcastle,1,28,5.9,2.0,1,2.2
 2026-27,1,Tonali,MID,Spurs,2,90,5.5,4.0,1,
 2026-27,2,Tonali,MID,Spurs,2,74,5.5,3.0,1,2.0
 2026-27,3,Tonali,MID,Spurs,5,90,5.4,3.0,1,2.0
@@ -48371,6 +48588,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,J.Ramsey,MID,Newcastle,3,87,4.8,2.0,1,1.8
 2026-27,16,J.Ramsey,MID,Newcastle,6,90,4.8,4.0,1,2.4
 2026-27,17,J.Ramsey,MID,Newcastle,2,90,4.8,4.0,1,3.4
+2026-27,18,J.Ramsey,MID,Newcastle,5,61,4.8,2.0,1,3.0
 2026-27,1,J.Murphy,MID,Newcastle,0,14,6.0,4.0,1,
 2026-27,2,J.Murphy,MID,Newcastle,1,8,6.0,3.0,1,0.0
 2026-27,3,J.Murphy,MID,Newcastle,1,13,5.9,3.0,1,0.5
@@ -48387,6 +48605,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,J.Murphy,MID,Newcastle,11,90,5.9,2.0,1,2.8
 2026-27,16,J.Murphy,MID,Newcastle,5,82,5.9,4.0,1,3.0
 2026-27,17,J.Murphy,MID,Newcastle,9,72,5.9,4.0,1,3.8
+2026-27,18,J.Murphy,MID,Newcastle,2,61,5.9,2.0,1,5.4
 2026-27,6,Joelinton,MID,Newcastle,0,31,5.4,2.0,1,0.0
 2026-27,7,Joelinton,MID,Newcastle,1,89,5.4,3.0,1,0.0
 2026-27,8,Joelinton,MID,Newcastle,3,84,5.4,2.0,1,0.2
@@ -48395,6 +48614,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Joelinton,MID,Newcastle,6,60,5.4,2.0,1,0.2
 2026-27,16,Joelinton,MID,Newcastle,5,58,5.4,4.0,1,1.4
 2026-27,17,Joelinton,MID,Newcastle,2,72,5.4,4.0,1,2.4
+2026-27,18,Joelinton,MID,Newcastle,0,28,5.4,2.0,1,2.8
 2026-27,1,L.Miley,MID,Newcastle,3,75,5.5,4.0,1,
 2026-27,2,L.Miley,MID,Newcastle,3,90,5.5,3.0,1,3.0
 2026-27,3,L.Miley,MID,Newcastle,2,62,5.5,3.0,1,3.0
@@ -48410,6 +48630,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,L.Miley,MID,Newcastle,2,90,5.5,2.0,1,2.2
 2026-27,16,L.Miley,MID,Newcastle,4,90,5.5,4.0,1,2.4
 2026-27,17,L.Miley,MID,Newcastle,4,90,5.5,4.0,1,2.8
+2026-27,18,L.Miley,MID,Newcastle,2,90,5.5,2.0,1,2.8
 2026-27,1,Willock,MID,Newcastle,6,34,5.0,4.0,1,
 2026-27,2,Willock,MID,Newcastle,3,70,5.0,3.0,1,6.0
 2026-27,3,Willock,MID,Newcastle,2,62,5.0,3.0,1,4.5
@@ -48426,6 +48647,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Willock,MID,Newcastle,2,62,5.0,2.0,1,3.4
 2026-27,16,Willock,MID,Newcastle,1,31,5.0,4.0,1,3.2
 2026-27,17,Willock,MID,Newcastle,1,17,5.0,4.0,1,2.4
+2026-27,18,Willock,MID,Newcastle,2,61,5.0,2.0,1,1.4
 2026-27,2,Touré,MID,Newcastle,1,1,6.0,3.0,1,0.0
 2026-27,4,Touré,MID,Newcastle,6,33,5.8,4.0,1,0.33
 2026-27,5,Touré,MID,Newcastle,1,16,5.8,3.0,1,1.75
@@ -48470,6 +48692,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Osula,FWD,Newcastle,2,79,5.8,2.0,1,2.4
 2026-27,15,Osula,FWD,Newcastle,1,14,5.8,2.0,1,2.4
 2026-27,17,Osula,FWD,Newcastle,1,5,5.8,4.0,1,1.2
+2026-27,18,Osula,FWD,Newcastle,1,9,5.8,2.0,1,1.0
 2026-27,1,Sels,GK,Nott'm Forest,2,90,5.0,3.0,1,
 2026-27,2,Sels,GK,Nott'm Forest,1,90,5.0,4.0,1,2.0
 2026-27,3,Sels,GK,Nott'm Forest,6,90,5.0,3.0,1,1.5
@@ -48487,6 +48710,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Sels,GK,Nott'm Forest,1,90,4.9,3.0,1,2.8
 2026-27,16,Sels,GK,Nott'm Forest,2,90,4.9,3.0,1,2.6
 2026-27,17,Sels,GK,Nott'm Forest,1,90,4.9,3.0,1,2.6
+2026-27,18,Sels,GK,Nott'm Forest,2,90,4.9,3.0,1,2.6
 2026-27,1,N.Williams,DEF,Nott'm Forest,2,90,5.0,3.0,1,
 2026-27,2,N.Williams,DEF,Nott'm Forest,6,90,5.0,4.0,1,2.0
 2026-27,3,N.Williams,DEF,Nott'm Forest,7,90,5.0,3.0,1,4.0
@@ -48504,6 +48728,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,N.Williams,DEF,Nott'm Forest,1,90,4.8,3.0,1,2.4
 2026-27,16,N.Williams,DEF,Nott'm Forest,1,6,4.8,3.0,1,2.2
 2026-27,17,N.Williams,DEF,Nott'm Forest,0,45,4.8,3.0,1,2.2
+2026-27,18,N.Williams,DEF,Nott'm Forest,4,90,4.7,3.0,1,2.0
 2026-27,1,Milenković,DEF,Nott'm Forest,2,90,5.5,3.0,1,
 2026-27,2,Milenković,DEF,Nott'm Forest,3,90,5.5,4.0,1,2.0
 2026-27,3,Milenković,DEF,Nott'm Forest,7,90,5.5,3.0,1,2.5
@@ -48514,6 +48739,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Milenković,DEF,Nott'm Forest,1,90,5.4,3.0,1,0.6
 2026-27,16,Milenković,DEF,Nott'm Forest,5,90,5.4,3.0,1,0.4
 2026-27,17,Milenković,DEF,Nott'm Forest,1,24,5.4,3.0,1,1.2
+2026-27,18,Milenković,DEF,Nott'm Forest,2,90,5.4,3.0,1,1.2
 2026-27,1,Murillo,DEF,Nott'm Forest,4,90,5.5,3.0,1,
 2026-27,2,Murillo,DEF,Nott'm Forest,1,90,5.5,4.0,1,4.0
 2026-27,3,Murillo,DEF,Nott'm Forest,8,89,5.5,3.0,1,2.5
@@ -48530,6 +48756,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Murillo,DEF,Nott'm Forest,11,90,5.5,4.0,1,2.8
 2026-27,15,Murillo,DEF,Nott'm Forest,0,90,5.5,3.0,1,4.4
 2026-27,17,Murillo,DEF,Nott'm Forest,1,90,5.5,3.0,1,3.6
+2026-27,18,Murillo,DEF,Nott'm Forest,1,90,5.5,3.0,1,3.2
 2026-27,1,Aina,DEF,Nott'm Forest,5,73,4.5,3.0,1,
 2026-27,2,Aina,DEF,Nott'm Forest,0,85,4.5,4.0,1,5.0
 2026-27,3,Aina,DEF,Nott'm Forest,1,58,4.5,3.0,1,2.5
@@ -48537,6 +48764,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,6,Aina,DEF,Nott'm Forest,0,82,4.4,2.0,1,1.6
 2026-27,9,Aina,DEF,Nott'm Forest,1,45,4.3,4.0,1,0.4
 2026-27,11,Aina,DEF,Nott'm Forest,1,8,4.2,3.0,1,0.2
+2026-27,18,Aina,DEF,Nott'm Forest,1,9,4.0,3.0,1,0.0
 2026-27,1,Jair Cunha,DEF,Nott'm Forest,1,90,4.5,3.0,1,
 2026-27,2,Jair Cunha,DEF,Nott'm Forest,1,90,4.5,4.0,1,1.0
 2026-27,3,Jair Cunha,DEF,Nott'm Forest,8,90,4.5,3.0,1,1.0
@@ -48552,6 +48780,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Jair Cunha,DEF,Nott'm Forest,1,90,4.4,3.0,1,4.2
 2026-27,16,Jair Cunha,DEF,Nott'm Forest,2,90,4.4,3.0,1,2.6
 2026-27,17,Jair Cunha,DEF,Nott'm Forest,1,65,4.4,3.0,1,2.8
+2026-27,18,Jair Cunha,DEF,Nott'm Forest,1,90,4.4,3.0,1,2.8
 2026-27,1,Netz,DEF,Nott'm Forest,1,16,4.5,3.0,1,
 2026-27,2,Netz,DEF,Nott'm Forest,1,4,4.5,4.0,1,1.0
 2026-27,5,Netz,DEF,Nott'm Forest,1,7,4.4,2.0,1,0.5
@@ -48561,6 +48790,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Netz,DEF,Nott'm Forest,1,21,4.4,4.0,1,0.2
 2026-27,16,Netz,DEF,Nott'm Forest,2,83,4.4,3.0,1,0.4
 2026-27,17,Netz,DEF,Nott'm Forest,1,90,4.4,3.0,1,0.6
+2026-27,18,Netz,DEF,Nott'm Forest,1,80,4.4,3.0,1,0.8
 2026-27,1,Gibbs-White,MID,Nott'm Forest,2,90,8.0,3.0,1,
 2026-27,2,Gibbs-White,MID,Nott'm Forest,13,90,8.0,4.0,1,2.0
 2026-27,3,Gibbs-White,MID,Nott'm Forest,3,90,7.9,3.0,1,7.5
@@ -48577,6 +48807,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gibbs-White,MID,Nott'm Forest,2,90,8.0,3.0,1,6.2
 2026-27,16,Gibbs-White,MID,Nott'm Forest,2,90,8.0,3.0,1,5.6
 2026-27,17,Gibbs-White,MID,Nott'm Forest,2,90,8.0,3.0,1,5.6
+2026-27,18,Gibbs-White,MID,Nott'm Forest,9,90,7.9,3.0,1,3.4
 2026-27,1,Anderson,MID,Man City,2,62,6.5,3.0,1,
 2026-27,2,Anderson,MID,Man City,3,81,6.4,2.0,1,2.0
 2026-27,3,Anderson,MID,Man City,3,90,6.4,2.0,1,2.5
@@ -48594,6 +48825,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Anderson,MID,Man City,8,90,6.2,3.0,1,3.6
 2026-27,16,Anderson,MID,Man City,5,82,6.2,3.0,1,4.8
 2026-27,17,Anderson,MID,Man City,4,90,6.2,3.0,1,3.8
+2026-27,18,Anderson,MID,Man City,3,90,6.2,3.0,1,4.2
 2026-27,2,Hudson-Odoi,MID,Nott'm Forest,1,1,6.0,4.0,1,0.0
 2026-27,6,Hudson-Odoi,MID,Nott'm Forest,1,18,5.8,2.0,1,0.2
 2026-27,7,Hudson-Odoi,MID,Nott'm Forest,1,5,5.8,4.0,1,0.4
@@ -48617,6 +48849,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ndoye,MID,Nott'm Forest,13,69,5.4,3.0,1,0.6
 2026-27,16,Ndoye,MID,Nott'm Forest,7,76,5.4,3.0,1,3.2
 2026-27,17,Ndoye,MID,Nott'm Forest,2,65,5.4,3.0,1,4.4
+2026-27,18,Ndoye,MID,Nott'm Forest,1,16,5.4,3.0,1,4.6
 2026-27,1,McAtee,MID,Nott'm Forest,3,73,5.5,3.0,1,
 2026-27,2,McAtee,MID,Nott'm Forest,2,90,5.5,4.0,1,3.0
 2026-27,3,McAtee,MID,Nott'm Forest,2,90,5.5,3.0,1,2.5
@@ -48630,6 +48863,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,11,McAtee,MID,Nott'm Forest,4,71,5.5,3.0,1,3.0
 2026-27,12,McAtee,MID,Nott'm Forest,4,90,5.5,3.0,1,3.0
 2026-27,17,McAtee,MID,Nott'm Forest,1,24,5.5,3.0,1,0.8
+2026-27,18,McAtee,MID,Nott'm Forest,2,80,5.5,3.0,1,0.2
 2026-27,2,Dominguez,MID,Nott'm Forest,1,1,5.0,4.0,1,0.0
 2026-27,7,Dominguez,MID,Nott'm Forest,3,73,4.8,4.0,1,0.2
 2026-27,1,I.Sangaré,MID,Nott'm Forest,2,90,5.0,3.0,1,
@@ -48644,6 +48878,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,I.Sangaré,MID,Nott'm Forest,0,28,4.6,3.0,1,0.6
 2026-27,16,I.Sangaré,MID,Nott'm Forest,9,90,4.6,3.0,1,0.4
 2026-27,17,I.Sangaré,MID,Nott'm Forest,2,90,4.6,3.0,1,2.2
+2026-27,18,I.Sangaré,MID,Nott'm Forest,2,70,4.6,3.0,1,2.6
 2026-27,9,Yates,MID,Nott'm Forest,1,45,4.4,4.0,1,0.0
 2026-27,10,Yates,MID,Nott'm Forest,2,78,4.4,4.0,1,0.2
 2026-27,11,Yates,MID,Nott'm Forest,1,45,4.4,3.0,1,0.6
@@ -48652,6 +48887,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Yates,MID,Nott'm Forest,1,56,4.3,4.0,1,3.0
 2026-27,15,Yates,MID,Nott'm Forest,2,61,4.3,3.0,1,3.0
 2026-27,16,Yates,MID,Nott'm Forest,1,12,4.3,3.0,1,3.0
+2026-27,18,Yates,MID,Nott'm Forest,1,9,4.3,3.0,1,2.8
 2026-27,1,Wood,FWD,Nott'm Forest,1,28,6.0,3.0,1,
 2026-27,3,Wood,FWD,Nott'm Forest,1,16,5.9,3.0,1,0.5
 2026-27,4,Wood,FWD,Nott'm Forest,1,1,5.9,3.0,1,0.67
@@ -48677,6 +48913,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Igor Jesus,FWD,Nott'm Forest,2,78,5.6,4.0,1,1.8
 2026-27,16,Igor Jesus,FWD,Nott'm Forest,1,22,5.6,3.0,1,2.2
 2026-27,17,Igor Jesus,FWD,Nott'm Forest,1,25,5.6,3.0,1,2.2
+2026-27,18,Igor Jesus,FWD,Nott'm Forest,2,73,5.6,3.0,1,1.2
 2026-27,1,Awoniyi,FWD,Coventry City,1,20,5.5,5.0,1,
 2026-27,2,Awoniyi,FWD,Coventry City,2,90,5.5,3.0,1,1.0
 2026-27,3,Awoniyi,FWD,Coventry City,2,70,5.5,5.0,1,1.5
@@ -48708,11 +48945,13 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Kinsky,GK,Spurs,0,90,4.5,3.0,1,4.2
 2026-27,16,Kinsky,GK,Spurs,2,90,4.5,4.0,1,3.8
 2026-27,17,Kinsky,GK,Spurs,10,90,4.5,3.0,1,2.8
+2026-27,18,Kinsky,GK,Spurs,3,90,4.5,4.0,1,3.6
 2026-27,1,Senesi,DEF,Spurs,3,90,6.0,4.0,1,
 2026-27,6,Senesi,DEF,Spurs,2,88,5.8,3.0,1,0.6
 2026-27,11,Senesi,DEF,Spurs,8,90,5.7,2.0,1,0.4
 2026-27,13,Senesi,DEF,Spurs,1,45,5.7,2.0,1,1.6
 2026-27,15,Senesi,DEF,Spurs,0,45,5.6,3.0,1,1.8
+2026-27,18,Senesi,DEF,Spurs,1,11,5.6,4.0,1,0.2
 2026-27,2,Pedro Porro,DEF,Spurs,1,90,5.5,3.0,1,0.0
 2026-27,3,Pedro Porro,DEF,Spurs,7,90,5.5,3.0,1,0.5
 2026-27,5,Pedro Porro,DEF,Spurs,1,18,5.4,3.0,1,2.0
@@ -48725,6 +48964,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Pedro Porro,DEF,Spurs,0,90,5.3,3.0,1,3.8
 2026-27,16,Pedro Porro,DEF,Spurs,1,88,5.3,4.0,1,2.8
 2026-27,17,Pedro Porro,DEF,Spurs,5,90,5.3,3.0,1,0.8
+2026-27,18,Pedro Porro,DEF,Spurs,1,90,5.3,4.0,1,1.8
 2026-27,3,Danso,DEF,Sunderland,2,90,5.0,4.0,1,0.0
 2026-27,4,Danso,DEF,Sunderland,1,90,5.0,4.0,1,0.67
 2026-27,5,Danso,DEF,Sunderland,0,90,5.0,5.0,1,0.75
@@ -48735,6 +48975,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Danso,DEF,Sunderland,1,90,5.0,2.0,1,2.0
 2026-27,16,Danso,DEF,Sunderland,9,90,5.0,2.0,1,2.2
 2026-27,17,Danso,DEF,Sunderland,6,90,5.0,3.0,1,4.0
+2026-27,18,Danso,DEF,Sunderland,1,90,5.0,3.0,1,5.2
 2026-27,1,Robertson,DEF,Spurs,3,90,4.5,4.0,1,
 2026-27,2,Robertson,DEF,Spurs,2,67,4.5,3.0,1,3.0
 2026-27,3,Robertson,DEF,Spurs,1,29,4.5,3.0,1,2.5
@@ -48750,6 +48991,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Robertson,DEF,Spurs,5,90,4.3,4.0,1,4.6
 2026-27,15,Robertson,DEF,Spurs,1,70,4.3,3.0,1,4.0
 2026-27,16,Robertson,DEF,Spurs,2,70,4.3,4.0,1,3.8
+2026-27,18,Robertson,DEF,Spurs,2,78,4.3,4.0,1,1.8
 2026-27,2,Van de Ven,DEF,Spurs,0,90,5.0,3.0,1,0.0
 2026-27,3,Van de Ven,DEF,Spurs,9,90,5.0,3.0,1,0.0
 2026-27,4,Van de Ven,DEF,Spurs,6,90,5.0,3.0,1,3.0
@@ -48765,6 +49007,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Van de Ven,DEF,Spurs,1,90,5.0,3.0,1,2.0
 2026-27,16,Van de Ven,DEF,Spurs,3,90,5.0,4.0,1,2.0
 2026-27,17,Van de Ven,DEF,Spurs,6,90,5.0,3.0,1,2.6
+2026-27,18,Van de Ven,DEF,Spurs,2,90,5.0,4.0,1,2.8
 2026-27,1,Vuskovic,DEF,Brighton,6,90,5.0,3.0,1,
 2026-27,2,Vuskovic,DEF,Brighton,0,90,5.0,4.0,1,6.0
 2026-27,3,Vuskovic,DEF,Brighton,12,90,5.0,3.0,1,3.0
@@ -48782,6 +49025,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Vuskovic,DEF,Brighton,4,90,5.5,3.0,1,5.4
 2026-27,16,Vuskovic,DEF,Brighton,6,90,5.6,2.0,1,3.8
 2026-27,17,Vuskovic,DEF,Brighton,8,90,5.6,2.0,1,5.0
+2026-27,18,Vuskovic,DEF,Brighton,4,90,5.6,3.0,1,6.4
 2026-27,1,Udogie,DEF,Spurs,1,4,4.5,4.0,1,
 2026-27,2,Udogie,DEF,Spurs,1,22,4.5,3.0,1,1.0
 2026-27,3,Udogie,DEF,Spurs,5,60,4.5,3.0,1,1.0
@@ -48822,6 +49066,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tel,MID,Spurs,1,18,5.6,3.0,1,0.2
 2026-27,16,Tel,MID,Spurs,1,70,5.6,4.0,1,0.2
 2026-27,17,Tel,MID,Spurs,1,16,5.6,3.0,1,0.4
+2026-27,18,Tel,MID,Spurs,6,72,5.6,4.0,1,0.6
 2026-27,1,Maddison,MID,Spurs,1,22,6.5,4.0,1,
 2026-27,4,Maddison,MID,Spurs,1,13,6.3,3.0,1,0.33
 2026-27,5,Maddison,MID,Spurs,1,24,6.3,3.0,1,0.5
@@ -48834,6 +49079,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Maddison,MID,Spurs,2,79,6.2,3.0,1,4.0
 2026-27,16,Maddison,MID,Spurs,9,90,6.2,4.0,1,4.4
 2026-27,17,Maddison,MID,Spurs,10,73,6.2,3.0,1,5.8
+2026-27,18,Maddison,MID,Spurs,0,17,6.3,4.0,1,4.6
 2026-27,1,Bentancur,MID,Spurs,1,45,5.5,4.0,1,
 2026-27,2,Bentancur,MID,Spurs,2,90,5.5,3.0,1,1.0
 2026-27,3,Bentancur,MID,Spurs,5,90,5.5,3.0,1,1.5
@@ -48844,6 +49090,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Bentancur,MID,Spurs,2,90,5.4,3.0,1,0.2
 2026-27,14,Bentancur,MID,Spurs,4,90,5.4,4.0,1,0.6
 2026-27,15,Bentancur,MID,Spurs,1,90,5.4,3.0,1,1.4
+2026-27,18,Bentancur,MID,Spurs,1,45,5.4,4.0,1,1.0
 2026-27,1,Gallagher,MID,Spurs,0,45,5.5,4.0,1,
 2026-27,3,Gallagher,MID,Spurs,3,83,5.4,3.0,1,0.0
 2026-27,5,Gallagher,MID,Spurs,6,6,5.3,3.0,1,0.75
@@ -48856,6 +49103,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,12,Gallagher,MID,Spurs,1,19,5.3,3.0,1,1.2
 2026-27,13,Gallagher,MID,Spurs,1,45,5.3,2.0,1,1.2
 2026-27,17,Gallagher,MID,Spurs,1,1,5.2,3.0,1,0.4
+2026-27,18,Gallagher,MID,Spurs,0,45,5.2,4.0,1,0.4
 2026-27,1,Bergvall,MID,Spurs,1,45,5.5,4.0,1,
 2026-27,4,Bergvall,MID,Spurs,1,27,5.4,3.0,1,0.33
 2026-27,5,Bergvall,MID,Spurs,1,6,5.4,3.0,1,0.5
@@ -48865,6 +49113,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Bergvall,MID,Spurs,1,19,5.3,4.0,1,1.6
 2026-27,16,Bergvall,MID,Spurs,1,1,5.3,4.0,1,1.8
 2026-27,17,Bergvall,MID,Spurs,1,16,5.3,3.0,1,1.8
+2026-27,18,Bergvall,MID,Spurs,2,72,5.3,4.0,1,2.0
 2026-27,7,Kulusevski,MID,Spurs,1,3,6.5,2.0,1,0.0
 2026-27,8,Kulusevski,MID,Spurs,1,1,6.5,4.0,1,0.2
 2026-27,9,Kulusevski,MID,Spurs,1,13,6.5,2.0,1,0.4
@@ -48890,6 +49139,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Gray,MID,Spurs,1,1,4.9,4.0,1,3.4
 2026-27,15,Gray,MID,Spurs,2,79,4.9,3.0,1,2.6
 2026-27,17,Gray,MID,Spurs,1,1,4.8,3.0,1,2.4
+2026-27,18,Gray,MID,Spurs,2,90,4.8,4.0,1,1.6
 2026-27,1,Moore,MID,Spurs,2,67,5.0,4.0,1,
 2026-27,2,Moore,MID,Spurs,1,22,5.0,3.0,1,2.0
 2026-27,1,Fernandes,MID,Spurs,1,45,6.0,4.0,1,
@@ -48907,6 +49157,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Fernandes,MID,Spurs,2,90,5.6,2.0,1,4.0
 2026-27,16,Fernandes,MID,Spurs,3,90,5.6,4.0,1,1.4
 2026-27,17,Fernandes,MID,Spurs,5,90,5.5,3.0,1,1.2
+2026-27,18,Fernandes,MID,Spurs,4,90,5.5,4.0,1,2.0
 2026-27,1,Solanke,FWD,Spurs,1,22,6.0,4.0,1,
 2026-27,2,Solanke,FWD,Spurs,1,15,6.0,3.0,1,1.0
 2026-27,3,Solanke,FWD,Spurs,1,6,5.9,3.0,1,1.0
@@ -48923,6 +49174,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Solanke,FWD,Spurs,2,90,5.8,3.0,1,2.4
 2026-27,16,Solanke,FWD,Spurs,2,88,5.8,4.0,1,2.6
 2026-27,17,Solanke,FWD,Spurs,2,90,5.8,3.0,1,1.6
+2026-27,18,Solanke,FWD,Spurs,1,18,5.8,4.0,1,1.6
 2026-27,1,Richarlison,FWD,Spurs,2,67,6.0,4.0,1,
 2026-27,1,Roefs,GK,Sunderland,1,90,5.0,2.0,1,
 2026-27,2,Roefs,GK,Sunderland,6,90,5.0,2.0,1,1.0
@@ -48941,12 +49193,14 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Roefs,GK,Sunderland,1,90,4.8,2.0,1,6.4
 2026-27,16,Roefs,GK,Sunderland,1,90,4.8,2.0,1,4.8
 2026-27,17,Roefs,GK,Sunderland,6,90,4.8,3.0,1,2.8
+2026-27,18,Roefs,GK,Sunderland,6,90,4.8,3.0,1,3.8
 2026-27,1,Ballard,DEF,Sunderland,0,90,5.0,2.0,1,
 2026-27,2,Ballard,DEF,Sunderland,8,90,5.0,2.0,1,0.0
 2026-27,3,Ballard,DEF,Sunderland,4,90,5.0,4.0,1,4.0
 2026-27,4,Ballard,DEF,Sunderland,0,90,4.9,4.0,1,4.0
 2026-27,5,Ballard,DEF,Sunderland,2,90,4.9,5.0,1,3.0
 2026-27,17,Ballard,DEF,Sunderland,1,8,4.7,3.0,1,0.0
+2026-27,18,Ballard,DEF,Sunderland,1,19,4.7,3.0,1,0.2
 2026-27,2,Mukiele,DEF,Sunderland,9,90,5.5,2.0,1,0.0
 2026-27,3,Mukiele,DEF,Sunderland,4,90,5.5,4.0,1,4.5
 2026-27,4,Mukiele,DEF,Sunderland,0,90,5.5,4.0,1,4.33
@@ -48962,6 +49216,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mukiele,DEF,Sunderland,3,90,5.3,2.0,1,6.0
 2026-27,16,Mukiele,DEF,Sunderland,7,90,5.3,2.0,1,4.8
 2026-27,17,Mukiele,DEF,Sunderland,6,90,5.3,3.0,1,4.6
+2026-27,18,Mukiele,DEF,Sunderland,1,90,5.3,3.0,1,5.6
 2026-27,1,Hume,DEF,Sunderland,2,79,4.5,2.0,1,
 2026-27,2,Hume,DEF,Sunderland,6,90,4.5,2.0,1,2.0
 2026-27,3,Hume,DEF,Sunderland,1,26,4.5,4.0,1,4.0
@@ -48978,6 +49233,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hume,DEF,Sunderland,4,90,4.1,2.0,1,5.8
 2026-27,16,Hume,DEF,Sunderland,8,90,4.1,2.0,1,5.4
 2026-27,17,Hume,DEF,Sunderland,5,90,4.1,3.0,1,6.0
+2026-27,18,Hume,DEF,Sunderland,1,90,4.2,3.0,1,7.0
 2026-27,1,Alderete,DEF,Sunderland,1,23,5.0,2.0,1,
 2026-27,7,Alderete,DEF,Sunderland,-1,58,4.8,3.0,1,0.0
 2026-27,8,Alderete,DEF,Sunderland,1,38,4.8,3.0,1,-0.2
@@ -48998,6 +49254,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Reinildo,DEF,Sunderland,1,90,4.4,2.0,1,4.8
 2026-27,16,Reinildo,DEF,Sunderland,1,90,4.4,2.0,1,3.8
 2026-27,17,Reinildo,DEF,Sunderland,6,90,4.4,3.0,1,2.8
+2026-27,18,Reinildo,DEF,Sunderland,1,90,4.4,3.0,1,3.8
 2026-27,1,O'Nien,DEF,Sunderland,1,66,4.0,2.0,1,
 2026-27,7,O'Nien,DEF,Sunderland,1,31,3.9,3.0,1,0.0
 2026-27,8,O'Nien,DEF,Sunderland,9,90,3.9,3.0,1,0.2
@@ -49010,6 +49267,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,O'Nien,DEF,Sunderland,8,90,3.9,2.0,1,5.0
 2026-27,16,O'Nien,DEF,Sunderland,1,90,3.9,2.0,1,5.6
 2026-27,17,O'Nien,DEF,Sunderland,10,90,3.9,3.0,1,4.6
+2026-27,18,O'Nien,DEF,Sunderland,0,90,3.9,3.0,1,6.0
 2026-27,1,Meunier,DEF,Sunderland,1,90,4.5,2.0,1,
 2026-27,2,Meunier,DEF,Sunderland,6,90,4.5,2.0,1,1.0
 2026-27,3,Meunier,DEF,Sunderland,2,63,4.5,4.0,1,3.5
@@ -49033,6 +49291,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,10,E.Le Fée,MID,Sunderland,11,87,5.7,3.0,1,4.4
 2026-27,11,E.Le Fée,MID,Sunderland,3,90,5.7,3.0,1,5.6
 2026-27,12,E.Le Fée,MID,Sunderland,1,68,5.7,3.0,1,5.8
+2026-27,18,E.Le Fée,MID,Sunderland,1,19,5.6,3.0,1,0.0
 2026-27,1,Diarra,MID,Sunderland,1,10,5.5,2.0,1,
 2026-27,2,Diarra,MID,Sunderland,4,18,5.5,2.0,1,1.0
 2026-27,7,Diarra,MID,Sunderland,1,31,5.3,3.0,1,0.8
@@ -49066,6 +49325,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Sadiki,MID,Sunderland,5,90,4.8,3.0,1,3.0
 2026-27,16,Sadiki,MID,Sunderland,1,27,4.8,2.0,1,2.6
 2026-27,17,Sadiki,MID,Sunderland,10,90,4.7,3.0,1,2.2
+2026-27,18,Sadiki,MID,Sunderland,2,90,4.7,3.0,1,3.8
 2026-27,2,Mundle,MID,Sunderland,1,1,5.0,2.0,1,0.0
 2026-27,1,Rigg,MID,Sunderland,1,10,5.0,2.0,1,
 2026-27,2,Rigg,MID,Sunderland,1,7,5.0,2.0,1,1.0
@@ -49089,6 +49349,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,6,Jocelin.T,MID,Sunderland,1,17,4.9,4.0,1,0.0
 2026-27,12,Jocelin.T,MID,Sunderland,1,8,4.9,3.0,1,0.0
 2026-27,16,Jocelin.T,MID,Sunderland,1,13,4.9,2.0,1,0.2
+2026-27,18,Jocelin.T,MID,Sunderland,1,70,4.9,3.0,1,0.2
 2026-27,1,N.Angulo,MID,Sunderland,5,58,5.0,2.0,1,
 2026-27,2,N.Angulo,MID,Sunderland,3,64,5.0,2.0,1,5.0
 2026-27,3,N.Angulo,MID,Sunderland,2,63,5.0,4.0,1,4.0
@@ -49128,6 +49389,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Isidor,FWD,Sunderland,5,80,5.3,3.0,1,2.8
 2026-27,15,Isidor,FWD,Sunderland,6,45,5.3,2.0,1,3.6
 2026-27,17,Isidor,FWD,Sunderland,1,19,5.3,3.0,1,4.2
+2026-27,18,Isidor,FWD,Sunderland,2,70,5.3,3.0,1,4.0
 2026-27,1,Targett,DEF,Hull City,1,5,4.0,2.0,1,
 2026-27,1,Tzolis,MID,Arsenal,6,75,6.5,2.0,1,
 2026-27,2,Tzolis,MID,Arsenal,0,45,6.5,3.0,1,6.0
@@ -49142,6 +49404,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tzolis,MID,Arsenal,9,81,6.0,3.0,1,1.2
 2026-27,16,Tzolis,MID,Arsenal,6,90,6.0,2.0,1,2.4
 2026-27,17,Tzolis,MID,Arsenal,3,69,6.0,2.0,1,3.4
+2026-27,18,Tzolis,MID,Arsenal,10,83,6.0,2.0,1,3.8
 2026-27,1,Schlager,MID,Nott'm Forest,1,16,5.0,3.0,1,
 2026-27,2,Schlager,MID,Nott'm Forest,4,90,5.0,4.0,1,1.0
 2026-27,3,Schlager,MID,Nott'm Forest,3,90,5.0,3.0,1,2.5
@@ -49159,6 +49422,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Schlager,MID,Nott'm Forest,2,90,4.9,3.0,1,4.4
 2026-27,16,Schlager,MID,Nott'm Forest,4,77,4.9,3.0,1,3.4
 2026-27,17,Schlager,MID,Nott'm Forest,2,65,4.9,3.0,1,4.0
+2026-27,18,Schlager,MID,Nott'm Forest,1,19,4.9,3.0,1,3.4
 2026-27,1,Bamba,MID,Newcastle,1,14,5.0,4.0,1,
 2026-27,4,Bamba,MID,Newcastle,1,10,4.9,4.0,1,0.33
 2026-27,5,Bamba,MID,Newcastle,1,3,4.9,3.0,1,0.5
@@ -49166,6 +49430,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Bamba,MID,Newcastle,1,1,4.7,2.0,1,0.2
 2026-27,15,Bamba,MID,Newcastle,1,29,4.7,2.0,1,0.4
 2026-27,16,Bamba,MID,Newcastle,1,14,4.7,4.0,1,0.6
+2026-27,18,Bamba,MID,Newcastle,1,28,4.7,2.0,1,0.6
 2026-27,7,Penders,GK,Chelsea,1,15,4.4,3.0,1,0.0
 2026-27,8,Penders,GK,Chelsea,0,90,4.4,3.0,1,0.2
 2026-27,9,Penders,GK,Chelsea,6,90,4.4,2.0,1,0.2
@@ -49184,6 +49449,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Maeda,MID,Ipswich Town,1,26,5.2,4.0,1,0.8
 2026-27,16,Maeda,MID,Ipswich Town,2,61,5.1,4.0,1,0.4
 2026-27,17,Maeda,MID,Ipswich Town,1,24,5.1,3.0,1,0.6
+2026-27,18,Maeda,MID,Ipswich Town,1,55,5.1,3.0,1,0.8
 2026-27,2,Morita,MID,Hull City,1,45,5.0,2.0,1,0.0
 2026-27,6,Morita,MID,Hull City,1,15,4.9,3.0,1,0.2
 2026-27,7,Morita,MID,Hull City,1,15,4.9,2.0,1,0.4
@@ -49210,6 +49476,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,M.Sangaré,MID,Brentford,5,90,5.2,2.0,1,1.8
 2026-27,16,M.Sangaré,MID,Brentford,2,62,5.2,3.0,1,2.6
 2026-27,17,M.Sangaré,MID,Brentford,1,31,5.2,2.0,1,2.8
+2026-27,18,M.Sangaré,MID,Brentford,1,9,5.2,2.0,1,2.4
 2026-27,1,Silva,DEF,Bournemouth,2,90,5.0,5.0,1,
 2026-27,2,Silva,DEF,Bournemouth,4,90,5.0,3.0,1,2.0
 2026-27,3,Silva,DEF,Bournemouth,1,90,5.0,3.0,1,3.0
@@ -49227,6 +49494,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Silva,DEF,Bournemouth,2,90,5.2,5.0,1,5.0
 2026-27,16,Silva,DEF,Bournemouth,10,90,5.2,2.0,1,4.8
 2026-27,17,Silva,DEF,Bournemouth,2,90,5.3,3.0,1,5.2
+2026-27,18,Silva,DEF,Bournemouth,9,90,5.3,2.0,1,4.8
 2026-27,1,Horníček,GK,Newcastle,1,90,5.0,4.0,1,
 2026-27,2,Horníček,GK,Newcastle,7,90,5.0,3.0,1,1.0
 2026-27,3,Horníček,GK,Newcastle,2,90,5.0,3.0,1,4.0
@@ -49244,6 +49512,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Horníček,GK,Newcastle,6,90,5.0,2.0,1,3.8
 2026-27,16,Horníček,GK,Newcastle,2,90,5.0,4.0,1,4.4
 2026-27,17,Horníček,GK,Newcastle,2,90,5.0,4.0,1,4.6
+2026-27,18,Horníček,GK,Newcastle,3,90,5.0,2.0,1,2.8
 2026-27,2,Barco,MID,Chelsea,1,8,5.5,4.0,1,0.0
 2026-27,4,Barco,MID,Chelsea,0,21,5.5,3.0,1,0.33
 2026-27,5,Barco,MID,Chelsea,2,86,5.4,4.0,1,0.25
@@ -49268,6 +49537,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gonzalo,FWD,Fulham,1,38,5.6,3.0,1,1.0
 2026-27,16,Gonzalo,FWD,Fulham,1,45,5.6,4.0,1,0.8
 2026-27,17,Gonzalo,FWD,Fulham,0,28,5.6,4.0,1,0.8
+2026-27,18,Gonzalo,FWD,Fulham,1,11,5.5,4.0,1,0.6
 2026-27,1,Palacios,MID,Fulham,2,72,5.5,3.0,1,
 2026-27,2,Palacios,MID,Fulham,1,75,5.5,3.0,1,2.0
 2026-27,3,Palacios,MID,Fulham,8,60,5.5,2.0,1,1.5
@@ -49296,6 +49566,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Florentino,MID,Ipswich Town,2,87,4.8,3.0,1,2.8
 2026-27,16,Florentino,MID,Ipswich Town,4,79,4.8,4.0,1,2.8
 2026-27,17,Florentino,MID,Ipswich Town,3,66,4.8,3.0,1,3.4
+2026-27,18,Florentino,MID,Ipswich Town,1,16,4.8,3.0,1,3.8
 2026-27,1,Tzolakis,GK,Hull City,10,90,4.5,2.0,1,
 2026-27,2,Tzolakis,GK,Hull City,10,90,4.5,2.0,1,10.0
 2026-27,3,Tzolakis,GK,Hull City,6,90,4.6,3.0,1,10.0
@@ -49313,12 +49584,14 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Tzolakis,GK,Hull City,10,90,4.7,3.0,1,6.2
 2026-27,16,Tzolakis,GK,Hull City,0,90,4.7,5.0,1,7.0
 2026-27,17,Tzolakis,GK,Hull City,4,90,4.7,4.0,1,5.0
+2026-27,18,Tzolakis,GK,Hull City,0,90,4.7,3.0,1,5.6
 2026-27,6,Sanchez,DEF,Bournemouth,1,18,4.4,4.0,1,0.0
 2026-27,3,Hjertø-Dahl,MID,Hull City,1,8,5.0,3.0,1,0.0
 2026-27,11,Hjertø-Dahl,MID,Hull City,1,22,4.7,4.0,1,0.0
 2026-27,14,Hjertø-Dahl,MID,Hull City,1,26,4.7,3.0,1,0.2
 2026-27,15,Hjertø-Dahl,MID,Hull City,1,12,4.7,3.0,1,0.4
 2026-27,17,Hjertø-Dahl,MID,Hull City,1,18,4.7,4.0,1,0.4
+2026-27,18,Hjertø-Dahl,MID,Hull City,1,32,4.7,3.0,1,0.6
 2026-27,1,Yirenkyi,MID,Coventry City,1,61,5.0,5.0,1,
 2026-27,2,Yirenkyi,MID,Coventry City,3,70,5.0,3.0,1,1.0
 2026-27,3,Yirenkyi,MID,Coventry City,1,27,5.0,5.0,1,2.0
@@ -49364,6 +49637,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Araujo,DEF,Liverpool,2,82,5.5,4.0,1,4.0
 2026-27,15,Araujo,DEF,Liverpool,8,90,5.5,3.0,1,3.6
 2026-27,16,Araujo,DEF,Liverpool,1,90,5.5,3.0,1,3.8
+2026-27,18,Araujo,DEF,Liverpool,2,90,5.5,3.0,1,2.6
 2026-27,1,Charles,MID,Fulham,1,23,5.0,3.0,1,
 2026-27,2,Charles,MID,Fulham,1,22,5.0,3.0,1,1.0
 2026-27,3,Charles,MID,Fulham,2,78,5.0,2.0,1,1.0
@@ -49380,6 +49654,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Charles,MID,Fulham,7,90,4.9,3.0,1,2.6
 2026-27,15,Charles,MID,Fulham,1,66,4.9,3.0,1,3.6
 2026-27,16,Charles,MID,Fulham,1,90,4.9,4.0,1,3.4
+2026-27,18,Charles,MID,Fulham,2,82,4.9,4.0,1,2.8
 2026-27,3,Diomande,DEF,Nott'm Forest,1,1,5.4,3.0,1,0.0
 2026-27,4,Diomande,DEF,Nott'm Forest,4,90,5.4,3.0,1,0.33
 2026-27,5,Diomande,DEF,Nott'm Forest,2,72,5.4,2.0,1,1.25
@@ -49397,6 +49672,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Madjo,FWD,Aston Villa,7,16,5.3,3.0,1,0.6
 2026-27,14,Madjo,FWD,Aston Villa,5,30,5.3,2.0,1,2.0
 2026-27,17,Madjo,FWD,Aston Villa,1,13,5.3,3.0,1,2.6
+2026-27,18,Madjo,FWD,Aston Villa,1,9,5.3,4.0,1,2.6
 2026-27,1,Chavarria,DEF,Chelsea,1,25,5.0,2.0,1,
 2026-27,2,Chavarria,DEF,Chelsea,1,18,5.0,4.0,1,1.0
 2026-27,3,Chavarria,DEF,Chelsea,1,30,5.0,5.0,1,1.0
@@ -49412,6 +49688,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Chavarria,DEF,Chelsea,0,90,4.9,5.0,1,2.4
 2026-27,16,Chavarria,DEF,Chelsea,1,79,4.9,3.0,1,2.0
 2026-27,17,Chavarria,DEF,Chelsea,2,90,4.9,2.0,1,2.0
+2026-27,18,Chavarria,DEF,Chelsea,5,90,4.9,2.0,1,2.2
 2026-27,1,Hamer,MID,Coventry City,1,8,5.5,5.0,1,
 2026-27,2,Hamer,MID,Coventry City,1,19,5.5,3.0,1,1.0
 2026-27,3,Hamer,MID,Coventry City,1,5,5.5,5.0,1,1.0
@@ -49425,6 +49702,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Hamer,MID,Coventry City,1,90,5.2,3.0,1,1.0
 2026-27,16,Hamer,MID,Coventry City,7,90,5.2,3.0,1,1.0
 2026-27,17,Hamer,MID,Coventry City,3,90,5.2,3.0,1,2.2
+2026-27,18,Hamer,MID,Coventry City,1,9,5.2,3.0,1,2.4
 2026-27,1,Herrington,DEF,Hull City,1,26,4.0,2.0,1,
 2026-27,2,Herrington,DEF,Hull City,1,31,4.0,2.0,1,1.0
 2026-27,3,Herrington,DEF,Hull City,1,19,4.0,3.0,1,1.0
@@ -49436,6 +49714,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Herrington,DEF,Hull City,4,90,3.9,2.0,1,1.0
 2026-27,15,Herrington,DEF,Hull City,1,12,3.9,3.0,1,1.0
 2026-27,16,Herrington,DEF,Hull City,1,45,3.9,5.0,1,1.0
+2026-27,18,Herrington,DEF,Hull City,0,21,3.9,3.0,1,1.2
 2026-27,1,Mendy,DEF,Hull City,15,63,4.0,2.0,1,
 2026-27,2,Mendy,DEF,Hull City,1,58,4.0,2.0,1,15.0
 2026-27,3,Mendy,DEF,Hull City,8,70,4.0,3.0,1,8.0
@@ -49450,6 +49729,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mendy,DEF,Hull City,8,90,4.1,3.0,1,4.4
 2026-27,16,Mendy,DEF,Hull City,3,90,4.1,5.0,1,5.4
 2026-27,17,Mendy,DEF,Hull City,1,53,4.1,4.0,1,5.0
+2026-27,18,Rulli,GK,Man City,10,90,4.9,3.0,1,0.0
 2026-27,1,Khalaili,DEF,Crystal Palace,1,35,5.0,3.0,1,
 2026-27,2,Khalaili,DEF,Crystal Palace,2,74,5.0,4.0,1,1.0
 2026-27,3,Khalaili,DEF,Crystal Palace,3,90,5.0,2.0,1,1.5
@@ -49467,6 +49747,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Khalaili,DEF,Crystal Palace,1,18,5.0,2.0,1,0.4
 2026-27,16,Khalaili,DEF,Crystal Palace,1,10,4.9,3.0,1,0.4
 2026-27,17,Khalaili,DEF,Crystal Palace,4,90,4.9,4.0,1,0.4
+2026-27,18,Khalaili,DEF,Crystal Palace,2,78,4.9,3.0,1,1.2
 2026-27,2,Gourna-Douath,MID,Hull City,1,45,5.0,2.0,1,0.0
 2026-27,3,Gourna-Douath,MID,Hull City,2,81,5.0,3.0,1,0.5
 2026-27,5,Gourna-Douath,MID,Hull City,1,12,5.0,3.0,1,0.75
@@ -49495,6 +49776,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Enciso,MID,Ipswich Town,2,72,5.5,3.0,1,2.4
 2026-27,16,Enciso,MID,Ipswich Town,2,79,5.5,4.0,1,2.6
 2026-27,17,Enciso,MID,Ipswich Town,1,23,5.5,3.0,1,2.6
+2026-27,18,Enciso,MID,Ipswich Town,2,70,5.5,3.0,1,1.6
 2026-27,1,Ouattara,DEF,Ipswich Town,1,10,4.0,2.0,1,
 2026-27,2,Ouattara,DEF,Ipswich Town,1,17,4.0,3.0,1,1.0
 2026-27,3,Ouattara,DEF,Ipswich Town,1,12,4.0,4.0,1,1.0
@@ -49512,6 +49794,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ouattara,DEF,Ipswich Town,0,90,4.0,3.0,1,2.0
 2026-27,16,Ouattara,DEF,Ipswich Town,0,90,4.0,4.0,1,1.2
 2026-27,17,Ouattara,DEF,Ipswich Town,11,90,4.0,3.0,1,1.2
+2026-27,18,Ouattara,DEF,Ipswich Town,2,90,4.0,3.0,1,3.2
 2026-27,1,Dedić,DEF,Newcastle,1,90,4.5,4.0,1,
 2026-27,2,Dedić,DEF,Newcastle,11,90,4.5,3.0,1,1.0
 2026-27,3,Dedić,DEF,Newcastle,1,90,4.5,3.0,1,6.0
@@ -49531,11 +49814,13 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,4,Gozo,MID,Crystal Palace,1,6,5.0,2.0,1,0.33
 2026-27,12,Gozo,MID,Crystal Palace,1,8,4.8,3.0,1,0.0
 2026-27,17,Gozo,MID,Crystal Palace,1,3,4.8,4.0,1,0.2
+2026-27,18,Gozo,MID,Crystal Palace,1,11,4.8,3.0,1,0.2
 2026-27,1,Ruggeri,DEF,Aston Villa,1,8,4.5,4.0,1,
 2026-27,3,Ruggeri,DEF,Aston Villa,1,15,4.5,3.0,1,0.5
 2026-27,5,Ruggeri,DEF,Aston Villa,3,90,4.5,3.0,1,0.5
 2026-27,6,Ruggeri,DEF,Aston Villa,1,45,4.5,3.0,1,1.0
 2026-27,17,Ruggeri,DEF,Aston Villa,1,1,4.3,3.0,1,0.0
+2026-27,18,Ruggeri,DEF,Aston Villa,0,9,4.3,4.0,1,0.2
 2026-27,2,Suzuki,GK,Aston Villa,2,90,5.0,4.0,1,0.0
 2026-27,3,Suzuki,GK,Aston Villa,10,90,5.0,3.0,1,1.0
 2026-27,4,Suzuki,GK,Aston Villa,2,90,5.0,2.0,1,4.0
@@ -49552,6 +49837,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Suzuki,GK,Aston Villa,6,90,5.1,2.0,1,2.2
 2026-27,16,Suzuki,GK,Aston Villa,7,90,5.1,4.0,1,3.4
 2026-27,17,Suzuki,GK,Aston Villa,8,90,5.1,3.0,1,3.6
+2026-27,18,Suzuki,GK,Aston Villa,1,90,5.1,4.0,1,4.8
 2026-27,2,Elvedi,DEF,Leeds,1,56,4.5,3.0,1,0.0
 2026-27,3,Elvedi,DEF,Leeds,4,90,4.5,4.0,1,0.5
 2026-27,4,Elvedi,DEF,Leeds,2,90,4.5,3.0,1,1.67
@@ -49567,6 +49853,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Elvedi,DEF,Leeds,6,90,4.5,4.0,1,5.8
 2026-27,16,Elvedi,DEF,Leeds,5,90,4.5,2.0,1,5.4
 2026-27,17,Elvedi,DEF,Leeds,3,90,4.5,3.0,1,5.6
+2026-27,18,Elvedi,DEF,Leeds,14,78,4.5,3.0,1,4.6
 2026-27,4,Cherif,FWD,Coventry City,1,30,5.0,4.0,1,0.0
 2026-27,6,Cherif,FWD,Coventry City,12,77,5.0,3.0,1,0.2
 2026-27,7,Cherif,FWD,Coventry City,1,59,5.0,3.0,1,2.6
@@ -49594,6 +49881,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Williams-Barnett,MID,Spurs,2,88,4.4,4.0,1,3.6
 2026-27,15,Williams-Barnett,MID,Spurs,2,71,4.4,3.0,1,3.8
 2026-27,17,Williams-Barnett,MID,Spurs,3,73,4.4,3.0,1,1.4
+2026-27,18,Williams-Barnett,MID,Spurs,1,17,4.4,4.0,1,1.8
 2026-27,1,Yalcouyé,MID,Brighton,1,4,4.5,3.0,1,
 2026-27,2,Yalcouyé,MID,Brighton,8,73,4.5,4.0,1,1.0
 2026-27,3,Yalcouyé,MID,Brighton,2,90,4.5,3.0,1,4.5
@@ -49628,6 +49916,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Ahoka,MID,Sunderland,4,90,4.4,2.0,1,4.0
 2026-27,16,Ahoka,MID,Sunderland,3,90,4.4,2.0,1,4.0
 2026-27,17,Ahoka,MID,Sunderland,3,90,4.4,3.0,1,3.6
+2026-27,18,Ahoka,MID,Sunderland,2,90,4.4,3.0,1,3.8
 2026-27,6,Hadjam,DEF,Brighton,7,2,4.5,3.0,1,0.0
 2026-27,7,Hadjam,DEF,Brighton,1,9,4.5,2.0,1,1.4
 2026-27,9,Hadjam,DEF,Brighton,1,26,4.5,5.0,1,1.6
@@ -49635,6 +49924,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Hadjam,DEF,Brighton,0,22,4.5,3.0,1,0.4
 2026-27,15,Hadjam,DEF,Brighton,1,9,4.5,3.0,1,0.2
 2026-27,17,Hadjam,DEF,Brighton,1,27,4.5,2.0,1,0.4
+2026-27,18,Hadjam,DEF,Brighton,4,90,4.5,3.0,1,0.6
 2026-27,2,Bouaddi,MID,Man City,1,8,5.5,2.0,1,
 2026-27,3,Bouaddi,MID,Man City,1,14,5.5,2.0,1,1.0
 2026-27,6,Bouaddi,MID,Man City,0,10,5.5,4.0,1,0.5
@@ -49647,6 +49937,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Bouaddi,MID,Man City,2,81,5.5,3.0,1,2.4
 2026-27,16,Bouaddi,MID,Man City,1,7,5.5,3.0,1,2.8
 2026-27,17,Bouaddi,MID,Man City,2,90,5.5,3.0,1,2.6
+2026-27,18,Bouaddi,MID,Man City,3,90,5.5,3.0,1,1.8
 2026-27,2,Cho,MID,Hull City,1,7,5.0,2.0,1,
 2026-27,3,Cho,MID,Hull City,1,8,5.0,3.0,1,1.0
 2026-27,4,Cho,MID,Hull City,1,30,5.0,4.0,1,1.0
@@ -49660,6 +49951,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Cho,MID,Hull City,3,63,5.0,3.0,1,1.0
 2026-27,16,Cho,MID,Hull City,1,16,5.0,5.0,1,1.2
 2026-27,17,Cho,MID,Hull City,1,18,5.0,4.0,1,1.2
+2026-27,18,Cho,MID,Hull City,1,45,5.0,3.0,1,1.2
 2026-27,7,Goretzka,MID,Aston Villa,1,18,5.9,3.0,1,0.0
 2026-27,8,Goretzka,MID,Aston Villa,1,8,5.9,4.0,1,0.2
 2026-27,9,Goretzka,MID,Aston Villa,2,65,5.9,2.0,1,0.4
@@ -49694,6 +49986,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Diouf,DEF,Brentford,1,14,4.4,2.0,1,1.0
 2026-27,16,Diouf,DEF,Brentford,1,27,4.4,3.0,1,1.0
 2026-27,17,Diouf,DEF,Brentford,1,18,4.4,2.0,1,1.0
+2026-27,18,Diouf,DEF,Brentford,1,9,4.4,2.0,1,1.0
 2026-27,2,McAidoo,MID,Man City,1,8,4.5,2.0,1,
 2026-27,3,McAidoo,MID,Man City,1,3,4.5,2.0,1,1.0
 2026-27,8,McAidoo,MID,Man City,0,21,4.4,3.0,1,0.2
@@ -49714,6 +50007,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Barcola,MID,Liverpool,7,27,8.1,2.0,1,3.8
 2026-27,14,Barcola,MID,Liverpool,-2,59,8.1,4.0,1,4.0
 2026-27,16,Barcola,MID,Liverpool,5,88,8.0,3.0,1,2.4
+2026-27,18,Barcola,MID,Liverpool,2,68,8.0,3.0,1,2.0
 2026-27,6,Allan,MID,Man City,1,10,6.0,4.0,1,0.0
 2026-27,9,Allan,MID,Man City,1,11,6.0,4.0,1,0.2
 2026-27,11,Allan,MID,Man City,1,12,6.0,2.0,1,0.4
@@ -49726,6 +50020,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Harwood-Bellis,DEF,Aston Villa,6,90,4.5,2.0,1,2.0
 2026-27,16,Harwood-Bellis,DEF,Aston Villa,6,90,4.5,4.0,1,3.2
 2026-27,17,Harwood-Bellis,DEF,Aston Villa,6,90,4.5,3.0,1,3.0
+2026-27,18,Harwood-Bellis,DEF,Aston Villa,-1,90,4.5,4.0,1,4.0
 2026-27,4,Mbaye,MID,Aston Villa,1,27,6.0,2.0,1,0.0
 2026-27,5,Mbaye,MID,Aston Villa,1,6,6.0,3.0,1,0.5
 2026-27,6,Mbaye,MID,Aston Villa,1,26,6.0,3.0,1,0.67
@@ -49740,11 +50035,13 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mbaye,MID,Aston Villa,3,74,6.0,2.0,1,2.8
 2026-27,16,Mbaye,MID,Aston Villa,1,17,6.0,4.0,1,3.2
 2026-27,17,Mbaye,MID,Aston Villa,1,24,6.0,3.0,1,3.2
+2026-27,18,Mbaye,MID,Aston Villa,2,60,6.0,4.0,1,3.2
 2026-27,12,Ansah,FWD,Hull City,1,6,4.9,2.0,1,0.0
 2026-27,14,Ansah,FWD,Hull City,1,19,4.9,3.0,1,0.2
 2026-27,15,Ansah,FWD,Hull City,1,34,4.9,3.0,1,0.4
 2026-27,16,Ansah,FWD,Hull City,7,45,4.9,5.0,1,0.6
 2026-27,17,Ansah,FWD,Hull City,2,71,4.9,4.0,1,2.0
+2026-27,18,Ansah,FWD,Hull City,1,45,4.9,3.0,1,2.2
 2026-27,4,Ahanor,DEF,Crystal Palace,3,90,4.5,2.0,1,0.0
 2026-27,6,Ahanor,DEF,Crystal Palace,1,18,4.5,2.0,1,1.0
 2026-27,7,Ahanor,DEF,Crystal Palace,-1,52,4.5,4.0,1,1.0
@@ -49758,6 +50055,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Fernandez-Pardo,FWD,Newcastle,13,75,5.8,2.0,1,0.4
 2026-27,16,Fernandez-Pardo,FWD,Newcastle,7,76,5.8,4.0,1,2.8
 2026-27,17,Fernandez-Pardo,FWD,Newcastle,2,90,5.8,4.0,1,4.2
+2026-27,18,Fernandez-Pardo,FWD,Newcastle,2,80,5.8,2.0,1,4.6
 2026-27,3,Larsson,MID,Fulham,1,11,5.0,2.0,1,
 2026-27,4,Larsson,MID,Fulham,1,13,5.0,4.0,1,1.0
 2026-27,5,Larsson,MID,Fulham,1,13,5.0,2.0,1,1.0
@@ -49769,6 +50067,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,13,Larsson,MID,Fulham,1,19,5.0,3.0,1,1.2
 2026-27,14,Larsson,MID,Fulham,6,29,5.0,3.0,1,0.8
 2026-27,17,Larsson,MID,Fulham,1,13,5.0,4.0,1,1.6
+2026-27,18,Larsson,MID,Fulham,1,7,5.0,4.0,1,1.6
 2026-27,6,Ángel,MID,Fulham,0,19,5.0,2.0,1,0.0
 2026-27,15,Ángel,MID,Fulham,1,13,5.0,3.0,1,0.0
 2026-27,16,Ángel,MID,Fulham,1,22,5.0,4.0,1,0.2
@@ -49804,6 +50103,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Andrés,MID,Brighton,2,90,5.5,3.0,1,2.0
 2026-27,16,Andrés,MID,Brighton,6,90,5.5,2.0,1,2.0
 2026-27,17,Andrés,MID,Brighton,2,80,5.5,2.0,1,3.0
+2026-27,18,Andrés,MID,Brighton,2,90,5.5,3.0,1,3.0
 2026-27,3,Flemming,FWD,Ipswich Town,1,24,5.5,4.0,1,
 2026-27,4,Flemming,FWD,Ipswich Town,5,27,5.5,2.0,1,1.0
 2026-27,5,Flemming,FWD,Ipswich Town,0,9,5.5,3.0,1,3.0
@@ -49838,6 +50138,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Thomas,MID,Hull City,3,68,5.5,3.0,1,2.6
 2026-27,16,Thomas,MID,Hull City,0,45,5.5,5.0,1,3.2
 2026-27,17,Thomas,MID,Hull City,7,90,5.5,4.0,1,3.0
+2026-27,18,Thomas,MID,Hull City,0,45,5.5,3.0,1,3.0
 2026-27,3,Chilwell,DEF,Crystal Palace,7,16,4.5,2.0,1,
 2026-27,4,Chilwell,DEF,Crystal Palace,1,13,4.5,2.0,1,7.0
 2026-27,13,Chilwell,DEF,Crystal Palace,-1,40,4.3,4.0,1,0.0
@@ -49857,6 +50158,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,10,Mouzakitis,MID,Hull City,1,15,5.0,5.0,1,0.0
 2026-27,12,Mouzakitis,MID,Hull City,1,3,5.0,2.0,1,0.2
 2026-27,17,Mouzakitis,MID,Hull City,1,3,5.0,4.0,1,0.2
+2026-27,18,Mouzakitis,MID,Hull City,1,14,5.0,3.0,1,0.2
 2026-27,3,Fofana,MID,Sunderland,1,16,5.5,4.0,1,
 2026-27,4,Fofana,MID,Sunderland,1,14,5.5,4.0,1,1.0
 2026-27,5,Fofana,MID,Sunderland,1,30,5.5,5.0,1,1.0
@@ -49874,6 +50176,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Osorio,MID,Crystal Palace,11,76,5.4,2.0,1,2.8
 2026-27,16,Osorio,MID,Crystal Palace,13,45,5.4,3.0,1,4.2
 2026-27,17,Osorio,MID,Crystal Palace,1,86,5.4,4.0,1,6.6
+2026-27,18,Osorio,MID,Crystal Palace,3,70,5.4,3.0,1,6.0
 2026-27,5,Bahoya,MID,Leeds,1,1,5.0,2.0,1,0.0
 2026-27,6,Bahoya,MID,Leeds,1,4,5.0,5.0,1,0.33
 2026-27,9,Bahoya,MID,Leeds,1,6,4.9,3.0,1,0.4
@@ -49898,6 +50201,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Affengruber,DEF,Fulham,3,90,4.4,3.0,1,1.8
 2026-27,16,Affengruber,DEF,Fulham,2,81,4.4,4.0,1,2.0
 2026-27,17,Affengruber,DEF,Fulham,2,90,4.3,4.0,1,1.6
+2026-27,18,Affengruber,DEF,Fulham,3,90,4.3,4.0,1,1.8
 2026-27,6,J.Angulo,FWD,Sunderland,1,9,4.5,4.0,1,0.0
 2026-27,16,J.Angulo,FWD,Sunderland,1,1,4.4,2.0,1,0.0
 2026-27,13,Azeez,MID,Brighton,1,11,5.5,3.0,1,0.0
@@ -49910,6 +50214,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Gboho,MID,Coventry City,1,17,5.5,3.0,1,3.0
 2026-27,16,Gboho,MID,Coventry City,1,9,5.5,3.0,1,1.6
 2026-27,17,Gboho,MID,Coventry City,2,74,5.5,3.0,1,1.4
+2026-27,18,Gboho,MID,Coventry City,2,65,5.5,3.0,1,1.6
 2026-27,5,Mfuni,DEF,Coventry City,6,90,4.0,3.0,1,0.0
 2026-27,6,Mfuni,DEF,Coventry City,7,7,4.0,3.0,1,3.0
 2026-27,8,Mfuni,DEF,Coventry City,1,30,4.0,2.0,1,3.25
@@ -49922,6 +50227,7 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,15,Mfuni,DEF,Coventry City,-1,90,4.0,3.0,1,3.4
 2026-27,16,Mfuni,DEF,Coventry City,4,90,4.0,3.0,1,3.0
 2026-27,17,Mfuni,DEF,Coventry City,1,90,4.0,3.0,1,3.2
+2026-27,18,Mfuni,DEF,Coventry City,0,90,4.0,3.0,1,2.8
 2026-27,17,Nunes,MID,Brentford,1,1,4.5,2.0,1,0.0
 2026-27,17,Balcombe,GK,Brentford,6,90,4.0,2.0,1,0.0
 2026-27,5,Nicoll-Jazuli,MID,Chelsea,1,3,4.5,4.0,1,
@@ -49930,3 +50236,5 @@ season,gw,player,position,team,points,minutes,price,fixture_difficulty,n_fixture
 2026-27,14,Tutierov,MID,Sunderland,1,9,4.7,3.0,1,0.0
 2026-27,16,Tutierov,MID,Sunderland,2,62,4.6,2.0,1,0.2
 2026-27,17,Tutierov,MID,Sunderland,6,70,4.6,3.0,1,0.6
+2026-27,18,Tutierov,MID,Sunderland,2,90,4.6,3.0,1,1.8
+2026-27,18,Ezenwata,FWD,Chelsea,2,79,4.5,2.0,1,
