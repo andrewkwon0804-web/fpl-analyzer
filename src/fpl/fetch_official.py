@@ -43,6 +43,10 @@ GW_COLS = ["name", "position", "team", "xP", "assists", "bonus", "bps", "clean_s
 
 
 def get(path: str, retries: int = 3):
+    """GET one FPL API endpoint and return the parsed JSON.
+
+    Network errors are retried after 2s, then 4s, and so on; the last one is raised.
+    """
     for attempt in range(retries):
         try:
             req = urllib.request.Request(f"{API}/{path}", headers=HEADERS)
