@@ -77,7 +77,7 @@ function Picker({ data, pos, current, taken, onPick, onRemove, onClose, h5, gws 
             <li key={p.id}>
               <button onClick={() => onPick(p.id)} className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1.5 border-b border-line px-5 py-3 text-left hover:bg-raised/60">
                 <span className="truncate">{p.name} <span className="font-mono text-[11px] text-text3">{p.short}</span>{p.chance !== null && p.chance < 100 && <span className="ml-2 font-mono text-[11px] text-amber">{p.chance}%</span>}</span>
-                <span className="text-right font-mono text-[13px]"><span className="text-mint">{h5[p.id].toFixed(1)}</span> <span className="text-text3">· £{p.price.toFixed(1)}</span></span>
+                <span className="text-right font-mono text-[13px]"><span className="text-mint">{h5[p.id].toFixed(1)}</span> <span className="text-text3">· £{p.price.toFixed(1)}m</span></span>
                 <Fix data={data} team={p.short} gws={gws} />
               </button>
             </li>
@@ -330,7 +330,7 @@ function NowMoves({ out, data, gws, name, openPop }) {
                   <div className="grid gap-3 pb-4 pl-8 sm:grid-cols-2">
                     {[a, b].map((p, k) => (
                       <button key={p.id} data-pid={p.id} onClick={(e) => openPop(p, e.currentTarget)} className="rounded-[4px] border border-line p-3 text-left hover:border-line2">
-                        <div className="text-[13px]">{k ? "In" : "Out"}: {p.name} <span className="font-mono text-[11px] text-text3">{p.short} · £{p.price.toFixed(1)}</span></div>
+                        <div className="text-[13px]">{k ? "In" : "Out"}: {p.name} <span className="font-mono text-[11px] text-text3">{p.short} · £{p.price.toFixed(1)}m</span></div>
                         <div className="mt-2"><Fix data={data} team={p.short} gws={gws} /></div>
                       </button>
                     ))}
