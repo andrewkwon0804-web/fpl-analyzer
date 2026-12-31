@@ -20,6 +20,7 @@ PAGES = [("", "1.0"), ("dashboard.html", "0.8"), ("research.html", "0.7")]
 
 
 def sitemap(data: dict) -> str:
+    """sitemap.xml for the three pages, with the refresh date as lastmod when there is one."""
     day = (data["meta"].get("refreshed_at") or "")[:10]
     urls = "".join(
         f"  <url><loc>{BASE}{path}</loc>{f'<lastmod>{day}</lastmod>' if day else ''}<priority>{pri}</priority></url>\n"
@@ -29,6 +30,10 @@ def sitemap(data: dict) -> str:
 
 
 def llms(data: dict) -> str:
+    """llms.txt: a plain-text summary of the site for AI crawlers, with this week's XI and top 15.
+
+    Expects data["byId_captain"], the captain's name, which main() adds.
+    """
     m = data["meta"]
     top = "\n".join(
         f"- {p['name']} ({p['team']}, {p['pos']}, £{p['price']:.1f}m): {p['pred']:.1f} predicted points"
