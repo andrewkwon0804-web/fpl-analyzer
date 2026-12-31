@@ -81,3 +81,23 @@ def test_clean_fixtures_renames_columns_and_reads_finished_flag(tmp_path, monkey
     assert out[["home_difficulty", "away_difficulty"]].values.tolist() == [[3, 4], [2, 5]]
     assert out["finished"].tolist() == [1, 0]
     assert (out["season"] == "2025-26").all()
+
+
+def test_clean_teams_renames_id_and_drops_unused_columns(tmp_path, monkeypatch):
+    """teams.csv's id becomes team_id, the season is added, and columns outside the schema are dropped."""
+    from fpl import load_db
+
+    (tmp_path / "2025-26").mkdir()
+    pd.DataFrame({
+        "id": [1], "name": ["Arsenal"], "short_name": ["ARS"], "strength": [5],
+        "strength_attack_home": [1350], "strength_attack_away": [1380],
+        "strength_defence_home": [1300], "strength_defence_away": [1340],
+        "pulse_id": [1], "win": [0],
+    }).to_csv(tmp_path / "2025-26" / "teams.csv", index=False)
+    monkeypatch.setattr(load_db, "RAW_DIR", tmp_path)
+
+    out = load_db.clean_teams("2025-26")
+    assert list(out.columns) == ["team_id", "name", "short_name", "strength",
+                                 "strength_attack_home", "strength_attack_away",
+                                 "strength_defence_home", "strength_defence_away", "season"]
+    assert out.iloc[0].team_id == 1 and out.iloc[0].season == "2025-26"
