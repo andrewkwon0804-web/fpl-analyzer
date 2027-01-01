@@ -40,7 +40,7 @@ def clean_players(season: str) -> pd.DataFrame:
         "full_name": (p["first_name"] + " " + p["second_name"]).str.strip(),
         "position": p["element_type"].map(POSITIONS),
         "team_id": p["team"],
-        # Availability as published by FPL. Only meaningful for the live season:
+        # Price (stored in tenths of £m) and availability as published by FPL. Only meaningful for the live season:
         # for finished seasons these are end-of-season snapshots and are not used.
         "now_cost": p["now_cost"] / 10.0,
         "chance_of_playing": p["chance_of_playing_next_round"],
