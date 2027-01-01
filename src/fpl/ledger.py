@@ -32,6 +32,7 @@ def _file(gw: int):
 
 
 def _picks(df: pd.DataFrame, col: str) -> tuple[list, int]:
+    """The best XI by col: its 11 player ids and the captain's id."""
     team = best_xi(df, col)
     return [int(i) for i in team.player_id], int(team.loc[team.is_captain, "player_id"].iloc[0])
 
