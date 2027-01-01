@@ -239,7 +239,7 @@ export default function SqlLab({ queries }) {
                 {openTable === tb.name && (
                   <div className="pb-2">
                     {tb.cols.map((c) => <div key={c.name} className="flex justify-between py-0.5 pl-8 pr-4 font-mono text-[11px] text-text3"><span className="text-text2">{c.name}</span><span>{c.type.toLowerCase()}</span></div>)}
-                    <button onClick={() => { const q = `SELECT *\nFROM ${tb.name}\nLIMIT 100;`; setText(q); run(q); }} className="ml-8 mt-1 font-medium text-[10.5px] text-mint hover:underline">Preview rows</button>
+                    <button onClick={() => { const q = `SELECT *\nFROM ${tb.name}\nLIMIT 100;`; setText(q); run(q); }} aria-label={`Preview rows of ${tb.name}`} className="ml-8 mt-1 font-medium text-[10.5px] text-mint hover:underline">Preview rows</button>
                   </div>
                 )}
               </div>
