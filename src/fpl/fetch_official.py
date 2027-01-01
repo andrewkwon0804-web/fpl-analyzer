@@ -59,6 +59,7 @@ def get(path: str, retries: int = 3):
 
 
 def write_csv(path: Path, rows: list, cols: list) -> None:
+    """Write API rows to a CSV with the columns in cols, in that order; other keys are dropped."""
     with path.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
