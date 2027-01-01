@@ -29,7 +29,7 @@ export default function Nav({ onCommand, links = HOME_LINKS, cta = ["./dashboard
             <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" aria-hidden><rect x="2" y="9" width="5" height="13" fill="currentColor" /><rect x="9.5" y="5" width="5" height="17" fill="currentColor" /><rect x="17" y="2" width="5" height="20" fill="rgb(var(--mint))" /></svg>
             FPL Points Lab
           </a>
-          <nav className="hidden gap-7 font-medium text-[12px] text-text2 lg:flex">
+          <nav aria-label="Sections" className="hidden gap-7 font-medium text-[12px] text-text2 lg:flex">
             {links.map(([h, t]) => <a key={h} href={h} onClick={(e) => { if (h.startsWith("#")) { e.preventDefault(); goTo(h); } }} className="transition-colors hover:text-text">{t}</a>)}
           </nav>
           <div className="flex items-center gap-1.5">
