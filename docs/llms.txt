@@ -4,7 +4,7 @@
 > four seasons of Premier League match data. Retrained and republished after each gameweek.
 
 Season 2026-27, predictions for gameweek 19 (using games through gameweek 18).
-Data source: official FPL API. Last refreshed: 2027-01-01.
+Data source: official FPL API. Last refreshed: 2027-01-02.
 
 ## Pages
 
@@ -22,7 +22,7 @@ Gibbs-White, Haaland, Wirtz, Isak, Szoboszlai, Gabriel, B.Fernandes, Groß, De C
 
 - Gibbs-White (Nott'm Forest, MID, £7.9m): 6.8 predicted points
 - Haaland (Man City, FWD, £15.9m): 6.5 predicted points
-- Wirtz (Liverpool, MID, £8.1m): 6.3 predicted points
+- Wirtz (Liverpool, MID, £8.2m): 6.3 predicted points
 - Isak (Liverpool, FWD, £9.0m): 5.7 predicted points
 - Szoboszlai (Liverpool, MID, £6.9m): 5.5 predicted points
 - Gabriel (Arsenal, DEF, £8.4m): 5.5 predicted points
